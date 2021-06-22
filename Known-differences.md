@@ -1,0 +1,2 @@
+This page presents a list of known discrepancies between the old and the new Cantus. These discrepancies are changes/improvements made on purpose and are not to be mixed with discrepancies/bugs reported in the github issues. 
+1. Home page "What's New" section (under "jump to sources") is removed. 
