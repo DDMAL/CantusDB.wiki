@@ -53,7 +53,7 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 * Concordance list not implemented yet
 
 ### Feast list page - http://206.12.93.196/feasts/
-* Temporale/Sanctorale division not implemented yet. 
+* Temporale/Sanctorale division not correct. The number of feasts in both categories don't match the record on the old Cantus DB.
 
 ### Feast detail page - e.g., http://206.12.93.196/feasts/2360
 * "Most frequent chants" and "Sources containing the feast" not implemented yet. 
