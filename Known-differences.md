@@ -42,7 +42,7 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 
 ### Chant search page - http://206.12.93.196/chant-search
 * Chant search is designed differently than the old Cantus DB. The keyword search returns the object if the search term is contained in any of its fields. 
-* Search by melody: volpiano graphical search interface not implemented yet. 
+* Search by melody (the volpiano graphical search interface) not implemented yet. 
 
 ### Chant detail page - e.g., http://206.12.93.196/chants/149258
 * In the source navigation section, the folio selector and the hyperlinks for previous and next folio `001v< >002v` are empty. They all lead to the “browse chants” page, which is not implemented yet. 
