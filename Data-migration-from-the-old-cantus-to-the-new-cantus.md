@@ -24,16 +24,34 @@ Since there is no designated table for feast objects in the old Cantus database,
 
 ## Chant
 Similar to `Indexer` and `Source`, all information about chant objects can be obtained from the json export: https://cantus.uwaterloo.ca/json-node/243157 for the chant with an ID of `243157`. 
-To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect at least 24 hours to get it all done. 
+To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect 30 hours to get it all done. 
 
 ## Sequence
 `Sequence` is very similar to `Chant`. The json export: https://cantus.uwaterloo.ca/json-node/628347 for the sequence with an ID of `628347`. To obtain a list of all sequences' IDs, run``SELECT nid FROM node WHERE `type`='sequence’;``. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/sequence_list.txt) and then run `python manage.py sync_sequences <sequence_id> --remove_extra`. To update all sequences, use "all" in place of the `<sequence_id>`.
 
 # After syncing all models
 ## On local
-The above process is run on the local machine. After syncing all the data, export the database into json fixtures: `python manage.py dumpdata main_app.indexer -o main_app/fixtures/indexer_fixture.json --indent 2 --verbosity 1` (do this for every model). Note that the `chant_fixtures.json` is going to be too big for django to handle. Therefore, after generating the chant fixture, run `break_json.py` to break it into smaller segments, so that django can later load them into staging more easily. Check the paths in `break_json.py` and make sure they point to where you want before running it. 
+The above process is run on the local machine. After syncing all the data, export the database into json fixtures: 
+```
+python manage.py dumpdata main_app.indexer -o main_app/fixtures/indexer_fixture.json --indent 2 --verbosity 1
+```
+ (do this for every model). Note that the `chant_fixtures.json` is going to be too big for django to handle. Therefore, after generating the chant fixture, run `break_json.py` to break it into smaller segments, so that django can later load them into staging more easily. Check the paths in `break_json.py` and make sure they point to where you want before running it. 
 
 Finally, `scp` the fixtures to staging. 
+```
+scp fixtures.zip cantuscc.dev:/home/ubuntu/fixtures_0803.zip
+```
 
 ## On staging
-On staging machine, remove all existing data `flush?` and then load all the fixtures. 
+If zipped, unzip the folder to main_app/fixtures
+```
+unzip fixtures_0803.zip -d code/CantusDB/django/cantusdb_project/main_app
+```
+On staging machine, remove all existing data 
+```
+python manage.py flush
+```
+and then load all the fixtures with
+```
+bash load_fixtures.sh
+```
