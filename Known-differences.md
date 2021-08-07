@@ -38,7 +38,6 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 * Function menu on the right (below the search bar) not implemented yet. 
 * Source info (below the function menu): contributor hyperlink is empty because we don’t have users yet. 
 * Hyperlinks for the provenance and century are left blank, because their detail pages contain nothing but a title. 
-* “Sequences in this source” (only for sequence sources) not implemented yet. 
 
 ### Chant search page - http://206.12.93.196/chant-search
 * Chant search is designed differently than the old Cantus DB. The keyword search returns the object if the search term is contained in any of its fields. 
@@ -49,8 +48,6 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 * In melody with text, the volpiano and syllabized text alignment is not implemented yet. 
 * List of concordances and the list of melodies is missing entries from external databases.
 
-### Sequence detail page - e.g., http://206.12.93.196/sequences/628334
-* Concordance list not implemented yet
 
 ### Feast list page - http://206.12.93.196/feasts/
 * Temporale/Sanctorale division not correct. The number of feasts in both categories don't match the record on the old Cantus DB.
