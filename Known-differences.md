@@ -44,10 +44,8 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 * Search by melody (the volpiano graphical search interface) is not implemented yet. 
 
 ### Chant detail page - e.g., http://206.12.93.196/chants/149258
-* In the source navigation section, the folio selector and the hyperlinks for previous and next folio `001v< >002v` are empty. They all lead to the “browse chants” page, which is not implemented yet. 
 * In melody with text, the volpiano and syllabized text alignment is not implemented yet. 
 * List of concordances and the list of melodies is missing entries from external databases.
-
 
 ### Feast list page - http://206.12.93.196/feasts/
 * Temporale/Sanctorale division not correct. The number of feasts in both categories don't match the record on the old Cantus DB.
