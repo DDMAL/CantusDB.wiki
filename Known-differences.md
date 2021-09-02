@@ -41,7 +41,9 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 
 ### Chant search page - http://206.12.93.196/chant-search
 * Chant search is designed differently than the old Cantus DB. The keyword search returns the object if the search term is contained in any of its fields. 
-* Search by melody (the volpiano graphical search interface) is not implemented yet. 
+* Chant search has two interfaces in the new Cantus (just like in old Cantus): global search and MS search. The two interfaces are different in old Cantus, but they are intentionally made the same on new Cantus (confirmed by Cantus people). 
+* There are many options for the keyword search on old Cantus, but in new Cantus we only keep two of them: contains and starts_with. (confirmed by Cantus people)
+* Search by melody (the volpiano graphical search interface) is not implemented yet. We want to keep the melody search separate from text search because we don't allow users to search both at the same time. 
 
 ### Chant detail page - e.g., http://206.12.93.196/chants/149258
 * In melody with text, the volpiano and syllabized text alignment is not implemented yet. 
@@ -49,6 +51,7 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 
 ### Feast list page - http://206.12.93.196/feasts/
 * Temporale/Sanctorale division not correct. The number of feasts in both categories don't match the record on the old Cantus DB.
+* Cantus people will make an updated list of feast names and codes, to go with the new categorization rules. 
 
 ### Feast detail page - e.g., http://206.12.93.196/feasts/2360
 * "Most frequent chants" and "Sources containing the feast" not implemented yet. 
