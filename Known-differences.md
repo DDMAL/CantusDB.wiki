@@ -1,7 +1,7 @@
 
 ***
 
-This page presents a list of known discrepancies between the old and the new Cantus DB. These discrepancies include: 
+This page presents a list of known differences between the old and the new Cantus DB. These include: 
 * changes/improvements made on purpose;
 * functionalities yet to implement where further discussion is needed.
 
