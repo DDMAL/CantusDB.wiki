@@ -5,7 +5,7 @@ This page presents a list of known differences between the old and the new Cantu
 * changes/improvements made on purpose;
 * functionalities yet to implement where further discussion is needed.
 
-Discrepancies/bugs not listed here should be reported in the github issues (or email / slack, whatever you prefer). 
+Discrepancies/bugs not listed here should be reported in the github issues (or email/slack, whatever you prefer). 
 
 ***
 
