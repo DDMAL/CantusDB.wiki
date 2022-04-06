@@ -20,7 +20,7 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 ### Homepage - http://206.12.93.196
 * “What’s new” section removed. 
 * “Sample sources” section removed. 
-* The search bar on the top-right corner: it searches both incipit and Cantus ID. Autocomplete and search-as-you-type is not implemented yet.
+* The search bar on the top-right corner: it searches both incipit and Cantus ID. 
 
 ### News page - https://cantus.uwaterloo.ca/news (header-about-news) removed.
 
@@ -34,15 +34,15 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 
 ### Chant search page - http://206.12.93.196/chant-search
 * Chant search is designed differently than the old Cantus DB. The keyword search returns the object if the search term is contained in any of its fields. 
-* Chant search has two interfaces in the new Cantus (just like in old Cantus): global search and MS search. The two interfaces are different in old Cantus, but they are intentionally harmonized on new Cantus (confirmed by Cantus people). 
-* There are many options for the keyword search on old Cantus, but in new Cantus we only keep two of them: contains and starts_with. (confirmed by Cantus people)
+* Chant search has two interfaces in the new Cantus (just like in old Cantus): global search and MS search. The two interfaces are different in old Cantus, but they are intentionally harmonized on new Cantus. 
+* There are many options for the keyword search on old Cantus, but in new Cantus we only keep two of them: contains and starts_with.
 
 ### Chant detail page - e.g., http://206.12.93.196/chants/149258
 * List of concordances and the list of melodies is missing entries from external databases. This feature may not be needed because the same information is available on Cantus Index. 
 
 ### Feast list page - http://206.12.93.196/feasts/
 * Temporale/Sanctorale division not correct. The number of feasts in both categories don't match the record on the old Cantus DB.
-* Cantus people will make an updated list of feast names and feast codes, to go with the new categorization rules. 
+* An updated list of feast names and feast codes will be made, to go with the new categorization rules. 
 
 ### Office list page - http://206.12.93.196/offices/
 * One new office added (AD stands for unknown office). 
