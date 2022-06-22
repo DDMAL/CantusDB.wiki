@@ -20,6 +20,17 @@
 ## Start the development server
 * Start the Django development server by running `python manage.py runserver <port>`. Note that port 8000 (default) is occupied by Docker, so please use another port that is available. 
 
+## Create User groups
+In CantusDB's admin interface, the following groups should be added:
+- "contributor"
+- "editor"
+- "proofreader"
+- "project manager"
 
+It's important that the groups are named exactly like above (else, we would have to modify the code accordingly)
 
+(this will be updated / improved upon once we've had a chance to fully work through the user groups specification from Debra)
 
+## Populating `next_chant` and `is_last_chant_in_feast` fields
+
+Depending on whether these scripts were run before fixtures were created, the `populate_next_chant` and `populate_is_last_chant_in_feast` may need to be run. See [Data migration from the old cantus to the new cantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus#overview) for further information
