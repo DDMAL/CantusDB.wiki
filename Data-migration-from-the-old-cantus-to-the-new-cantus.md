@@ -3,6 +3,8 @@
 1. Collect all the object IDs of a given model and write them into a text file. 
 2. Run the corresponding migration script.
 
+The first time data is migrated, you have to run `python manage.py populate_next_chant_fields` followed by `python manage.py populate_is_last_chant_in_feast`. These populate fields that are required for certain optimizations on the chant-create page, for the functions that suggest likely next chants and next feasts. Eventually, these will be automated so they are run every day or every few days.
+
 # Detail for each model
 ## Indexer
 Information about each indexer can be exported from the old Cantus website using its `json_export` feature, like this: https://cantus.uwaterloo.ca/json-node/124108. The last part of the url is the indexer object ID. 
