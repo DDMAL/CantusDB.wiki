@@ -12,13 +12,10 @@ Discrepancies/bugs not listed here should be reported in the github issues (or e
 In the new Cantus DB, so far we spent most of our time on implementing the functionalities, instead of polishing the look of the website. Cosmetic things, such as the font, color, and table styles are likely to be different between the two. No need to report those. If necessary, they will be fixed in the near future. 
 
 ### Footer
-* User login not implemented yet.
-* Facebook added.
 * Users online not implemented yet. 
 * Affiliation pictures not added yet. 
 
 ### Homepage - http://206.12.93.196
-* “What’s new” section removed. 
 * “Sample sources” section removed. 
 * The search bar on the top-right corner: it searches both incipit and Cantus ID. 
 
