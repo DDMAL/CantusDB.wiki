@@ -6,5 +6,5 @@
 4. Run `python manage.py add_all_users`. Using `oldcantususer_uid_role_detailed.csv` (where each row contains data for one user), this command will read the file row-by-row and create a new user with the row-specified data (if they do not already exist), or update them appropriately (if the user already exists). Also, this command will read `editors_source.csv` to assign users to sources that they were previously assigned to in the old CantusDB. After this step, all users should have been successfully migrated.
 5. Run `python manage.py createsuperuser` to create an admin account.
 
-# **_IMPORTANT_: 
-## **Do not commit `id_username_email.csv` and `oldcantususer_uid_role_detailed.csv`, as they contain users' emails**
+## _IMPORTANT_: 
+### **Do not commit `id_username_email.csv` and `oldcantususer_uid_role_detailed.csv`, as they contain users' emails**
