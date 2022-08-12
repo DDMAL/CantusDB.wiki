@@ -19,7 +19,8 @@ In the new Cantus DB, so far we spent most of our time on implementing the funct
 * “Sample sources” section removed. 
 * The search bar on the top-right corner: it searches both incipit and Cantus ID. 
 
-### News page - https://cantus.uwaterloo.ca/news (header-about-news) removed.
+### News page - https://cantus.uwaterloo.ca/news.
+* the Recent News page is now at /articles rather than at /news
 
 ### Source list page - http://206.12.93.196/sources/
 * The content of the Date/origin column is not written as hyperlink, because the century/provenance detail page on the old Cantus DB contains nothing but a title. 
