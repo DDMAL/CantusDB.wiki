@@ -4,32 +4,40 @@
 
 ***
 
-* If you're using VS Code as your editor, ask me for a `devcontainer.json` file. Put it under `CantusDB/.devcontainer`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
+* If you're using VS Code as your editor, ask the developer/maintainer for a `devcontainer.json` file. Put it under `CantusDB/.devcontainer`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
 * Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo. 
 
 ***
 
 * Now you can develop inside the container as if you are developing in a local directory. 
 
-## Loading initial data
+## Loading initial data (two methods)
+_The beaten path (done many times, surely works)_
 * Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
 * Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
 * Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.  
 * Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data. 
 
+_The faster path (new, should have different people test it more)_
+* Somebody should have created a database dump by running `docker-compose exec -it postgres pg_dump cantusdb -U cantusdb > cantus_dump.sql`. Ask the developer/maintainer for it.
+* Enter the Postgres container: `docker-compose exec postgres bash`.
+* Access psql: `psql postgres cantusdb`. The first argument is the DB name, second is the username.
+* If you already have a `cantusdb` database in your Postgres, run `drop database cantusdb;`.
+* Create a database named cantusdb: `create database cantusdb;`
+* Get out of Postgres container and run `docker-compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql` to load the dump into your newly created database.
+* If you're not starting from a fresh clone, delete the `migrations` folder in every app: articles, main_app, users.
+* Make migrations: `python manage.py makemigrations users` (make sure you do users first, because the two other apps depend on `users`), `python manage.py makemigrations articles`, `python manage.py makemigrations main_app`. This should re-create `migrations` folders in the apps if you deleted them in the previous step. 
+* Migrate: `python manage.py migrate`. You should see something like:
+```
+Operations to perform:
+    Apply all migrations: admin, articles, auth, contenttypes, flatpages, main_app, sessions, sites, users
+Running migrations:
+    No migrations to apply.
+```
+* Now you're good to go. 
+
 ## Start the development server
 * Start the Django development server by running `python manage.py runserver <port>`. Note that port 8000 (default) is occupied by Docker, so please use another port that is available. 
-
-## Create User groups
-In CantusDB's admin interface, the following groups should be added:
-- "contributor"
-- "editor"
-- "proofreader"
-- "project manager"
-
-It's important that the groups are named exactly like above (else, we would have to modify the code accordingly)
-
-(this will be updated / improved upon once we've had a chance to fully work through the user groups specification from Debra)
 
 ## Populating `next_chant` and `is_last_chant_in_feast` fields
 
