@@ -13,9 +13,6 @@ CantusDB models include several fields that store calculated values, which serve
 * `Chant.volpiano_intervals`
 
 These fields are automatically updated as the database changes (the code that updates these is found in [`main_app/signals.py`](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)), but these fields must be populated with initial values when external data is added directly to the database. There exist several management commands (found in [`main_app/management/commands`](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app/management/commands)) that populate these fields for all items in the database. The necessary management commands are outlined in the Details for each model section below.
-* `Chant.next_chant`: `python manage.py populate_next_chant_fields`
-* `Chant.is_last_chant_in_feast`: `python manage.py populate_is_last_chant_in_feast` (ensure `Chant.next_chant` is already populated)
-* `Chant.volpiano_notes` and `.volpiano_intervals`: `python manage.py populate_volpiano_new_fields`
 
 # Details for each model
 ## Indexer
