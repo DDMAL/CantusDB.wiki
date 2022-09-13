@@ -50,3 +50,10 @@ Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/w
 * `content_structure` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
 * `next_chant` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
 * `is_last_chant_in_feast` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
+
+## Methods
+
+* `get_ci_url()`
+* `index_components()`
+* `related_chants_by_cantus_id()`
+* `get_next_chant()`
