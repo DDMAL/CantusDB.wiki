@@ -1,1 +1,3 @@
-#stub
+[Chant](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/chant.py) is a model in the `main_app` app.
+
+Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model) model: both the Chant model and the [Sequence](https://github.com/DDMAL/CantusDB/wiki/Sequence-model) model must have the same fields, or else errors will occur when a user searches for chants/sequences in the database. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
