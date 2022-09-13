@@ -46,5 +46,6 @@
 * `melody_id`
 * `search_vector`
 * `content_structure`
-* `next_chant`
-* `is_last_chant_in_feast`
+* `next_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): the chant that immediately follows this chant in a source.  
+* `prev_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): a given chant's `prev_chant` is automatically set when another chant's `next_chant` points to the given chant.
+* `is_last_chant_in_feast` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model))
