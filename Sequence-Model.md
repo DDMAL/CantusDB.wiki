@@ -48,5 +48,5 @@ Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusD
 * `melody_id` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
 * `search_vector` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
 * `content_structure` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
-* `next_chant` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
-* `is_last_chant_in_feast` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model))
+* `next_chant` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model); only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model))
+* `is_last_chant_in_feast` (inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model); only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model))
