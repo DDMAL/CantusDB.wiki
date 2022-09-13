@@ -4,15 +4,16 @@
 2. Run the corresponding migration script.
 
 ## Memoized values
-CantusDB models include several fields that store calculated values, which serve to optimize page load times by pre-computing expensive calculations:
+CantusDB models include several fields that store pre-computed values, which serve to optimize website responsiveness:
 * `Source.number_of_chants`
 * `Source.number_of_melodies`
-* `Chant.next_chant`
-* `Chant.is_last_chant_in_feast`
 * `Chant.volpiano_notes`
 * `Chant.volpiano_intervals`
+* `Chant.search_vector`
 
-These fields are automatically updated as the database changes (the code that updates these is found in [`main_app/signals.py`](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)), but these fields must be populated with initial values when external data is added directly to the database. There exist several management commands (found in [`main_app/management/commands`](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app/management/commands)) that populate these fields for all items in the database. The necessary management commands are outlined in the Details for each model section below.
+These fields are automatically updated as the database changes (the code that updates these is found in [`main_app/signals.py`](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)), but they must be populated with initial values when external data is added directly to the database. To do this, run `python manage.py populate_chant_fields`, which opens each chant in the database and saves it, thus triggering the necessary receivers in `signals.py`.
+
+Two fields that similarly store pre-computed values (`Chant.next_chant` and `Chant.is_last_chant_in_feast`), however, are rather expensive to calculate (and since they are mostly used to provide rough suggestions for indexers as they add new chants to the database, it is less important that these fields reflect the current state of the database moment-to-moment). For these fields, there exist management commands that populate them. These commands are outlined in the [Details section for the Chant model](#Chant) below. (As of Sept 13, 2022, work is underway to automate these commands so that they run several times per week on their own)
 
 # Details for each model
 ## Indexer
@@ -43,10 +44,9 @@ Similar to `Indexer` and `Source`, all information about chant objects can be ob
 
 To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect 30 hours to get it all done.
 
-Chants' `.next_chant`, `.is_last_chant_in_feast`, `.volpiano_notes` and `.volpiano_intervals` must then be populated. These fields can be populated using the following commands:
+Chants' `.next_chant`, and `.is_last_chant_in_feast` fields must then be populated. This can be done using the following commands:
 * `.next_chant`: `python manage.py populate_next_chant_fields`
 * `.is_last_chant_in_feast`: `python manage.py populate_is_last_chant_in_feast` (this command depends on Chants' `.next_chant` fields already being populated, so be sure the previous step has been completed before beginning this step)
-* `.volpiano_notes` and `.volpiano_intervals`: `python manage.py populate_volpiano_new_fields`
 
 
 ## Sequence
