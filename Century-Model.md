@@ -1,7 +1,6 @@
 Century ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/century.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 ## Fields
-* 
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `date_created`
   * `date_updated`
@@ -9,7 +8,6 @@ Century ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_p
   * `last_updated_by`
 
 ## Methods
-* 
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `save()`
   * `display_name` (property)
