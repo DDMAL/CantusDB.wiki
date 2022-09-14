@@ -30,7 +30,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `mode`: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range)
 * `differentia`
 * `differentia_id`
-* `finalis`
+* `finalis`: a short string indicating the final note of a chant/sequence
 * `extra`
 * `chant_range`
 * `addendum`
@@ -40,8 +40,8 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `manuscript_full_text_proofread`: a boolean value indicating whether a chant/sequence's `manuscript_full_text` has been proofread
 * `manuscript_syllabized_full_text`
 * `volpiano`
-* `volpiano_proofread`
-* `volpiano_notes`
+* `volpiano_proofread`: a boolean value indicating whether a chant/sequence's `volpiano` has been proofread
+* `volpiano_notes`: a standardized version of `volpiano`, with extraneous characters (such as clefs, accidentals, spaces and barlines) removed, repeated notes reduced to single notes, and characters indicating liquescent neumes converted to their non-liquescent version. `volpiano_notes` is used in MelodySearchView.
 * `volpiano_intervals`
 * `cao_concordances`
 * `proofread_by`
