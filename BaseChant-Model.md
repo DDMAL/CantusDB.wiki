@@ -34,10 +34,10 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `extra`
 * `chant_range`
 * `addendum`
-* `manuscript_full_text_std_spelling`
-* `manuscript_full_text_std_proofread`
-* `manuscript_full_text`
-* `manuscript_full_text_proofread`
+* `manuscript_full_text_std_spelling`: stores a standardized version of a chant/sequence's text. Since latin spelling varied from place to place and from century to century, this field stores a version of the text using classical latin spellings of words, allowing researchers to search for chants/sequences containing a given word without having to worry about variant spellings. Compare to the `manuscript_full_text` field below.
+* `manuscript_full_text_std_proofread`: a boolean value indicating whether a chant/sequence's `manuscript_full_text_std_spelling` has been proofread
+* `manuscript_full_text`: stores the text of a chant/sequence, as it appears in the manuscript. Compare to the `manuscript_full_text_std_spelling` field above.
+* `manuscript_full_text_proofread`: a boolean value indicating whether a chant/sequence's `manuscript_full_text` has been proofread
 * `manuscript_syllabized_full_text`
 * `volpiano`
 * `volpiano_proofread`
