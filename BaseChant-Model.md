@@ -32,7 +32,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `differentia_id`
 * `finalis`: a short string indicating the final note of a chant/sequence
 * `extra`
-* `chant_range`
+* `chant_range`: a short string of volpiano encoding a chant/sequence's lowest and highest notes
 * `addendum`
 * `manuscript_full_text_std_spelling`: stores a standardized version of a chant/sequence's text. Since latin spelling varied from place to place and from century to century, this field stores a version of the text using classical latin spellings of words, allowing researchers to search for chants/sequences containing a given word without having to worry about variant spellings. Compare to the `manuscript_full_text` field below.
 * `manuscript_full_text_std_proofread`: a boolean value indicating whether a chant/sequence's `manuscript_full_text_std_spelling` has been proofread
