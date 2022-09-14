@@ -1,7 +1,7 @@
 This page lists the models used in CantusDB.
 
 * Models defined in `main_app/models/` ([directory](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app))
-  * BaseModel (abstract) ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/base_model.py))
+  * [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model) (abstract) ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/base_model.py))
   * [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model) (abstract) ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/base_chant.py))
   * [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/century.py))
   * [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/chant.py))
