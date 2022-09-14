@@ -7,10 +7,10 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `title`: This field is used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), this field corresponds to the OldCantus "title" field.
 * `incipit`: When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), this field corresponds to the OldCantus "title" field. For [sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model), this field corresponds to the OldCantus "incipit" field.
 * `siglum`
-* `folio`
+* `folio`: the folio of a manuscript the chant/sequence in question can be found on (colloquially, which page the chant/sequence is on). A folio value usually takes the form of three numeric digits followed by an `r` or `v` (for example, `012v`) though other formats exist. In the standard format, the three numeric digits indicate the leaf, and `r` ("**r**ecto") indicates the chant/sequence is on the front of that leaf while `v` ("**v**erso") indicates it is on the back of the leaf.
 * `sequence`: This field is used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model), where it represents the relative position of a Sequence on a folio. It occasionally includes leading zeroes and/or leading/trailing non-numeric characters, so it is a CharField rather than a PositiveIntegerField.
 * `sequence_number`: This field is used only for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), where it represents the relative position of a Chant on a folio. In contrast to the `sequence` property, `sequence_number` is always an integer, so it is a PositiveIntegerField.
-* `genre`
+* `genre`: A ForeignKey field, pointing to a [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) object
 * `rubrics`
 * `analecta_hymnica`
 * `indexing_notes`
