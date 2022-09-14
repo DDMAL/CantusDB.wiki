@@ -15,7 +15,6 @@ Feast ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pro
   * `last_updated_by`
 
 ## Methods
-* 
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `save()`
   * `display_name` (property)
