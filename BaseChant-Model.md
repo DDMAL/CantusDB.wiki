@@ -20,14 +20,14 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `col3`
 * `ah_volume`
 * `source`: A ForeignKey field, pointing to a [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model) object. Since chants in OldCantus sometimes do not include a source, `source` is optional.
-* `cantus_id`
+* `cantus_id`: a short string, usually consisting of six numeric digits (for example, `007450`), but occasionally including several pre/appended non-numeric characters (for example, `007840b`); additional rare variants on these formats also exist (for example, `a02856.1`). Cantus IDs allow researchers to compare similar chants in different manuscripts. For every Cantus ID, a canonic version of the chant is stored on Cantus Index (see, for example, [http://cantusindex.org/id/a02856.1](http://cantusindex.org/id/a02856.1))
 * `image_link`
 * `json_info`
 * `marginalia`
-* `office`
+* `office`: A ForeignKey field, pointing to an [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model) object
 * `position`
-* `feast`
-* `mode`
+* `feast`: A ForeignKey field, pointing to a [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object
+* `mode`: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range)
 * `differentia`
 * `differentia_id`
 * `finalis`
