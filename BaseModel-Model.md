@@ -1,15 +1,15 @@
 BaseModel ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/base_model.py)) is an abstract model in the `main_app` app. All models in `main_app` inherit from BaseModel: [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model), [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model), [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model), [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model), [Indexer](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model), [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model), [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model), [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model), [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model), [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model), and [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model) inherit from BaseModel directly, while [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) and [Sequence](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model) inherit from it through BaseChant.
 
 ## Fields
-* date_created
-* date_updated
-* created_by
-* last_updated_by
+* `date_created`
+* `date_updated`
+* `created_by`
+* `last_updated_by`
 
 ## Methods
-* save
-* display_name
-* get_absolute_url
-* get_verbose_name
-* get_verbose_name_plural
-* get_fields_and_properties
+* `save`
+* `display_name`
+* `get_absolute_url`
+* `get_verbose_name`
+* `get_verbose_name_plural`
+* `get_fields_and_properties`
