@@ -45,7 +45,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `volpiano_intervals`
 * `cao_concordances`
 * `proofread_by`
-* `melody_id`
+* `melody_id`: similar to `cantus_id` above, a chant/sequence's Melody ID allows researchers to compare chants/sequences with similar melodies. Most Melody IDs consist of a Cantus ID, followed by an `m`, followed by a single numeric digit (for example, `001216m1`) Canonic versions of melodies can be found on Cantus Index (for example, [http://cantusindex.org/melody/001216m1](http://cantusindex.org/melody/001216m1))
 * `search_vector`
 * `content_structure`
 * `next_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): the chant that immediately follows this chant in a source. `next_chant` facilitates the operation of several functions, saving the value of the `.get_next_chant()` [Chant method](https://github.com/DDMAL/CantusDB/wiki/Chant-model#methods) so that it does not need to be calculated on the fly. Its value is populated by the `populate_next_chant_fields` management command.
