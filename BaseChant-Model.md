@@ -49,3 +49,17 @@
 * `next_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): the chant that immediately follows this chant in a source.  
 * `prev_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): a given chant's `prev_chant` is automatically set when another chant's `next_chant` points to the given chant.
 * `is_last_chant_in_feast` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model))
+* inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
+  * `date_created`
+  * `date_updated`
+  * `created_by`
+  * `last_updated_by`
+
+## Methods
+* inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
+  * `save()`
+  * `display_name` (property)
+  * `get_absolute_url()`
+  * `get_verbose_name()`
+  * `get_verbose_name_plural()`
+  * `get_fields_and_properties()`
