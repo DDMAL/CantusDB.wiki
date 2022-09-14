@@ -43,8 +43,8 @@ Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pr
 * `source_status_choices`: a list of possible values of the `source_status` field
 
 ## Methods
+* `save()`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
-  * `save()`
   * `display_name` (property)
   * `get_absolute_url()`
   * `get_verbose_name()`
