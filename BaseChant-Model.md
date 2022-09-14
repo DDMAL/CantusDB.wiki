@@ -3,7 +3,7 @@ BaseChant ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb
 Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model) inherit from BaseChant: the two models must have the same fields, or else errors will occur when a user searches for chants/sequences in the database. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
 
 ## Fields
-* `visible_status`: corresponds to the "status" field in OldCantus. It is not used in NewCantus.
+* `visible_status`: corresponds to the "status" field in OldCantus. It is not used in NewCantus, because whether a chant/sequence is visible to non-logged-in users is controlled by a chant/sequence's Source's [`published` field](https://github.com/DDMAL/CantusDB/wiki/Source-Model#fields).
 * `title`: This field is used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), this field corresponds to the OldCantus "title" field.
 * `incipit`: When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), this field corresponds to the OldCantus "title" field. For [sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model), this field corresponds to the OldCantus "incipit" field.
 * `siglum`
