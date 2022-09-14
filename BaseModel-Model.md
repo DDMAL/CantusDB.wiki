@@ -7,9 +7,9 @@ BaseModel ([file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb
 * `last_updated_by`
 
 ## Methods
-* `save`
-* `display_name`
-* `get_absolute_url`
-* `get_verbose_name`
-* `get_verbose_name_plural`
-* `get_fields_and_properties`
+* `save()`
+* `display_name` (property): returns an object's string representation. `dispay_name` can be used when rendering objects in templates.
+* `get_absolute_url()`
+* `get_verbose_name()`
+* `get_verbose_name_plural()`
+* `get_fields_and_properties()`
