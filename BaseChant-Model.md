@@ -3,13 +3,13 @@ BaseChant ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb
 Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model) inherit from BaseChant: the two models must have the same fields, or else errors will occur when a user searches for chants/sequences in the database. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
 
 ## Fields
-* `visible_status`
-* `title`
-* `incipit`
+* `visible_status`: corresponds to the "status" field in OldCantus. It is not used in NewCantus.
+* `title`: This field is used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), this field corresponds to the OldCantus "title" field.
+* `incipit`: When [migrating data from OldCantus to NewCantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus), for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), this field corresponds to the OldCantus "title" field. For [sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model), this field corresponds to the OldCantus "incipit" field.
 * `siglum`
 * `folio`
-* `sequence`
-* `sequence_number`
+* `sequence`: This field is used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model), where it represents the relative position of a Sequence on a folio. It occasionally includes leading zeroes and/or leading/trailing non-numeric characters, so it is a CharField rather than a PositiveIntegerField.
+* `sequence_number`: This field is used only for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), where it represents the relative position of a Chant on a folio. In contrast to the `sequence` property, `sequence_number` is always an integer, so it is a PositiveIntegerField.
 * `genre`
 * `rubrics`
 * `analecta_hymnica`
@@ -19,7 +19,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `col2`
 * `col3`
 * `ah_volume`
-* `source`
+* `source`: A ForeignKey field, pointing to a [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model) object. Since chants in OldCantus sometimes do not include a source, `source` is optional.
 * `cantus_id`
 * `image_link`
 * `json_info`
@@ -48,9 +48,9 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `melody_id`
 * `search_vector`
 * `content_structure`
-* `next_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): the chant that immediately follows this chant in a source.  
+* `next_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): the chant that immediately follows this chant in a source. `next_chant` facilitates the operation of several functions, saving the value of the `.get_next_chant()` [Chant method](https://github.com/DDMAL/CantusDB/wiki/Chant-model#methods) so that it does not need to be calculated on the fly. Its value is populated by the `populate_next_chant_fields` management command.
 * `prev_chant` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)): a given chant's `prev_chant` is automatically set when another chant's `next_chant` points to the given chant.
-* `is_last_chant_in_feast` (only used for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model))
+* `is_last_chant_in_feast`: used only for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model). This boolean field is used to optimize the `.get_suggested_feasts()` function in the chant-create view. It is populated using the `populate_is_last_chant_in_feast` management command.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `date_created`
   * `date_updated`
