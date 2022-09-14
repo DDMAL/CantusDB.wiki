@@ -1,7 +1,7 @@
 Provenance ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/provenance.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 ## Fields
-* 
+* `name`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `date_created`
   * `date_updated`
@@ -9,7 +9,6 @@ Provenance ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusd
   * `last_updated_by`
 
 ## Methods
-* 
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `save()`
   * `display_name` (property)
