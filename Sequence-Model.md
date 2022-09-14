@@ -3,7 +3,7 @@ The Sequence model is a model in the `main_app` app. It is defined in [`/main_ap
 Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model) model: both the [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) model and the Sequence model must have the same fields, or else errors will occur when a user searches for chants/sequences in the database. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
 
 ## Fields
-* inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model):
+* inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#fields):
   * `visible_status`
   * `title`
   * `incipit`
@@ -57,7 +57,7 @@ Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusD
   * `last_updated_by`
 
 ## Methods
-* inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model):
+* inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#methods):
   * `save()`
   * `display_name` (property)
   * `get_absolute_url()`
