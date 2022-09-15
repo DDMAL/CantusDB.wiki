@@ -28,8 +28,8 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `position`
 * `feast`: A ForeignKey field, pointing to a [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object
 * `mode`: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range)
-* `differentia`
-* `differentia_id`
+* `differentia`: A short string describing a chant's differentia (neumes that follow certain chants that indicate the melodic formula used to sing the following piece of music in a service, often written above the letters "euouae", an abbreviation of "seculorum amen")
+* `differentia_new`: a field inherited from OldCantus; we're not sure exactly what it's for.
 * `finalis`: a short string indicating the final note of a chant/sequence
 * `extra`
 * `chant_range`: a short string of volpiano encoding a chant/sequence's lowest and highest notes
