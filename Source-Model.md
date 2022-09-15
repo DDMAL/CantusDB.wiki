@@ -1,7 +1,7 @@
 Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/source.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 ## Fields
-* `published`
+* `published`: dictates whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
 * `title`
 * `siglum`
 * `rism_siglum`
