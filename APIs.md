@@ -5,7 +5,7 @@ CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.
 The CSV Export API is used to share information for all chants/sequences in a source in CSV format. It can be accessed via `/csv/<source_id>` (for example, [http://206.12.93.196/csv/123610](http://206.12.93.196/csv/123610)).
 
 ### `json_melody_export`
-The JSON Melody Export API exports information on all chants/sequences in the database with a given Cantus ID in JSON format. It can be accessed via `/json-melody/<cantus_id>` (for example, [http://206.12.93.196/json-melody/002085](http://206.12.93.196/json-melody/002085)).
+The JSON Melody Export API exports information on all chants/sequences in the database with a given Cantus ID in JSON format. It can be accessed via `/json-melody/<cantus_id>` (for example, [http://206.12.93.196/json-melody/002085](http://206.12.93.196/json-melody/002085)). Corresponds to OldCantus's [json-melody](#json-melody) API.
 
 ### `json_node_export`
 The JSON Node Export API exports all information on a [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model), [Sequence](https://github.com/DDMAL/CantusDB/wiki/sequence-model), [Source](https://github.com/DDMAL/CantusDB/wiki/source-model) or [Indexer](https://github.com/DDMAL/CantusDB/wiki/indexer-model) in JSON format. It can be accessed via `/json-node/<id>` (for example, [http://206.12.93.196/json-node/123610](http://206.12.93.196/json-node/123610)).
@@ -17,3 +17,5 @@ The JSON Sources Export API exports information on each published source in the 
 The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It returns a list of Cantus IDs along with a tally of how many times chants with that Cantus ID followed chants with the given Cantus ID in the database. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b))
 
 ## OldCantus APIs
+### `json-melody`
+Corresponds to CantusDB's [json_melody_export](#json_melody_export) API. It can be accessed via `/json-melody/<cantus_id>` (for example, [https://cantus.uwaterloo.ca/json-melody/002085](https://cantus.uwaterloo.ca/json-melody/002085)).
