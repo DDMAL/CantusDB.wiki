@@ -5,8 +5,8 @@ All models in `main_app` inherit from BaseModel: [BaseChant](https://github.com/
 ## Fields
 * `date_created`
 * `date_updated`
-* `created_by`
-* `last_updated_by`
+* `created_by`: a ForeignKey field, pointing to a [User](https://github.com/DDMAL/CantusDB/wiki/User-Model) object
+* `last_updated_by`: a ForeignKey field, pointing to a [User](https://github.com/DDMAL/CantusDB/wiki/User-Model) object
 
 ## Methods
 * `save()`
