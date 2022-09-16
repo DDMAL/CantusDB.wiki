@@ -1,5 +1,9 @@
 Notation ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/notation.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
+Notation objects are associated with [sources](https://github.com/DDMAL/CantusDB/wiki/Source-model). A notation object represents a characteristic way of writing neumes - the neume shapes used, whether or not they are drawn on staff lines, and so on.
+
+There are no views associated with Notation objects. Notation objects were present in OldCantus, and seem to have been used to ensure that sources' notation fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
+
 ## Fields
 * `name`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
