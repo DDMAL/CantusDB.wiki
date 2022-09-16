@@ -31,3 +31,6 @@ OldCantus's `json-node` API is used extensively in [migrating data from OldCantu
 
 ### `json-sources`
 Corresponds to CantusDB's [json_sources](#json_sources) API. It can be accessed via `/json-sources/` (for example, [https://cantus.uwaterloo.ca/json-sources/](https://cantus.uwaterloo.ca/json-sources/)
+
+### `json_nextchants`
+Corresponds to CantusDB's [json_nextchants](#json_nextchants) API. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://cantus.uwaterloo.ca/json-nextchants/007840b](http://cantus.uwaterloo.ca/json-nextchants/007840b))
