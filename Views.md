@@ -80,6 +80,8 @@ A list of views CantusDB uses.
 
 #### UserListView
 
+#### CustomLoginView
+
 ### Other views
 
 ## `articles`
