@@ -11,10 +11,10 @@ The JSON Melody Export API exports information on all chants/sequences in the da
 The JSON Node Export API exports all information on a [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model), [Sequence](https://github.com/DDMAL/CantusDB/wiki/sequence-model), [Source](https://github.com/DDMAL/CantusDB/wiki/source-model) or [Indexer](https://github.com/DDMAL/CantusDB/wiki/indexer-model) in JSON format. It can be accessed via `/json-node/<id>` (for example, [http://206.12.93.196/json-node/123610](http://206.12.93.196/json-node/123610)). It corresponds to OldCantus's [json-node](#json-node) API.
 
 ### `json_sources_export`
-The JSON Sources Export API exports information on each published source in the database in JSOn format. For each source, it includes the source's `id` along with a link to the source's [CSV Export](https://github.com/DDMAL/CantusDB/wiki/APIs#csv_export). It can be accessed via `/json-sources` (for example, [http://206.12.93.196/json-sources/](http://206.12.93.196/json-sources/)).
+The JSON Sources Export API exports information on each published source in the database in JSOn format. For each source, it includes the source's `id` along with a link to the source's [CSV Export](https://github.com/DDMAL/CantusDB/wiki/APIs#csv_export). It can be accessed via `/json-sources` (for example, [http://206.12.93.196/json-sources/](http://206.12.93.196/json-sources/)). It corresponds to OldCantus's [json-sources](#json-sources) API.
 
 ### `json_nextchants`
-The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It returns a list of Cantus IDs along with a tally of how many times chants with that Cantus ID followed chants with the given Cantus ID in the database. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b))
+The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It returns a list of Cantus IDs along with a tally of how many times chants with that Cantus ID followed chants with the given Cantus ID in the database. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b)). It corresponds to OldCantus's [json-nextchants](#json-nextchants) API.
 
 ## OldCantus APIs
 
