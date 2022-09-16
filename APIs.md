@@ -28,3 +28,6 @@ Corresponds to CantusDB's [json_melody_export](#json_melody_export) API. It can 
 Corresponds to CantusDB's [json_node_export](#json_node_export) API. It can be accessed via `/json-node/<pk>` (for example, [https://cantus.uwaterloo.ca/json-node/123610](https://cantus.uwaterloo.ca/json-node/123610)).
 
 OldCantus's `json-node` API is used extensively in [migrating data from OldCantus to Cantus DB](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus).
+
+### `json-sources`
+Corresponds to CantusDB's [json_sources](#json_sources) API. It can be accessed via `/json-sources/` (for example, [https://cantus.uwaterloo.ca/json-sources/](https://cantus.uwaterloo.ca/json-sources/)
