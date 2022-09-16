@@ -6,20 +6,20 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `published`: dictates whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
 * `title`
 * `siglum`
-* `rism_siglum`
-* `provenance`
+* `rism_siglum`: a ForeignKey field, pointing to a [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model) object.
+* `provenance`: a ForeignKey field, pointing to a [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) object.
 * `provenance_notes`
 * `full_source`
 * `date`
-* `century`
-* `notation`
+* `century`: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object.
+* `notation`: a ForeignKey field, pointing to a [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) object.
 * `cursus`
 * `current_editors`
 * `inventoried_by`
 * `melodies_entered_by`
 * `proofreaders`
 * `other_editors`
-* `segment`
+* `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object.
 * `source_status`
 * `complete_inventory`
 * `summary`
