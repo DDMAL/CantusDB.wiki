@@ -21,7 +21,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `other_editors`
 * `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
 * `source_status`: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
-* `complete_inventory`
+* `complete_inventory`: has two options: "Yes", and "No".
 * `summary`
 * `liturgical_occasions`
 * `description`
@@ -29,11 +29,11 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `image_link`
 * `indexing_notes`
 * `indexing_date`
-* `json_info`
+* `json_info`: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
 * `fragmentarium_id`
 * `dact_id`
-* `number_of_chants`
-* `number_of_melodies`
+* `number_of_chants`: A tally of how many chants/sequences the source contains. This field is automatically kept up-to-date as the database changes by the `update_source_chant_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
+* `number_of_melodies`: A tally of how many chants in this source have volpiano. This field is automatically kept up-to-date as the database changes by the `update_source_melody_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `date_created`
   * `date_updated`
