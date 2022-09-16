@@ -8,7 +8,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `siglum`
 * `rism_siglum`: a ForeignKey field, pointing to a [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model) object.
 * `provenance`: a ForeignKey field, pointing to a [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) object. Represents the geographic area from which the source came.
-* `provenance_notes`: a string clarifying or adding information on the source's provenance.
+* `provenance_notes`: a string clarifying or adding information about the source's provenance.
 * `full_source`
 * `date`
 * `century`: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object.
