@@ -11,7 +11,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `provenance_notes`: a string clarifying or adding information about the source's provenance.
 * `full_source`
 * `date`
-* `century`: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object.
+* `century`: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object. Represents when the manuscript was created.
 * `notation`: a ForeignKey field, pointing to a [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) object. Represents, in short, how the neumes in the source are written.
 * `cursus`
 * `current_editors`
@@ -19,7 +19,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `melodies_entered_by`
 * `proofreaders`
 * `other_editors`
-* `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object.
+* `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
 * `source_status`
 * `complete_inventory`
 * `summary`
