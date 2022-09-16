@@ -1,5 +1,5 @@
 ## CantusDB APIs
-CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py))
+CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)).
 
 ### `csv_export`
 The CSV Export API is used to share information for all chants/sequences in a source in CSV format. It can be accessed via `/csv/<source_id>` (for example, [http://206.12.93.196/csv/123610](http://206.12.93.196/csv/123610)). It corresponds to OldCantus's [csv](#csv) API.
