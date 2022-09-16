@@ -20,7 +20,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `proofreaders`
 * `other_editors`
 * `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
-* `source_status`
+* `source_status`: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
 * `complete_inventory`
 * `summary`
 * `liturgical_occasions`
