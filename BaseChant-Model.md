@@ -24,7 +24,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * `image_link`
 * `json_info`: stores a json object encoding all the information from OldCantus on a given chant/sequence. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
 * `marginalia`
-* `office`: A ForeignKey field, pointing to an [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model) object
+* `office`: A ForeignKey field, pointing to an [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model) object. Represents the chant's liturgical occasion.
 * `position`
 * `feast`: A ForeignKey field, pointing to a [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object
 * `mode`: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range)
