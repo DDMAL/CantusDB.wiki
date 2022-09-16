@@ -1,5 +1,9 @@
 Century ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/century.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
+Century objects are associated with [sources](https://github.com/DDMAL/CantusDB/wiki/Source-model). A century object represents the period of time during which a manuscript was created.
+
+There are no views associated with Century objects. Century objects were present in OldCantus, and seem to have been used to ensure that sources' century fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
+
 ## Fields
 * `name`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
