@@ -13,7 +13,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`date`**: represents when the manuscript was created.
 * **`century`**: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object. Represents the time period during which the manuscript was created.
 * **`notation`**: a ForeignKey field, pointing to a [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) object. Represents, in short, how the neumes in the source are written.
-* **`cursus`**: Options are "Monastic" and "Secular"
+* **`cursus`**: A list of possible values of `source_status` is stored in the [`cursus_choices` attribute](#Attributes) below.
 * **`current_editors`**
 * **`inventoried_by`**
 * **`melodies_entered_by`**
