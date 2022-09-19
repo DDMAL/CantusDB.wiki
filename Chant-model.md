@@ -58,7 +58,7 @@ Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/w
 
 ## Methods
 
-* `get_ci_url()`
+* `get_ci_url()`: i.e. "get Cantus Index url". Returns a link (as a string) to the Cantus Index page that corresponds to the chant's Cantus ID.
 * `index_components()`
 * `related_chants_by_cantus_id()`
 * `get_next_chant()`
