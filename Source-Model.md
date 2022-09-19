@@ -3,37 +3,37 @@ Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pr
 A Source object represents a single manuscript or manuscript fragment containing [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)/[sequences](https://github.com/DDMAL/CantusDB/wiki/sequence-model).
 
 ## Fields
-* `published`: dictates whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
-* `title`
-* `siglum`
-* `rism_siglum`: a ForeignKey field, pointing to a [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model) object.
-* `provenance`: a ForeignKey field, pointing to a [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) object. Represents the geographic area from which the source came.
-* `provenance_notes`: a string clarifying or adding information about the source's provenance.
-* `full_source`: Has three options: "Yes", "No", and "Unknown".
-* `date`: represents when the manuscript was created.
-* `century`: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object. Represents the time period during which the manuscript was created.
-* `notation`: a ForeignKey field, pointing to a [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) object. Represents, in short, how the neumes in the source are written.
-* `cursus`
-* `current_editors`
-* `inventoried_by`
-* `melodies_entered_by`
-* `proofreaders`
-* `other_editors`
-* `segment`: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
-* `source_status`: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
-* `complete_inventory`: has two options: "Yes", and "No".
-* `summary`
-* `liturgical_occasions`
-* `description`
-* `selected_bibliography`
-* `image_link`
-* `indexing_notes`
-* `indexing_date`
-* `json_info`: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
-* `fragmentarium_id`
-* `dact_id`
-* `number_of_chants`: A tally of how many chants/sequences the source contains. This field is automatically kept up-to-date as the database changes by the `update_source_chant_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
-* `number_of_melodies`: A tally of how many chants in this source have volpiano. This field is automatically kept up-to-date as the database changes by the `update_source_melody_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
+* **`published`**: dictates whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
+* **`title`**
+* **`siglum`**
+* **`rism_siglum`**: a ForeignKey field, pointing to a [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model) object.
+* **`provenance`**: a ForeignKey field, pointing to a [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) object. Represents the geographic area from which the source came.
+* **`provenance_notes`**: a string clarifying or adding information about the source's provenance.
+* **`full_source`**: Has three options: "Yes", "No", and "Unknown".
+* **`date`**: represents when the manuscript was created.
+* **`century`**: a ForeignKey field, pointing to a [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) object. Represents the time period during which the manuscript was created.
+* **`notation`**: a ForeignKey field, pointing to a [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) object. Represents, in short, how the neumes in the source are written.
+* **`cursus`**: Options are "Monastic" and "Secular"
+* **`current_editors`**
+* **`inventoried_by`**
+* **`melodies_entered_by`**
+* **`proofreaders`**
+* **`other_editors`**
+* **`segment`**: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
+* **`source_status`**: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
+* **`complete_inventory`**: has two options: "Yes", and "No".
+* **`summary`**
+* **`liturgical_occasions`**
+* **`description`**
+* **`selected_bibliography`**
+* **`image_link`**
+* **`indexing_notes`**
+* **`indexing_date`**
+* **`json_info`**: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
+* **`fragmentarium_id`**
+* **`dact_id`**
+* **`number_of_chants`**: A tally of how many chants/sequences the source contains. This field is automatically kept up-to-date as the database changes by the `update_source_chant_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
+* **`number_of_melodies`**: A tally of how many chants in this source have volpiano. This field is automatically kept up-to-date as the database changes by the `update_source_melody_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
   * **`date_updated`**
