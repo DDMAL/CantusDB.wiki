@@ -35,20 +35,20 @@ A Source object represents a single manuscript or manuscript fragment containing
 * `number_of_chants`: A tally of how many chants/sequences the source contains. This field is automatically kept up-to-date as the database changes by the `update_source_chant_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
 * `number_of_melodies`: A tally of how many chants in this source have volpiano. This field is automatically kept up-to-date as the database changes by the `update_source_melody_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
-  * `date_created`
-  * `date_updated`
-  * `created_by`
-  * `last_updated_by`
+  * **`date_created`**
+  * **`date_updated`**
+  * **`created_by`**
+  * **`last_updated_by`**
 
 ### Attributes
-* `cursus_choices`: a list of possible values of the `cursus` field
-* `source_status_choices`: a list of possible values of the `source_status` field
+* **`cursus_choices`**: a list of possible values of the `cursus` field
+* **`source_status_choices`**: a list of possible values of the `source_status` field
 
 ## Methods
-* `save()`
+* **`save()`**: Overwrites/extends [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model)'s `save` method, ensuring that new chants are automatically assigned to the "Cantus Database" [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model).
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
-  * `display_name` (property)
-  * `get_absolute_url()`
-  * `get_verbose_name()`
-  * `get_verbose_name_plural()`
-  * `get_fields_and_properties()`
+  * **`display_name`** (property)
+  * **`get_absolute_url()`**
+  * **`get_verbose_name()`**
+  * **`get_verbose_name_plural()`**
+  * **`get_fields_and_properties()`**
