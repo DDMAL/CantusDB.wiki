@@ -60,8 +60,8 @@ Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/w
 
 * **`get_ci_url()`**: i.e. "get Cantus Index url". Returns a link (as a string) to the Cantus Index page that corresponds to the chant's Cantus ID.
 * **`index_components()`**
-* **`related_chants_by_cantus_id()`**
-* **`get_next_chant()`**
+* **`related_chants_by_cantus_id()`**: Returns a Queryset of all chants in the database with the same Cantus ID as the current chant.
+* **`get_next_chant()`**: Returns the chant that immediately follows the current chant in its manuscript, based on the chants' [Source](https://github.com/DDMAL/CantusDB/wiki/Source-model), `folio` and `sequence_number`. Whereas this method used to be used to calculate several in the operation of CantusDB on the fly, these views/functions have been refactored to use chants' [`next_chant`](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#methods) method so as to run more quickly. Now, `get_next_chant()` is mostly used to populate this field, within the `populate_next_chant_fields` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_next_chant_fields.py)) management command
 * inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#methods):
   * **`save()`**
   * **`display_name`** (property)
