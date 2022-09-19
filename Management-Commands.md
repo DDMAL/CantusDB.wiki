@@ -3,14 +3,19 @@ CantusDB's `main_app` app has several management commands which are kept in the 
 ## `populate` commands
 
 ### `populate_chant_and_melody_counts`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_chant_and_melody_counts.py))
 
 ### `populate_chant_fields`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_chant_fields.py))
 
 ### `populate_is_last_chant_in_feast`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_is_last_chant_in_feast.py))
 
 ### `populate_next_chant_fields`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_next_chant_fields.py))
 
 ### `populate_volpiano_new_fields`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_volpiano_new_fields.py))
 
 ## `sync` commands
 
