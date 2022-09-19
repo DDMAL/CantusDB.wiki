@@ -7,18 +7,18 @@ Occasionally, more detail is required to specify a source's provenance. In situa
 There are no views associated with Provenance objects. Provenance objects were present in OldCantus, and seem to have been used to ensure that sources' provenance fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
 
 ## Fields
-* `name`
+* **`name`**
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
-  * `date_created`
-  * `date_updated`
-  * `created_by`
-  * `last_updated_by`
+  * **`date_created`**
+  * **`date_updated`**
+  * **`created_by`**
+  * **`last_updated_by`**
 
 ## Methods
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
-  * `save()`
-  * `display_name` (property)
-  * `get_absolute_url()`
-  * `get_verbose_name()`
-  * `get_verbose_name_plural()`
-  * `get_fields_and_properties()`
+  * **`save()`**
+  * **`display_name`** (property)
+  * **`get_absolute_url()`**
+  * **`get_verbose_name()`**
+  * **`get_verbose_name_plural()`**
+  * **`get_fields_and_properties()`**
