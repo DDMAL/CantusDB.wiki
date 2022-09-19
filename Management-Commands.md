@@ -23,7 +23,7 @@ Management commands beginning with `sync` are used to [migrate data](https://git
 * **`sync_sequences`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/sync_sequences.py))
 * **`sync_sources`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/sync_sources.py))
 * honorary `sync` commands:
-  * `[add_all_users](#add_all_users)`
+  * [`add_all_users`](#add_all_users)
 
 ## other commands
 
