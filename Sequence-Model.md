@@ -58,9 +58,9 @@ Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusD
 
 ## Methods
 * inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#methods):
-  * `save()`
-  * `display_name` (property)
-  * `get_absolute_url()`
-  * `get_verbose_name()`
-  * `get_verbose_name_plural()`
-  * `get_fields_and_properties()`
+  * **`save()`**
+  * **`display_name`** (property)
+  * **`get_absolute_url()`**
+  * **`get_verbose_name()`**
+  * **`get_verbose_name_plural()`**
+  * **`get_fields_and_properties()`**
