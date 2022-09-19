@@ -13,7 +13,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`genre`**: A ForeignKey field, pointing to a [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) object
 * **`rubrics`**
 * **`analecta_hymnica`**
-* **`indexing_notes`**
+* **`indexing_notes`**: A string, used to "record any questions, comments, or information while you are indexing" (for more information, see [Fields and Content Descriptions > Indexing Notes](http://206.12.93.196/field-descriptions/#IndexingNotes)).
 * **`date`**
 * **`col1`**
 * **`col2`**
@@ -21,19 +21,19 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`ah_volume`**
 * **`source`**: A ForeignKey field, pointing to a [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model) object. Since chants in OldCantus sometimes do not include a source, `source` is optional.
 * **`cantus_id`**: a short string, usually consisting of six numeric digits (for example, `007450`), but occasionally including several pre/appended non-numeric characters (for example, `007840b`); additional rare variants on these formats also exist (for example, `a02856.1`). Cantus IDs allow researchers to compare similar chants in different manuscripts. For every Cantus ID, a canonic version of the chant is stored on Cantus Index (see, for example, [http://cantusindex.org/id/a02856.1](http://cantusindex.org/id/a02856.1))
-* **`image_link`**
+* **`image_link`**: a url to a digital image archive storing the image of the folio or page the chant is located on.
 * **`json_info`**: stores a json object encoding all the information from OldCantus on a given chant/sequence. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
-* **`marginalia`**
+* **`marginalia`**: a short string that is "utilized in some records to clarify the location of a chant on the page or folio". For more information, see [Fields and Content Descriptions > Marginalia, Other Information](http://206.12.93.196/field-descriptions/#Marginalia).
 * **`office`**: A ForeignKey field, pointing to an [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model) object. Represents the chant's liturgical occasion.
-* **`position`**
+* **`position`**: A string that "identifies the liturgical role of a particular chant"; for more information, see [Fields and Content Descriptions > Position](http://206.12.93.196/field-descriptions/#Position).
 * **`feast`**: A ForeignKey field, pointing to a [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object
-* **`mode`**: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range)
-* **`differentia`**: A short string describing a chant's differentia (neumes that follow certain chants that indicate the melodic formula used to sing the following piece of music in a service, often written above the letters "euouae", an abbreviation of "seculorum amen")
+* **`mode`**: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range). For more information, see [Fields and Content Description > Mode](http://206.12.93.196/field-descriptions/#Mode)
+* **`differentia`**: A short string describing a chant's differentia. (neumes that follow certain chants that indicate the melodic formula used to sing the following piece of music in a service, often written above the letters "euouae", an abbreviation of "seculorum amen". For more information, see [Fields and Content Descriptions > Differentia](http://206.12.93.196/field-descriptions/#Differentia))
 * **`differentia_new`**: a field inherited from OldCantus; we're not sure exactly what it's for.
-* **`finalis`**: a short string indicating the final note of a chant/sequence
-* **`extra`**
+* **`finalis`**: a single uppercase character indicating the final note of a chant/sequence
+* **`extra`**: a string: "When an indexer desires to include non-standard information in a file, it can be placed in this field". (For more information, see [Fields and Content Descriptions > Extra](http://206.12.93.196/field-descriptions/#Extra)) 
 * **`chant_range`**: a short string of volpiano encoding a chant/sequence's lowest and highest notes
-* **`addendum`**
+* **`addendum`**: a string, containing "extra information not normally included in the Cantus format" such as concordance information and psalm usages. For more information, see [Fields and Content Descriptions > Addendum](http://206.12.93.196/field-descriptions/#Addendum).
 * **`manuscript_full_text_std_spelling`**: stores a standardized version of a chant/sequence's text. Since latin spelling varied from place to place and from century to century, this field stores a version of the text using classical latin spellings of words, allowing researchers to search for chants/sequences containing a given word without having to worry about variant spellings. Compare to the `manuscript_full_text` field below.
 * **`manuscript_full_text_std_proofread`**: a boolean value indicating whether a chant/sequence's `manuscript_full_text_std_spelling` has been proofread
 * **`manuscript_full_text`**: stores the text of a chant/sequence, as it appears in the manuscript. Compare to the `manuscript_full_text_std_spelling` field above.
@@ -43,7 +43,7 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`volpiano_proofread`**: a boolean value indicating whether a chant/sequence's `volpiano` has been proofread
 * **`volpiano_notes`**: a standardized version of `volpiano`, with extraneous characters (such as clefs, accidentals, spaces and barlines) removed, repeated notes reduced to single notes, and characters indicating liquescent neumes converted to their non-liquescent version. `volpiano_notes` is used in MelodySearchView.
 * **`volpiano_intervals`**: a string encoding the melodic intervals implied by a chant/sequence's `volpiano_notes`
-* **`cao_concordances`**
+* **`cao_concordances`**: (CAO is an abbreviation of _Corpus Antiphonalium Officii_)
 * **`proofread_by`**
 * **`melody_id`**: similar to `cantus_id` above, a chant/sequence's Melody ID allows researchers to compare chants/sequences with similar melodies. Most Melody IDs consist of a Cantus ID, followed by an `m`, followed by a single numeric digit (for example, `001216m1`) Canonic versions of melodies can be found on Cantus Index (for example, [http://cantusindex.org/melody/001216m1](http://cantusindex.org/melody/001216m1))
 * **`search_vector`**: used to optimize search functionality. `update_chant_search_vector()` in `signals.py` should keep this field up-to-date as chants in the database are added/modified; the search vectors for all chants in the database can be updated by running the `populate_chant_fields` management command.
