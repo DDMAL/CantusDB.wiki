@@ -5,7 +5,7 @@ Century objects are associated with [sources](https://github.com/DDMAL/CantusDB/
 There are no views associated with Century objects. Century objects were present in OldCantus, and seem to have been used to ensure that sources' century fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields). Data on when a manuscript was created is also stored in sources' [`date` fields](https://github.com/DDMAL/CantusDB/wiki/Source-Model#fields).
 
 ## Fields
-* `name`
+* `name`: a string. Examples include '09th century', '9th century (875-900)', '10th century', '10th century (1st half)', '10th century (900-925)', and so on.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * `date_created`
   * `date_updated`
