@@ -1,4 +1,4 @@
-Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/source.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
+Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/source.py)) is a [model](https://github.com/DDMAL/CantusDB/wiki/Models) in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 A Source object represents a single manuscript or manuscript fragment containing [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)/[sequences](https://github.com/DDMAL/CantusDB/wiki/sequence-model).
 
