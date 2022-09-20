@@ -5,8 +5,8 @@ Each feast object represents a liturgical celebration that occurs during the chu
 ## Fields
 * **`name`**: a string. Examples include "Pro ordinatione Episcopi", "Mederici", "Comm. Apostolorum TQ"
 * **`description`**: A string, providing more information and occasionally explaining short forms in the `name` field. Examples include "Chants for the ordination of a bishop", "Medericus (Merry), Abbot", "Common of Apostles, Lent"
-* **`feast_code`**
-* **`notes`**
+* **`feast_code`**: a string, usually consisting of a series of numeric digits. We're waiting for researchers at OldCantus to decide on a new standard for labelling Feasts, so this may be updated soon.
+* **`notes`**: a string. Seems rarely to be used; when it is, it appears to be a reference to a book. Examples include "Holweck, p. 1033", "Holweck, p. 405"
 * **`month`**
 * **`day`**
 * **`prefix`**
