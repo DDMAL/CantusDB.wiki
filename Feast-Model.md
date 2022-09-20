@@ -1,4 +1,4 @@
-Feast ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/feast.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
+Feast ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/feast.py)) is a [model](https://github.com/DDMAL/CantusDB/wiki/Models) in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 Each feast object represents a liturgical celebration that occurs during the church year, or a service commemorating a particular event. Each [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) in the database is associated with a single feast.
 
