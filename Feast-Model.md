@@ -9,7 +9,7 @@ Each feast object represents a liturgical celebration that occurs during the chu
 * **`notes`**: a string. Seems rarely to be used; when it is, it appears to be a reference to a book. Examples include "Holweck, p. 1033", "Holweck, p. 405"
 * **`month`**
 * **`day`**
-* **`prefix`**: a two-character string representing the feast. The prefix field needs to be populated using the [add_prefix](https://github.com/DDMAL/CantusDB/wiki/Management-Commands#add_prefix) management command.
+* **`prefix`**: a two-character string representing the feast. The prefix field needs to be populated using the [`add_prefix`](https://github.com/DDMAL/CantusDB/wiki/Management-Commands#add_prefix) management command.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
   * **`date_updated`**
