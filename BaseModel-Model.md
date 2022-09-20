@@ -11,7 +11,7 @@ All models in `main_app` inherit from BaseModel: [BaseChant](https://github.com/
 ## Methods
 * **`save()`**
 * **`display_name`** (property): returns an object's string representation. `dispay_name` can be used when rendering objects in templates.
-* **`get_absolute_url()`**
+* **`get_absolute_url()`**: returns the url of the object's detail page. This method will return a string for every object, but the string will only be a working url if the object's model has an associated detail view (see [Views](https://github.com/DDMAL/CantusDB/wiki/Views)).
 * **`get_verbose_name()`**: a classmethod. Calling an object's `.get_verbose_name()` will return the object's model's verbose name.
 * **`get_verbose_name_plural()`**: a classmethod. Calling an object's `.get_verbose_name_plural()` will return the object's model's plural verbose name.
 * **`get_fields_and_properties()`**: a classmethod. Calling an object's `.get_fields_and_properties()` will return a list of all its properties and methods.
