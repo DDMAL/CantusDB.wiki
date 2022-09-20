@@ -1,4 +1,4 @@
-Provenance ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/provenance.py)) is a model in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
+Provenance ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/provenance.py)) is a [model](https://github.com/DDMAL/CantusDB/wiki/Models) in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
 Provenance objects are associated with [sources](https://github.com/DDMAL/CantusDB/wiki/Source-model). A provenance object represents the geographic area from which a source came.
 
