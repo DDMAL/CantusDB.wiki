@@ -1,5 +1,5 @@
 # Cantus DB Editor 
-Some functionalities and content are available only to logged-in users (indexers). This page lists the interface changes and new content available upon logging-in. 
+Some functionalities and content are available only to logged-in users (indexers). This page lists the interface changes and new content in OldCantus available upon logging-in. 
 
 ## Footer
 The footer is shared across all pages of the website. 
