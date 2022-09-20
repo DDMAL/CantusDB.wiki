@@ -12,11 +12,11 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`sequence_number`**: This field is used only for [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model), where it represents the relative position of a Chant on a folio. In contrast to the `sequence` property, `sequence_number` is always an integer, so it is a PositiveIntegerField.
 * **`genre`**: A ForeignKey field, pointing to a [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) object
 * **`rubrics`**
-* **`analecta_hymnica`**
+* **`analecta_hymnica`**: Used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). A string, usually a series of numeric digits, a colon, and more digits. Seems to represent volume-page# pairs in the [Analecta Hymnica Medii Aevi](https://library.hds.harvard.edu/links/analecta-hymnica-medii-aevi)
 * **`indexing_notes`**: A string, used to "record any questions, comments, or information while you are indexing" (for more information, see [Fields and Content Descriptions > Indexing Notes](http://206.12.93.196/field-descriptions/#IndexingNotes)).
 * **`date`**
 * **`col1`**, **`col2`**, **`col3`**: These fields are used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). No one is exactly sure what they do - the seem to have been inherited from the [Bower Sequence Database](https://github.com/DDMAL/CantusDB/wiki/Segment-Model).
-* **`ah_volume`**
+* **`ah_volume`**: Used only for [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequence-Model). A string, usually one or two numeric digits. Generally matches the first half of the `analecta_hymnica` field.
 * **`source`**: A ForeignKey field, pointing to a [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model) object. Since chants in OldCantus sometimes do not include a source, `source` is optional.
 * **`cantus_id`**: a short string, usually consisting of six numeric digits (for example, `007450`), but occasionally including several pre/appended non-numeric characters (for example, `007840b`); additional rare variants on these formats also exist (for example, `a02856.1`). Cantus IDs allow researchers to compare similar chants in different manuscripts. For every Cantus ID, a canonic version of the chant is stored on Cantus Index (see, for example, [http://cantusindex.org/id/a02856.1](http://cantusindex.org/id/a02856.1))
 * **`image_link`**: a url to a digital image archive storing the image of the folio or page the chant is located on.
