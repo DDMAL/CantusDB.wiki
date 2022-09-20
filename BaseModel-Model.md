@@ -9,7 +9,7 @@ All models in `main_app` inherit from BaseModel: [BaseChant](https://github.com/
 * **`last_updated_by`**: a ForeignKey field, pointing to a [User](https://github.com/DDMAL/CantusDB/wiki/User-Model) object
 
 ## Methods
-* **`save()`**
+* **`save()`**: Overwrites/extends `django.db.models.Model`'s `save()` method, running `.full_clean()` on the object before saving it.
 * **`display_name`** (property): returns an object's string representation. `dispay_name` can be used when rendering objects in templates.
 * **`get_absolute_url()`**: returns the url of the object's detail page. This method will return a string for every object, but the string will only be a working url if the object's model has an associated detail view (see [Views](https://github.com/DDMAL/CantusDB/wiki/Views)).
 * **`get_verbose_name()`**: a classmethod. Calling an object's `.get_verbose_name()` will return the object's model's verbose name.
