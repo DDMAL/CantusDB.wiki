@@ -5,7 +5,7 @@ Notation objects are associated with [sources](https://github.com/DDMAL/CantusDB
 There are no views associated with Notation objects. Notation objects were present in OldCantus, and seem to have been used to ensure that sources' notation fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
 
 ## Fields
-* **`name`**
+* **`name`**: A string. Examples include 'Dutch Rheinmass - square', 'Dutch Rheinmass (Lotharingia)', 'English - neumatic', 'English - sine neumis', 'fl (???)'
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
   * **`date_updated`**
