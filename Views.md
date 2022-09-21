@@ -71,6 +71,11 @@ It uses the `chant_confirm_delete.html` template ([code](https://github.com/DDMA
 #### CISearchView
 
 #### ChantIndexView
+The chant index view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a table listing all chants in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
+
+It can be accessed via `/index/?source=<id>` (example: [http://206.12.93.196/index/?source=123610](http://206.12.93.196/index/?source=123610)).
+
+It uses the `chant_index.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_index.html)).
 
 #### ChantEditVolpianoView
 
