@@ -1,7 +1,7 @@
 A list of views CantusDB uses.
 
 ## `main_app`
-Views related `main_app` models, as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
+Views related `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models), as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
 ### Chant views
 Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) views are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
 
@@ -27,6 +27,11 @@ It can be accessed via `/id/<cantus ID>` (example: [http://206.12.93.196/id/0079
 It uses the `chant_seq_by_cantus_id.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_seq_by_cantus_id.html)).
 
 #### ChantSearchView
+The chant search view displays a list of [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) matching the provided search terms.
+
+It can be accessed via `/chant-search/` (example: [http://206.12.93.196/chant-search/](http://206.12.93.196/chant-search/))
+
+It uses the `"chant_search.html"` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)).
 
 #### MelodySearchView
 
