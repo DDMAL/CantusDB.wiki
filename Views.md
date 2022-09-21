@@ -52,9 +52,14 @@ It uses the `chant_search.html` template ([code](https://github.com/DDMAL/Cantus
 
 The chant create view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) allows users to create new [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
 
-It can be accessed via `/chant-create/<source id>` (example: [http://206.12.93.196/chant-create/699578](http://206.12.93.196/chant-create/699578))
+It can be accessed via `/chant-create/<source id>` (example: [http://206.12.93.196/chant-create/699578](http://206.12.93.196/chant-create/699578)).
 
 It uses the `chant_create.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_create.html)).
+
+The chant create view has a number of functions defined within it, which serve to streamline the user experience of creating chants:
+- **`get_initial()`** gathers information on the chant that was most recently created in that source, allowing the `folio`, `feast`, `sequence_number`, and `image_link` fields to be pre-populated upon page load.
+- **`get_suggested_chants()`** takes the chant that was most recently created in the source, and gathers a list of Cantus IDs of chants that often follow that chant in other sources. These Cantus IDs, along with sample texts, are then displayed in the right sidebar of the page - if the user clicks on the button beneath one of these Cantus IDs, it populates many of the fields on the page using data taken from Cantus Index.
+- **`get_suggested_feasts()`** takes the feast of the chant that was most recently created in the source, and gathers a list of feasts that tend to follow that feast in other manuscripts. This allows a list of commonly-following feasts to be displayed as links beneath the "Feast:" selector, which populate that selector when clicked.
 
 #### ChantDeleteView
 
