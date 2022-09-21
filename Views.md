@@ -62,6 +62,11 @@ The chant create view has a number of functions defined within it, which serve t
 - **`get_suggested_feasts()`** takes the feast of the chant that was most recently created in the source, and gathers a list of feasts that tend to follow that feast in other manuscripts. This allows a list of commonly-following feasts to be displayed as links beneath the "Feast:" selector, which populate that selector when clicked.
 
 #### ChantDeleteView
+The chant delete view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) was created for testing purposes, providing detail on when a chant object was created and last modified, and prompting the user to confirm they wish to delete the chant.
+
+It can be accessed by replacing the `/chant/` in the url of any [chant detail](#ChantDetailView) page with `/chant-delete/` (e.g. [http://206.12.93.196/chant/699579](http://206.12.93.196/chant/699579) > [http://206.12.93.196/chant-delete/699579](http://206.12.93.196/chant-delete/699579))
+
+It uses the `chant_confirm_delete.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_confirm_delete.html)).
 
 #### CISearchView
 
