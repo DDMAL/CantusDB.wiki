@@ -1,7 +1,10 @@
 A list of views CantusDB uses.
 
 ## `main_app`
+Views related `main_app` models, as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
 ### Chant views
+Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) views are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
+
 #### ChantDetailView
 
 #### ChantListView
@@ -29,30 +32,35 @@ A list of views CantusDB uses.
 #### ChantEditSyllabificationView
 
 ### Feast views
+Views related to [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) are defined in `/main_app/views/feast.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/feast.py))
 
 #### FeastDetailView
 
 #### FeastListView
 
 ### Genre views
+Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) views are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py))
 
 #### GenreDetailView
 
 #### GenreListView
 
 ### Indexer views
+Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) views are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py))
 
 #### IndexerDetailView
 
 #### IndexerListView
 
 ### Office views
+Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) views are defined in `/main_app/views/office.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py))
 
 #### OfficeDetailView
 
 #### OfficeListView
 
 ### Sequence views
+Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Model) views are defined in `/main_app/views/sequence.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/sequence.py))
 
 #### SequenceDetailView
 
@@ -61,6 +69,7 @@ A list of views CantusDB uses.
 #### SequenceEditView
 
 ### Source views
+Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) views are defined in `/main_app/views/source.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/source.py))
 
 #### SourceDetailView
 
@@ -71,6 +80,7 @@ A list of views CantusDB uses.
 #### SourceEditView
 
 ### User views
+User views are defined in `/main_app/views/user.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/user.py))
 
 #### UserDetailView
 
@@ -83,6 +93,7 @@ A list of views CantusDB uses.
 #### CustomLoginView
 
 ### Other views
+Other views are defined in `/main_app/views/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py))
 
 #### Items Count Page
 
@@ -103,6 +114,7 @@ See [APIs > CantusDB APIs > `json_sources_export`](https://github.com/DDMAL/Cant
 See [APIs > CantusDB APIs > `json_nextchants`](https://github.com/DDMAL/CantusDB/wiki/APIs#json_nextchants).
 
 ## `articles`
+Views related to [Articles](https://github.com/DDMAL/CantusDB/wiki/Article-Model) are defined in `/articles/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views.py))
 
 ### ArticleDetailView
 
