@@ -6,7 +6,7 @@ Views related `main_app` models, as well as those related to [User](https://gith
 Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) views are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
 
 #### ChantDetailView
-The chant detail view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object. It can be accessed at `/chant/<id>` (example: [http://206.12.93.196/chant/243157](http://206.12.93.196/chant/243157)) It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html)). 
+The chant detail view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object. It can be accessed at `/chant/<id>` (example: [http://206.12.93.196/chant/243157](http://206.12.93.196/chant/243157)). It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html)). 
 
 #### ChantListView
 
