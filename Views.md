@@ -6,12 +6,25 @@ Views related `main_app` models, as well as those related to [User](https://gith
 Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) views are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
 
 #### ChantDetailView
-The chant detail view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object. It can be accessed at `/chant/<id>` (example: [http://206.12.93.196/chant/243157](http://206.12.93.196/chant/243157)). It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html)). 
+The chant detail view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object.
+
+It can be accessed at `/chant/<id>` (example: [http://206.12.93.196/chant/243157](http://206.12.93.196/chant/243157)).
+
+It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html)). 
 
 #### ChantListView
-The chant list view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) objects from a specified [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model), which can be filtered by [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model), [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model), folio and/or text using optional GET parameters. It can be accessed via `/chants/?source=<id>`, followed by any combination of `&feast=<id>`, `&genre=<id>`, `&folio=<folio>` and `&search_text=<text>` (examples: [http://206.12.93.196/chants/?source=123610](http://206.12.93.196/chants/?source=123610), [http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162](http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162)). It uses the `chant_list.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_list.html)).
+The chant list view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) objects from a specified [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model), which can be filtered by [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model), [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model), folio and/or text using optional GET parameters.
+
+It can be accessed via `/chants/?source=<id>`, followed by any combination of `&feast=<id>`, `&genre=<id>`, `&folio=<folio>` and `&search_text=<text>` (examples: [http://206.12.93.196/chants/?source=123610](http://206.12.93.196/chants/?source=123610), [http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162](http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162)).
+
+It uses the `chant_list.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_list.html)).
 
 #### ChantByCantusIDView
+The chant by Cantus ID view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of all [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) with a given Cantus ID.
+
+It can be accessed via `/id/<cantus ID>` (example: [http://206.12.93.196/id/007957](http://206.12.93.196/id/007957)).
+
+It uses the `chant_seq_by_cantus_id.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_seq_by_cantus_id.html)).
 
 #### ChantSearchView
 
