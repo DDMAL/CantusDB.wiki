@@ -37,10 +37,10 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`manuscript_full_text`**: stores the text of a chant/sequence, as it appears in the manuscript. Compare to the `manuscript_full_text_std_spelling` field above.
 * **`manuscript_full_text_proofread`**: a boolean value indicating whether a chant/sequence's `manuscript_full_text` has been proofread
 * **`manuscript_syllabized_full_text`**: an optional field storing a syllabized version of `manuscript_full_text_proofread`. It is manually set by contributors in the ChantEditSyllabificationView in situations where the syllables of a chant are not automatically parsed correctly when rendering a chant/sequence's volpiano along with its syllables.
-* **`volpiano`**: a string encoding the pitches to which the words of a chant/sequence are sung. See [Volpiano](https://github.com/DDMAL/CantusDB/wiki/Volpiano).
-* **`volpiano_proofread`**: a boolean value indicating whether a chant/sequence's `volpiano` has been proofread
+* **`volpiano`**: a string encoding the pitches to which the words of a chant are sung. See [Volpiano](https://github.com/DDMAL/CantusDB/wiki/Volpiano).
+* **`volpiano_proofread`**: a boolean value indicating whether a chant's `volpiano` has been proofread
 * **`volpiano_notes`**: a standardized version of `volpiano`, with extraneous characters (such as clefs, accidentals, spaces and barlines) removed, repeated notes reduced to single notes, and characters indicating liquescent neumes converted to their non-liquescent version. `volpiano_notes` is used in MelodySearchView.
-* **`volpiano_intervals`**: a string encoding the melodic intervals implied by a chant/sequence's `volpiano_notes`
+* **`volpiano_intervals`**: a string encoding the melodic intervals implied by a chant's `volpiano_notes`
 * **`cao_concordances`**: (CAO is an abbreviation of _Corpus Antiphonalium Officii_)
 * **`proofread_by`**: A ManyToMany field, pointing to one or more [User](https://github.com/DDMAL/CantusDB/wiki/User-model) objects, indicating which users have proofread the chant.
 * **`melody_id`**: similar to `cantus_id` above, a chant/sequence's Melody ID allows researchers to compare chants/sequences with similar melodies. Most Melody IDs consist of a Cantus ID, followed by an `m`, followed by a single numeric digit (for example, `001216m1`) Canonic versions of melodies can be found on Cantus Index (for example, [http://cantusindex.org/melody/001216m1](http://cantusindex.org/melody/001216m1))
