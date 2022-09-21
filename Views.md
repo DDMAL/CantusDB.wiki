@@ -31,11 +31,22 @@ The chant search view displays a list of [Chants](https://github.com/DDMAL/Cantu
 
 It can be accessed via `/chant-search/` (example: [http://206.12.93.196/chant-search/](http://206.12.93.196/chant-search/))
 
-It uses the `"chant_search.html"` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)).
+It uses the `"chant_search.html"` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)), which is also used by the [chant search manuscript](#chantsearchmsview) view.
 
 #### MelodySearchView
+The melody search view allows users to search for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) beginning with or containing a specified melody.
+
+It can be accessed via `/melody/` (example: [http://206.12.93.196/melody/](http://206.12.93.196/melody/)).
+
+It uses the `"melody_search.html"` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/melody_search.html)).
 
 #### ChantSearchMSView
+
+The chant search manuscript view searches for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified source.
+
+It can be accessed via `/chant-search-ms/<source id>` (example: [http://206.12.93.196/chant-search-ms/123610](http://206.12.93.196/chant-search-ms/123610)).
+
+It uses the `"chant_search.html"` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)), which is also used by the [chant search](#chantsearchview) view.
 
 #### ChantCreateView
 
