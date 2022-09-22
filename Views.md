@@ -70,6 +70,12 @@ It uses the `chant_confirm_delete.html` template ([code](https://github.com/DDMA
 
 #### CISearchView
 
+The Cantus Index search ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) view displays data from [Cantus Index](http://cantusindex.org) on all chants containing a specified string. It is not meant to be accessed directly, rather, it is meant to be launched by clicking the "Search ID" button in the "Input Tool" sidebar on the [chant create](#ChantCreateView) view, where it is used to populate the "Manuscript Reading Full Text" field.
+
+If you need to access it directly, it can be reached via `/ci-search/<string>` (example: [http://206.12.93.196/ci-search/puer](http://206.12.93.196/ci-search/puer)).
+
+It uses the `ci_search.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/ci_search.html)).
+
 #### ChantIndexView
 The chant index view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a table listing all chants in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
 
