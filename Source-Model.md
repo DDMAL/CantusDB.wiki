@@ -25,8 +25,8 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`summary`**: a string, consisting of a brief description of the manuscript.
 * **`liturgical_occasions`**: a string, usually outlining which [feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) the manuscript has chants for and indicating what pages those feasts are on.
 * **`description`**: a string, consisting of a description of the manuscript. 
-* **`selected_bibliography`**
-* **`image_link`**
+* **`selected_bibliography`**: a string, often containing html tags, listing publications that refer to the manuscript are listed. In spite of the HTML, we currently store this as plaintext.
+* **`image_link`**: a url pointing to a place where scans of the manuscript's pages can be viewed.
 * **`indexing_notes`**
 * **`indexing_date`**
 * **`json_info`**: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
