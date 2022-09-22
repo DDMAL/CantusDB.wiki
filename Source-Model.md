@@ -27,8 +27,8 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`description`**: a string, consisting of a description of the manuscript. 
 * **`selected_bibliography`**: a string, often containing html tags, listing publications that refer to the manuscript are listed. In spite of the HTML, we currently store this as plaintext.
 * **`image_link`**: a url pointing to a place where scans of the manuscript's pages can be viewed.
-* **`indexing_notes`**
-* **`indexing_date`**
+* **`indexing_notes`**: a string with notes on the indexing process, often indicating who transcribed and proofread the source.
+* **`indexing_date`**: a string indicating when the source was indexed. Examples include `Fall 2020`, `by 1997`, and `posted online November 2013; MS description posted 16 Nov 2019;`
 * **`json_info`**: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
 * **`fragmentarium_id`**
 * **`dact_id`**
