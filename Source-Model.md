@@ -3,9 +3,9 @@ Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pr
 A Source object represents a single manuscript or manuscript fragment containing [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)/[sequences](https://github.com/DDMAL/CantusDB/wiki/sequence-model).
 
 ## Fields
-* **`published`**: dictates whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
-* **`title`**
-* **`siglum`**
+* **`published`**: a Boolean field, dictating whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
+* **`title`**: a string, usually indicating where the manuscript is currently held. Examples include `Philadelphia, Free Library of Philadelphia, Lewis E M 1:16` and `Mascouche (Quebec, Canada), Private collections, D-06b7w (fragment)`.
+* **`siglum`**: a string, indicating where the source is stored. Occasionally, it duplicates the source's [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model)'s name, but more often, it consists of the source's associated RismSiglum's name followed by a shelf mark. Examples include `P-La`, `CH-Fco 2`, `F-Pn 1086`, `GB-Ob Can. Lit. 202`, and `CDN-MasQCpc D-06b7w (fragment)`.
 * **`rism_siglum`**: a ForeignKey field, pointing to a [RismSiglum](https://github.com/DDMAL/CantusDB/wiki/RismSiglum-Model) object.
 * **`provenance`**: a ForeignKey field, pointing to a [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) object. Represents the geographic area from which the source came.
 * **`provenance_notes`**: a string clarifying or adding information about the source's provenance.
@@ -22,9 +22,9 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`segment`**: a ForeignKey field, pointing to a [Segment](https://github.com/DDMAL/CantusDB/wiki/Segment-Model) object. Represents the database for which the source was initially indexed.
 * **`source_status`**: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
 * **`complete_inventory`**: has two options: "Yes", and "No".
-* **`summary`**
+* **`summary`**: a string, consisting of a brief description of the manuscript.
 * **`liturgical_occasions`**
-* **`description`**
+* **`description`**: a string, consisting of a description of the manuscript. 
 * **`selected_bibliography`**
 * **`image_link`**
 * **`indexing_notes`**
