@@ -7,7 +7,7 @@ Occasionally, more detail is required to specify a source's provenance. In situa
 There are no views associated with Provenance objects. Provenance objects were present in OldCantus, and seem to have been used to ensure that sources' provenance fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
 
 ## Fields
-* **`name`**
+* **`name`**: a string, representing the name of the place from which a source came. Examples include `York`, `Trier region`, `Lubiąż`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
   * **`date_updated`**
