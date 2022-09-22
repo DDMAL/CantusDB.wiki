@@ -23,7 +23,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`source_status`**: how far through the process of indexing/transcribing/proofreading/publishing the source is. A list of possible values of `source_status` is stored in the [`source_status_choices` attribute](#Attributes) below.
 * **`complete_inventory`**: has two options: "Yes", and "No".
 * **`summary`**: a string, consisting of a brief description of the manuscript.
-* **`liturgical_occasions`**
+* **`liturgical_occasions`**: a string, usually outlining which [feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) the manuscript has chants for and indicating what pages those feasts are on.
 * **`description`**: a string, consisting of a description of the manuscript. 
 * **`selected_bibliography`**
 * **`image_link`**
