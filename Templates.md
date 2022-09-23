@@ -16,7 +16,8 @@ Templates relating to [views in `main_app`](https://github.com/DDMAL/CantusDB/wi
   - `chant_create.html` is used to display the ChantCreate form ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/forms.py)). It extends [`base.html`](#general-templates).
 - **`chant_detail.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html))
   - `chant_detail.html` is used to display the [chant detail view](https://github.com/DDMAL/CantusDB/wiki/Views#chantdetailview). It extends [`base.html`](#general-templates).
-- **`chant_edit.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_create.html))
+- **`chant_edit.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_edit.html))
+  - `chant_edit.html` is used to display the [chant edit volpiano view](https://github.com/DDMAL/CantusDB/wiki/Views#chanteditvolpianoview). It extends [`base.html`](#general-templates).
 - **`chant_form.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_form.html))
 - **`chant_list.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_list.html))
 - **`chant_proofread.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_proofread.html))
