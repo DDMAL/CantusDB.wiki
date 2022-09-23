@@ -7,4 +7,6 @@ A few useful topics:
 
 - [Models](https://github.com/DDMAL/CantusDB/wiki/Models)
 - [Views](https://github.com/DDMAL/CantusDB/wiki/Views)
+- [Templates](https://github.com/DDMAL/CantusDB/wiki/Templates)
+- [Flatpages](https://github.com/DDMAL/CantusDB/wiki/Flatpages)
 - [Tests](https://github.com/DDMAL/CantusDB/wiki/Tests)
