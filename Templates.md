@@ -20,6 +20,7 @@ Templates relating to [views in `main_app`](https://github.com/DDMAL/CantusDB/wi
   - `chant_edit.html` is used to display the [chant edit volpiano view](https://github.com/DDMAL/CantusDB/wiki/Views#chanteditvolpianoview). It extends [`base.html`](#general-templates).
 - **`chant_form.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_form.html))
 - **`chant_list.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_list.html))
+  - `chant_list.html` is used to display the [chant list view](https://github.com/DDMAL/CantusDB/wiki/Views#chantlistview). It extends [`base.html`](#general-templates).
 - **`chant_proofread.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_proofread.html))
 - **`chant_search.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html))
 - **`chant_seq_by_cantus_id.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_seq_by_cantus_id.html))
