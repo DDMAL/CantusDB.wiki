@@ -1,15 +1,21 @@
 ## General templates
 Templates applying to the entire CantusDB project are found in `/cantusdb_project/templates/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/templates/))
 - `base.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/templates/base.html))
+  - nearly all CantusDB's other templates extend `base.html`
 - `flatpages/default.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/templates/flatpages/default.html)) (see also [Flatpages](https://github.com/DDMAL/CantusDB/wiki/Flatpages))
+  - `default.html` extends `base.html`
 
 ## `main_app`
 Templates relating to [views in `main_app`](https://github.com/DDMAL/CantusDB/wiki/Views#main_app) are found in `/cantusdb_project/main_app/templates/` ([view directory](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app/templates))
 - `403.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/403.html))
+  - `403.html` extends [`base.html`](#general-templates).
 - `404.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/404.html))
+  - `404.html` extends [`base.html`](#general-templates).
 - `chant_confirm_delete.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_confirm_delete.html))
 - `chant_create.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_create.html))
+  - `chant_create.html` is used to display the ChantCreate form ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/forms.py)). It extends [`base.html`](#general-templates).
 - `chant_detail.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_detail.html))
+  - `chant_detail.html` is used to display the [chant detail view](https://github.com/DDMAL/CantusDB/wiki/Views#chantdetailview). It extends [`base.html`](#general-templates).
 - `chant_edit.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_create.html))
 - `chant_form.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_form.html))
 - `chant_list.html` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_list.html))
