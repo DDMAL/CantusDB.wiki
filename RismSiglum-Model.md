@@ -2,7 +2,7 @@ RismSiglum ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusd
 
 RismSiglum objects are associated with [sources](https://github.com/DDMAL/CantusDB/wiki/Source-model). A RISM siglum is a unique code identifying a document and indicating where it is held. RISM stands for Répertoire International des Sources Musicales. More information about RISM sigla can be found at [https://rism.info](https://rism.info).
 
-There are no views associated with RismSiglum objects. RismSiglum objects were present in OldCantus, and seem to have been used to ensure that sources' associated RISM sigla are standardized throughout the database. In addition to having an associated RismSiglum object, [Source](https://github.com/DDMAL/CantusDB/wiki/Source-model) models contain a [`siglum` field](https://github.com/DDMAL/CantusDB/wiki/Source-model#fields), which usually duplicates the data in the RismSiglum's [`name` field](#fields) along with an appended shelfmark.
+There are no views associated with RismSiglum objects. In addition to having an associated RismSiglum object, [Source](https://github.com/DDMAL/CantusDB/wiki/Source-model) models contain a [`siglum` field](https://github.com/DDMAL/CantusDB/wiki/Source-model#fields), which usually duplicates the data in the RismSiglum's [`name` field](#fields) along with an appended shelfmark.
 
 ## Fields
 * **`name`**: A string, consisting of a RISM City/Institution code (for more information, see [https://rism.info/community/sigla/about.html](https://rism.info/community/sigla/about.html)).
