@@ -30,7 +30,7 @@ A Source object represents a single manuscript or manuscript fragment containing
 * **`indexing_notes`**: a string with notes on the indexing process, often indicating who transcribed and proofread the source.
 * **`indexing_date`**: a string indicating when the source was indexed. Examples include `Fall 2020`, `by 1997`, and `posted online November 2013; MS description posted 16 Nov 2019;`
 * **`json_info`**: stores a json object encoding all the information from OldCantus on the source. This field is populated by the `sync_chants` and `sync_sequences` [management commands](https://github.com/DDMAL/CantusDB/wiki/Management-Commands) as they pull data from OldCantus's `json-node` [API](https://github.com/DDMAL/CantusDB/wiki/APIs#oldcantus-apis).
-* **`fragmentarium_id`**
+* **`fragmentarium_id`**: a short string. Likely used to refer to items in the [Fragmentarium](https://fragmentarium.ms) database.
 * **`dact_id`**
 * **`number_of_chants`**: A tally of how many chants/sequences the source contains. This field is automatically kept up-to-date as the database changes by the `update_source_chant_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
 * **`number_of_melodies`**: A tally of how many chants in this source have volpiano. This field is automatically kept up-to-date as the database changes by the `update_source_melody_count()` function in `signals.py` ([see file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/signals.py)).
