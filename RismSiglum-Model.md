@@ -5,7 +5,7 @@ RismSiglum objects are associated with [sources](https://github.com/DDMAL/Cantus
 There are no views associated with RismSiglum objects. RismSiglum objects were present in OldCantus, and seem to have been used to ensure that sources' associated RISM sigla are standardized throughout the database. In addition to having an associated RismSiglum object, [Source](https://github.com/DDMAL/CantusDB/wiki/Source-model) models contain a [`siglum` field](https://github.com/DDMAL/CantusDB/wiki/Source-model#fields), which usually duplicates the data in the RismSiglum's [`name` field](#fields) along with an appended shelfmark.
 
 ## Fields
-* **`name`**: A string, consisting of a RISM City/Institution code (see [https://rism.info/community/sigla/about.html](https://rism.info/community/sigla/about.html))
+* **`name`**: A string, consisting of a RISM City/Institution code (for more information, see [https://rism.info/community/sigla/about.html](https://rism.info/community/sigla/about.html)).
 * **`description`**: An optional string. They seem rarely, if ever, to be used - of the three RISM sigla in the database, only three have a non-`None` `description`, and for all three, it is an empty string.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
