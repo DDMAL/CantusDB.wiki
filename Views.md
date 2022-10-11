@@ -151,6 +151,8 @@ Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) 
 
 ### Provenance views
 
+Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) views are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py))
+
 #### ProvenanceDetailView
 
 ### Sequence views
