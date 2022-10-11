@@ -2,6 +2,10 @@ Source ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pr
 
 A Source object represents a single manuscript or manuscript fragment containing [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model)/[sequences](https://github.com/DDMAL/CantusDB/wiki/sequence-model).
 
+## Views
+
+Source has a [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#sourcedetailview) view, a [List](https://github.com/DDMAL/CantusDB/wiki/Views#sourcelistview), a [Create](https://github.com/DDMAL/CantusDB/wiki/Views#sourcecreateview) view, and an [Edit](https://github.com/DDMAL/CantusDB/wiki/Views#sourceeditview) view. Sources also feature prominently on the [Century](https://github.com/DDMAL/CantusDB/wiki/Views#centurydetailview), [Notation](https://github.com/DDMAL/CantusDB/wiki/Views#notationdetailview) and [Provenance](https://github.com/DDMAL/CantusDB/wiki/Views#provenancedetailview) detail views.
+
 ## Fields
 * **`published`**: a Boolean field, dictating whether or not a source, or the chants/sequences contained within it, can be viewed by users who are not logged in. OldCantus previously used two fields to dictate whether sources/chants/sequences should be visible to anonymous users; these fields have been combined into one in CantusDB
 * **`title`**: a string, usually indicating where the manuscript is currently held. Examples include `Philadelphia, Free Library of Philadelphia, Lewis E M 1:16` and `Mascouche (Quebec, Canada), Private collections, D-06b7w (fragment)`.
