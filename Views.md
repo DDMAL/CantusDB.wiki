@@ -6,7 +6,7 @@ Views related `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models)
 
 ### Century views
 
-Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Model) views are defined in `/main_app/views/century.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py))
+Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Model) are defined in `/main_app/views/century.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py))
 
 #### CenturyDetailView
 
