@@ -13,7 +13,6 @@ Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Mode
 The Century Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py)) displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) belonging to a particular [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model).
 
 It can be accessed by clicking on the "Century" link in the right sidebar of the [Source Detail View](#SourceDetailView), or directly at `/century/<id>` (example: [http://206.12.93.196/century/3841](http://206.12.93.196/century/3841)).
-3157)).
 
 It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/century_detail.html)).
 
