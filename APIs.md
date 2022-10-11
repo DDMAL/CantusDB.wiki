@@ -33,6 +33,23 @@ Each row in the returned CSV file represents a single chant or sequence. It has 
 ### `json_melody_export`
 The JSON Melody Export API exports information on all chants/sequences in the database with a given Cantus ID in JSON format. It can be accessed via `/json-melody/<cantus_id>` (for example, [http://206.12.93.196/json-melody/002085](http://206.12.93.196/json-melody/002085)). It corresponds to OldCantus's [json-melody](#json-melody) API. It corresponds to OldCantus's [json-melody](#json-melody) API.
 
+The returned file is an array of JSON objects. Each object represents a single chant. Each object has the following keys:
+
+* `"mid"`: The value of the chant's [`melody_id` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string. 
+* `"nid"`: The chant's ID. An integer.
+* `"cid"`: The value of the chant's [`cantus_id` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"siglum"`: The value of the chant's [`siglum` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"srcnid"`: The ID of the chant's [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model#fields). An integer.
+* `"folio"`: The value of the chant's [`folio` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"incipit"`: The value of the chant's [`incipit` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"fulltext"`: The value of the chant's [`manuscript_full_text` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"volpiano"`: The value of the chant's [`volpiano` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"mode"`: The value of the chant's [`mode` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `"feast"`: The ID of the chant's [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model#fields). An integer.
+* `"office"`: The ID of the chant's [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model#fields). An integer.
+* `"genre"`: The ID of the chant's [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model#fields). An integer.
+* `"position"`: The value of the chant's [`position` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+
 ### `json_node_export`
 The JSON Node Export API exports all information on a [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model), [Sequence](https://github.com/DDMAL/CantusDB/wiki/sequence-model), [Source](https://github.com/DDMAL/CantusDB/wiki/source-model) or [Indexer](https://github.com/DDMAL/CantusDB/wiki/indexer-model) in JSON format. It can be accessed via `/json-node/<id>` (for example, [http://206.12.93.196/json-node/123610](http://206.12.93.196/json-node/123610)). It corresponds to OldCantus's [json-node](#json-node) API.
 
