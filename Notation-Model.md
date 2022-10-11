@@ -2,7 +2,7 @@ Notation ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_
 
 Notation objects are associated with [sources](https://github.com/DDMAL/CantusDB/wiki/Source-model). A notation object represents a characteristic way of writing neumes - the neume shapes used, whether or not they are drawn on staff lines, and so on.
 
-There are no views associated with Notation objects. Notation objects were present in OldCantus, and seem to have been used to ensure that sources' notation fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
+Notation objects were present in OldCantus, where they were used to ensure that sources' notation fields are standardized throughout the database (whereas they might not be standardized if they had been represented as text fields).
 
 ## Fields
 * **`name`**: A string. Examples include 'Dutch Rheinmass - square', 'Dutch Rheinmass (Lotharingia)', 'English - neumatic', 'English - sine neumis', 'fl (???)'
