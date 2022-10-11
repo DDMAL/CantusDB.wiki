@@ -10,7 +10,12 @@ Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Mode
 
 #### CenturyDetailView
 
-The Century Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py)) displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) belonging to a particular [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model). It can be accessed by clicking on the "Notation" link in the right sidebar of the [Source Detail View](#SourceDetailView), or directly at `/century/<id>` (example: [http://206.12.93.196/century/3841](http://206.12.93.196/century/3841))
+The Century Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py)) displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) belonging to a particular [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model).
+
+It can be accessed by clicking on the "Century" link in the right sidebar of the [Source Detail View](#SourceDetailView), or directly at `/century/<id>` (example: [http://206.12.93.196/century/3841](http://206.12.93.196/century/3841)).
+3157)).
+
+It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/century_detail.html)).
 
 ### Chant views
 
@@ -18,7 +23,7 @@ Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) vi
 
 #### ChantDetailView
 
-The chant detail view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object.
+The Chant Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays information on a single [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) object.
 
 It can be accessed at `/chant/<id>` (example: [http://206.12.93.196/chant/243157](http://206.12.93.196/chant/243157)).
 
@@ -26,7 +31,7 @@ It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/Cantus
 
 #### ChantListView
 
-The chant list view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) objects from a specified [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model), which can be filtered by [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model), [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model), folio and/or text using optional GET parameters.
+The Chant List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) objects from a specified [Source](https://github.com/DDMAL/CantusDB/wiki/Source-Model), which can be filtered by [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model), [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model), folio and/or text using optional GET parameters.
 
 It can be accessed via `/chants/?source=<id>`, followed by any combination of `&feast=<id>`, `&genre=<id>`, `&folio=<folio>` and `&search_text=<text>` (examples: [http://206.12.93.196/chants/?source=123610](http://206.12.93.196/chants/?source=123610), [http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162](http://206.12.93.196/chants/?source=123610&feast=1975&search_text=audivi&genre=162)).
 
@@ -34,7 +39,7 @@ It uses the `chant_list.html` template ([code](https://github.com/DDMAL/CantusDB
 
 #### ChantByCantusIDView
 
-The chant by Cantus ID view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of all [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) with a given Cantus ID.
+The Chant by Cantus ID View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of all [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) with a given Cantus ID.
 
 It can be accessed via `/id/<cantus ID>` (example: [http://206.12.93.196/id/007957](http://206.12.93.196/id/007957)).
 
@@ -42,7 +47,7 @@ It uses the `chant_seq_by_cantus_id.html` template ([code](https://github.com/DD
 
 #### ChantSearchView
 
-The chant search view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) matching the provided search terms.
+The Chant Search View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) matching the provided search terms.
 
 It can be accessed via `/chant-search/` (example: [http://206.12.93.196/chant-search/](http://206.12.93.196/chant-search/))
 
@@ -50,7 +55,7 @@ It uses the `chant_search.html` template ([code](https://github.com/DDMAL/Cantus
 
 #### MelodySearchView
 
-The melody search view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) allows users to search for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) beginning with or containing a specified melody.
+The Melody Search View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) allows users to search for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) beginning with or containing a specified melody.
 
 It can be accessed via `/melody/` (example: [http://206.12.93.196/melody/](http://206.12.93.196/melody/)).
 
@@ -58,15 +63,15 @@ It uses the `melody_search.html` template ([code](https://github.com/DDMAL/Cantu
 
 #### ChantSearchMSView
 
-The chant search manuscript view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) searches for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
+The Chant Search Manuscript View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) searches for [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
 
 It can be accessed via `/chant-search-ms/<source id>` (example: [http://206.12.93.196/chant-search-ms/123610](http://206.12.93.196/chant-search-ms/123610)).
 
-It uses the `chant_search.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)), which is also used by the [chant search](#chantsearchview) view.
+It uses the `chant_search.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)), which is also used by the [Chant Search View](#chantsearchview).
 
 #### ChantCreateView
 
-The chant create view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) allows users to create new [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
+The Chant Create View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) allows users to create new [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
 
 It can be accessed via `/chant-create/<source id>` (example: [http://206.12.93.196/chant-create/699578](http://206.12.93.196/chant-create/699578)).
 
@@ -79,7 +84,7 @@ The chant create view has a number of functions defined within it, which serve t
 
 #### ChantDeleteView
 
-The chant delete view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) was created for testing purposes, providing detail on when a chant object was created and last modified, and prompting the user to confirm they wish to delete the chant.
+The Chant Delete View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) was created for testing purposes, providing detail on when a chant object was created and last modified, and prompting the user to confirm they wish to delete the chant.
 
 It can be accessed by replacing the `/chant/` in the url of any [chant detail](#ChantDetailView) page with `/chant-delete/` (e.g. [http://206.12.93.196/chant/699579](http://206.12.93.196/chant/699579) > [http://206.12.93.196/chant-delete/699579](http://206.12.93.196/chant-delete/699579))
 
@@ -87,7 +92,7 @@ It uses the `chant_confirm_delete.html` template ([code](https://github.com/DDMA
 
 #### CISearchView
 
-The Cantus Index search ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) view displays data from [Cantus Index](http://cantusindex.org) on all chants containing a specified string. It is not meant to be accessed directly, rather, it is meant to be launched by clicking the "Search ID" button in the "Input Tool" sidebar on the [chant create](#ChantCreateView) view, where it is used to populate the "Manuscript Reading Full Text" field.
+The Cantus Index Search View  ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays data from [Cantus Index](http://cantusindex.org) on all chants containing a specified string. It is not meant to be accessed directly, rather, it is meant to be launched by clicking the "Search ID" button in the "Input Tool" sidebar on the [chant create](#ChantCreateView) view, where it is used to populate the "Manuscript Reading Full Text" field.
 
 If you need to access it directly, it can be reached via `/ci-search/<string>` (example: [http://206.12.93.196/ci-search/puer](http://206.12.93.196/ci-search/puer)).
 
@@ -95,7 +100,7 @@ It uses the `ci_search.html` template ([code](https://github.com/DDMAL/CantusDB/
 
 #### ChantIndexView
 
-The chant index view ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a table listing all chants in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
+The Chant Index View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a table listing all chants in a specified [source](https://github.com/DDMAL/CantusDB/wiki/Source-Model).
 
 It can be accessed via `/index/?source=<id>` (example: [http://206.12.93.196/index/?source=123610](http://206.12.93.196/index/?source=123610)).
 
