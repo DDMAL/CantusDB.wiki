@@ -53,6 +53,8 @@ The returned file is an array of JSON objects. Each object represents a single c
 ### `json_node_export`
 The JSON Node Export API exports all information on a [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model), [Sequence](https://github.com/DDMAL/CantusDB/wiki/sequence-model), [Source](https://github.com/DDMAL/CantusDB/wiki/source-model) or [Indexer](https://github.com/DDMAL/CantusDB/wiki/indexer-model) in JSON format. It can be accessed via `/json-node/<id>` (for example, [http://206.12.93.196/json-node/123610](http://206.12.93.196/json-node/123610)). It corresponds to OldCantus's [json-node](#json-node) API.
 
+JSON Node Export returns a single JSON object containing the values of all the fields of the specified Chant, Sequence, Source or Indexer. The JSON object's keys are the names of the fields of the Chant/etc. in question. For more information on these keys and values, refer to the "Fields" sections of the wiki pages on [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model#fields), [Sequences](https://github.com/DDMAL/CantusDB/wiki/sequence-model#fields), [Sources](https://github.com/DDMAL/CantusDB/wiki/source-model#fields) and [Indexers](https://github.com/DDMAL/CantusDB/wiki/indexer-model#fields).
+
 ### `json_sources_export`
 The JSON Sources Export API exports information on each published source in the database in JSOn format. For each source, it includes the source's `id` along with a link to the source's [CSV Export](https://github.com/DDMAL/CantusDB/wiki/APIs#csv_export). It can be accessed via `/json-sources` (for example, [http://206.12.93.196/json-sources/](http://206.12.93.196/json-sources/)). It corresponds to OldCantus's [json-sources](#json-sources) API.
 
