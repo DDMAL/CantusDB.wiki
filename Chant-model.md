@@ -4,6 +4,24 @@ Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/w
 
 ## Views
 
+Chant has many views:
+
+* [Chant Detail View](https://github.com/DDMAL/CantusDB/wiki/Views#chantdetailview)
+* [Chant List View](https://github.com/DDMAL/CantusDB/wiki/Views#chantlistview)
+* [Chant by Cantus ID View](https://github.com/DDMAL/CantusDB/wiki/Views#chantbycantusidview)
+* [Chant by Cantus ID View](https://github.com/DDMAL/CantusDB/wiki/Views#chantbycantusidview)
+* [Chant Search View](https://github.com/DDMAL/CantusDB/wiki/Views#chantsearchview)
+* [Melody Search View](https://github.com/DDMAL/CantusDB/wiki/Views#melodysearchview)
+* [Chant by Cantus ID View](https://github.com/DDMAL/CantusDB/wiki/Views#chantbycantusidview)
+* [Chant Search Manuscript View](https://github.com/DDMAL/CantusDB/wiki/Views#chantsearchmsview)
+* [Chant Create View](https://github.com/DDMAL/CantusDB/wiki/Views#chantcreateview)
+* [Chant Delete View](https://github.com/DDMAL/CantusDB/wiki/Views#chantdeleteview)
+* [Cantus Index Search View](https://github.com/DDMAL/CantusDB/wiki/Views#cisearchview)
+* [Chant Index View](https://github.com/DDMAL/CantusDB/wiki/Views#chantindexview)
+* [Chant Edit Volpiano View](https://github.com/DDMAL/CantusDB/wiki/Views#chanteditvolpianoview)
+* [Chant Proofread View](https://github.com/DDMAL/CantusDB/wiki/Views#chantproofreadview)
+* [Chant Edit Syllabification View](https://github.com/DDMAL/CantusDB/wiki/Views#chanteditsyllabificationview)
+
 ## Fields
 * inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#fields):
   * **`visible_status`**
