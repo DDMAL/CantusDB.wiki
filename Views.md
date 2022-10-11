@@ -2,7 +2,7 @@ A list of views CantusDB uses.
 
 ## `main_app`
 
-Views related `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models), as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
+Views related to `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models), as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
 
 ### Century views
 
