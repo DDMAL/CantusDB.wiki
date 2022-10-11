@@ -137,6 +137,8 @@ Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model
 
 ### Notation views
 
+Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) views are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py))
+
 #### NotationDetailView
 
 ### Office views
