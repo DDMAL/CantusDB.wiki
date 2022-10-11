@@ -2,6 +2,8 @@ Feast ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pro
 
 Each feast object represents a liturgical celebration that occurs during the church year, or a service commemorating a particular event. Each [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) in the database is associated with a single feast.
 
+## Views
+
 ## Fields
 * **`name`**: a string. Examples include "Pro ordinatione Episcopi", "Mederici", "Comm. Apostolorum TQ"
 * **`description`**: a string, providing more information and occasionally explaining short forms in the `name` field. Examples include "Chants for the ordination of a bishop", "Medericus (Merry), Abbot", "Common of Apostles, Lent"
