@@ -4,7 +4,7 @@ Provenance objects are associated with [sources](https://github.com/DDMAL/Cantus
 
 Occasionally, more detail is required to specify a source's provenance. In situations where existing Provenance objects are too simple or too coarse-grained to accurately represent a source's provenance, further information is stored in a source's [`.provenance_notes` field](https://github.com/DDMAL/CantusDB/wiki/Source-Model#fields).
 
-There are no views associated with Provenance objects. Provenance objects were present in OldCantus, and seem to have been used to ensure that sources' provenance fields are standardized throughout the database (whereas they might not be standardized if they are represented as text fields).
+Provenance objects were present in OldCantus, where they were used to ensure that sources' provenance fields are standardized throughout the database (whereas they might not be standardized if had they been represented as text fields).
 
 ## Fields
 * **`name`**: a string, representing the name of the place from which a source came. Examples include `York`, `Trier region`, `Lubiąż`
