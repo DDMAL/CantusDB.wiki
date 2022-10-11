@@ -2,6 +2,8 @@ Office ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pr
 
 Offices are associated with individual [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model). Office objects represent liturgical events that occurred at set times during the day; any particular chant would be sung on a specific day of the year at a specific office on that day. For more information on liturgical offices, refer to the Wikipedia article on [canonical hours](https://en.wikipedia.org/wiki/Canonical_hours#Western_rites).
 
+## Views
+
 ## Fields
 * **`name`**: a short string: a one- or two-character abbreviation used to identify a specific office (for example, `C` represents Compline while `V2` represents Second Vespers.
 * **`description`**: a string: the name of the office spelled in full (e.g. `Compline`, `Second Vespers`), or a description/clarification of the `name` field (for example, the description of the office with name `AD` is `Unknown Office (à déterminer)`)
