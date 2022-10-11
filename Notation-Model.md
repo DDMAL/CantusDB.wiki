@@ -6,6 +6,8 @@ Notation objects were present in OldCantus, where they were used to ensure that 
 
 ## Views
 
+Notation objects have a single view: The [Notation Detail View](https://github.com/DDMAL/CantusDB/wiki/Views#notationdetailview).
+
 ## Fields
 * **`name`**: A string. Examples include 'Dutch Rheinmass - square', 'Dutch Rheinmass (Lotharingia)', 'English - neumatic', 'English - sine neumis', 'fl (???)'
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
