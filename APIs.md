@@ -63,7 +63,9 @@ The JSON Sources Export API exports information on each published [Source](https
 The returned file consists of a single JSON object. Each key in the object is the id of one of the database's sources. Each value is a JSON object with a single key-value pair. This single key is always `"csv"`, and the value is a link to the source's [CSV Export View](https://github.com/DDMAL/CantusDB/wiki/APIs#csv_export). This structure replicates the structure of OldCantus's [json-sources](#json-sources) API.
 
 ### `json_nextchants`
-The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It returns a list of Cantus IDs along with a tally of how many times chants with that Cantus ID followed chants with the given Cantus ID in the database. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b)). It corresponds to OldCantus's [json-nextchants](#json-nextchants) API.
+The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b)). It corresponds to OldCantus's [json-nextchants](#json-nextchants) API.
+
+The returned file consists of a single JSON object. Each key in the object is a Cantus ID, and each value is a tally of how many times a chant with that Cantus ID followed a chant with the specified Cantus ID in the database. 
 
 ## OldCantus APIs
 
