@@ -2,6 +2,8 @@ Chant ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_pro
 
 Chant inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model) model: both the Chant model and the [Sequence](https://github.com/DDMAL/CantusDB/wiki/Sequence-model) model must have the same fields. The reason is that we want both chants and sequences to appear in chant-search results and thus have to do a `union` operation on two querysets from the two models. Django allows us to do that only if they have the exact same fields. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
 
+## Views
+
 ## Fields
 * inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#fields):
   * **`visible_status`**
