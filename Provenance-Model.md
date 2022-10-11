@@ -8,6 +8,8 @@ Provenance objects were present in OldCantus, where they were used to ensure tha
 
 ## Views
 
+Provenances have a single view: the [Provenance Detail View](https://github.com/DDMAL/CantusDB/wiki/Views#provenancedetailview).
+
 ## Fields
 * **`name`**: a string, representing the name of the place from which a source came. Examples include `York`, `Trier region`, `Lubiąż`
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
