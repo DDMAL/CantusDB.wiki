@@ -4,6 +4,8 @@ Offices are associated with individual [chants](https://github.com/DDMAL/CantusD
 
 ## Views
 
+Office has a [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#officedetailview) view and a [List](https://github.com/DDMAL/CantusDB/wiki/Views#officelistview) view.
+
 ## Fields
 * **`name`**: a short string: a one- or two-character abbreviation used to identify a specific office (for example, `C` represents Compline while `V2` represents Second Vespers.
 * **`description`**: a string: the name of the office spelled in full (e.g. `Compline`, `Second Vespers`), or a description/clarification of the `name` field (for example, the description of the office with name `AD` is `Unknown Office (à déterminer)`)
