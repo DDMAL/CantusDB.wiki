@@ -6,7 +6,11 @@ Views related `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models)
 
 ### Century views
 
+Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Model) views are defined in `/main_app/views/century.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py))
+
 #### CenturyDetailView
+
+The Century Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py)) displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) belonging to a particular [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model). It can be accessed by clicking on the "Notation" link in the right sidebar of the [Source Detail View](#SourceDetailView), or directly at `/century/<id>` (example: [http://206.12.93.196/century/3841](http://206.12.93.196/century/3841))
 
 ### Chant views
 
