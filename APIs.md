@@ -4,6 +4,32 @@ CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.
 ### `csv_export`
 The CSV Export API is used to share information for all chants/sequences in a source in CSV format. It can be accessed via `/csv/<source_id>` (for example, [http://206.12.93.196/csv/123610](http://206.12.93.196/csv/123610)). It corresponds to OldCantus's [csv](#csv) API.
 
+Each row in the returned CSV file represents a single chant or sequence. It has the following columns:
+
+* `siglum`: The value of the chant's [`siglum` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `marginalia`: The value of the chant's [`marginalia` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `folio`: The value of the chant's [`folio` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `sequence`: The value of the chant's [`sequence_number` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). An integer.
+* `incipit`: The value of the chant's [`incipit` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `feast`: The [`name` field](https://github.com/DDMAL/CantusDB/wiki/Feast-Model#fields) of the chant's [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model). A string.
+* `office`: The [`name` field](https://github.com/DDMAL/CantusDB/wiki/Office-Model#fields) of the chant's [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model). A string.
+* `genre`: The [`name` field](https://github.com/DDMAL/CantusDB/wiki/Genre-Model#fields) of the chant's [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model). A string.
+* `position`: The value of the chant's [`position` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `cantus_id`: The value of the chant's [`cantus_id` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `mode`: The value of the chant's [`mode` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `finalis`: The value of the chant's [`folio` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `differentia`: The value of the chant's [`differentia` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `differentia_new`: The value of the chant's [`differentia_new` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `fulltext_standardized`: The value of the chant's [`manuscript_full_text_std_spelling` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `fulltext_ms`: The value of the chant's [`manuscript_full_text` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `volpiano`: The value of the chant's [`volpiano` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `image_link`: The value of the chant's [`manuscript_full_text` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A URL.
+* `melody_id`: The value of the chant's [`melody_id` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `cao_concordances`: The value of the chant's [`cao_concordances` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `addendum`: The value of the chant's [`addendum` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `extra`: The value of the chant's [`extra` field](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#fields). A string.
+* `node_id`: The chant's ID. An integer.
+
 ### `json_melody_export`
 The JSON Melody Export API exports information on all chants/sequences in the database with a given Cantus ID in JSON format. It can be accessed via `/json-melody/<cantus_id>` (for example, [http://206.12.93.196/json-melody/002085](http://206.12.93.196/json-melody/002085)). It corresponds to OldCantus's [json-melody](#json-melody) API. It corresponds to OldCantus's [json-melody](#json-melody) API.
 
