@@ -6,6 +6,8 @@ Century objects were present in OldCantus, and ensure that sources' century fiel
 
 ## Views
 
+Century objects have a single view: The [Century Detail View](https://github.com/DDMAL/CantusDB/wiki/Views#centurydetailview).
+
 ## Fields
 * **`name`**: a string. Examples include '09th century', '9th century (875-900)', '10th century', '10th century (1st half)', '10th century (900-925)', and so on.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
