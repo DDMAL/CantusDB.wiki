@@ -2,6 +2,8 @@ Indexer ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_p
 
 ## Views
 
+Indexer has a [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#indexerdetailview) view and a [List](https://github.com/DDMAL/CantusDB/wiki/Views#indexerlistview) view.
+
 ## Fields
 * `given_name`
 * `family_name`
