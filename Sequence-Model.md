@@ -4,6 +4,8 @@ Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusD
 
 ## Views
 
+Sequence has [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#sequencedetailview), [List](https://github.com/DDMAL/CantusDB/wiki/Views#sequencelistview) and [Edit](https://github.com/DDMAL/CantusDB/wiki/Views#sequenceeditview) views.
+
 ## Fields
 * inherited from [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model#fields):
   * **`visible_status`**
