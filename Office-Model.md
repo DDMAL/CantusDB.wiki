@@ -1,6 +1,6 @@
 Office ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/office.py)) is a [model](https://github.com/DDMAL/CantusDB/wiki/Models) in the `main_app` app. It inherits from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-model).
 
-Offices are associated with individual [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model). Office objects represent liturgical events that occurred at set times during the day; any particular chant would be sung on a specific day of the year at a specific office on that day. For more information on liturgical offices, refer to the Wikipedia article on [canonical hours](https://en.wikipedia.org/wiki/Canonical_hours#Western_rites).
+Offices are associated with individual [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model). Office objects represent liturgical events that occur at set times during the day; any particular chant is sung on a specific day of the year at a specific office on that day. For more information on liturgical offices, refer to the Wikipedia article on [canonical hours](https://en.wikipedia.org/wiki/Canonical_hours#Western_rites).
 
 ## Views
 
