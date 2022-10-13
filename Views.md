@@ -185,6 +185,9 @@ Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) 
 
 #### SourceEditView
 
+#### Source Edit Chants View
+The Source Edit Chants View is the primary view for editing chants. For more information, see [SourceEditChantsView](#SourceEditChantsVeiw) above.
+
 ### User views
 
 User views are defined in `/main_app/views/user.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/user.py))
