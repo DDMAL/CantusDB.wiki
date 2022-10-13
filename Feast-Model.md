@@ -4,6 +4,8 @@ Each feast object represents a liturgical celebration that occurs during the chu
 
 ## Views
 
+Feast has a [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#feastdetailview) view and a [List](https://github.com/DDMAL/CantusDB/wiki/Views#feastlistview) view.
+
 ## Fields
 * **`name`**: a string. Examples include "Pro ordinatione Episcopi", "Mederici", "Comm. Apostolorum TQ"
 * **`description`**: a string, providing more information and occasionally explaining short forms in the `name` field. Examples include "Chants for the ordination of a bishop", "Medericus (Merry), Abbot", "Common of Apostles, Lent"
