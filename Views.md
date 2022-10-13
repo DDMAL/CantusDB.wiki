@@ -18,7 +18,7 @@ It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/Cantus
 
 ### Chant views
 
-Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) views are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
+Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
 
 #### ChantDetailView
 
@@ -121,7 +121,7 @@ Views related to [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) ar
 
 ### Genre views
 
-Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) views are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py))
+Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py))
 
 #### GenreDetailView
 
@@ -129,7 +129,7 @@ Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) v
 
 ### Indexer views
 
-Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) views are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py))
+Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py))
 
 #### IndexerDetailView
 
@@ -137,13 +137,13 @@ Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model
 
 ### Notation views
 
-Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) views are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py))
+Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py))
 
 #### NotationDetailView
 
 ### Office views
 
-Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) views are defined in `/main_app/views/office.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py))
+Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) are defined in `/main_app/views/office.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py))
 
 #### OfficeDetailView
 
@@ -151,13 +151,13 @@ Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) 
 
 ### Provenance views
 
-Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) views are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py))
+Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py))
 
 #### ProvenanceDetailView
 
 ### Sequence views
 
-Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Model) views are defined in `/main_app/views/sequence.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/sequence.py))
+Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Model) are defined in `/main_app/views/sequence.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/sequence.py))
 
 #### SequenceDetailView
 
@@ -167,7 +167,7 @@ Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Mo
 
 ### Source views
 
-Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) views are defined in `/main_app/views/source.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/source.py))
+Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) are defined in `/main_app/views/source.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/source.py))
 
 #### SourceDetailView
 
