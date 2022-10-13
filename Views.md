@@ -135,6 +135,12 @@ Views related to [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) ar
 
 #### FeastDetailView
 
+The Feast Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/feast.py)) displays information on a single [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object. It also displays a list of chants associated with the feast, and a list of sources that include chants for that feast.
+
+It can be accessed at `/feast/<id>` (example: [http://206.12.93.196/feast/2311](http://206.12.93.196/feast/2311)).
+
+It uses the `feast_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/feast_detail.html)).
+
 #### FeastListView
 
 ### Genre views
