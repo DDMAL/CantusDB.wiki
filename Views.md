@@ -143,6 +143,12 @@ It uses the `feast_detail.html` template ([code](https://github.com/DDMAL/Cantus
 
 #### FeastListView
 
+The Feast List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/feast.py)) displays a filterable list of all [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) in the database.
+
+It can be accessed at `/feasts/` (example: [http://206.12.93.196/feasts](http://206.12.93.196/feasts)). Filtering is specified by appending various query parameters to the url.
+
+It uses the `feast_list` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/feast_list.html)).
+
 ### Genre views
 
 Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py))
