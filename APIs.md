@@ -85,3 +85,6 @@ Corresponds to CantusDB's [json_sources](#json_sources) API. It can be accessed 
 
 ### `json_nextchants`
 Corresponds to CantusDB's [json_nextchants](#json_nextchants) API. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://cantus.uwaterloo.ca/json-nextchants/007840b](http://cantus.uwaterloo.ca/json-nextchants/007840b)).
+
+### `json-cid`
+It can be accessed `/json-cid/<cantus_id>` (for example, [https://cantus.uwaterloo.ca/json-cid/006583a](https://cantus.uwaterloo.ca/json-cid/006583a)). The format seems similar to Cantus Index's `json-con` concordances API, so it is probably used by CI for compiling its list of concordances.
