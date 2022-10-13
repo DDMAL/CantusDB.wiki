@@ -105,7 +105,15 @@ It can be accessed via `/index/?source=<id>` (example: [http://206.12.93.196/ind
 
 It uses the `chant_index.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_index.html)).
 
-#### ChantEditVolpianoView
+#### SourceEditChantsView
+
+The Source Edit Chants View is the main view for editing [chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model).
+
+It can be accessed via `/edit-chants/<source id>` (example: [http://206.12.93.196/edit-chants/699578](http://206.12.93.196/edit-chants/699578). Optional ?folio=<folio> and ?feast=<feast ID> query strings can be appended to the URL, which filter results from the source by feast and folio respectively. To actively edit a chant, a ?pk=<chant ID> query string is included in the URL; in order for this to work, either a feast or a folio must be specified among the query parameters.
+
+It uses the `chant_edit.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_edit.html)).
+
+This view used to be called, confusingly, ChantEditVolpianoView. It is now called the Source Edit Chants View because TODO
 
 #### ChantProofreadView
 
