@@ -117,7 +117,7 @@ This view used to be called (confusingly, as there was also a ChantEditView in t
 
 #### ChantProofreadView
 
-The Chant Proofread View is similar to the [Source Edit Chants View](#sourceeditchantsview) - the main difference is that in addition to all the fields on the Source Edit Chants View, there are checkboxes to change the proofread status of several fields. URLs are formed in the same manner as the Source Edit Chants View, substituting `/proofread-chant` for `/edit-chants`.
+The Chant Proofread View is similar to the [Source Edit Chants View](#sourceeditchantsview) - the main difference is that in addition to many of the fields on the Source Edit Chants View, there are checkboxes to change the proofread status of several fields. URLs are formed in the same manner as the Source Edit Chants View, substituting `/proofread-chant` for `/edit-chants`.
 
 It uses the `chant_proofread.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_proofread.html)).
 
