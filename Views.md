@@ -186,7 +186,7 @@ Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) 
 #### SourceEditView
 
 #### Source Edit Chants View
-The Source Edit Chants View is the primary view for editing chants. For more information, see [SourceEditChantsView](#sourceeditchantsveiw) above.
+The Source Edit Chants View is the primary view for editing chants. For more information, see [SourceEditChantsView](#sourceeditchantsview) above.
 
 ### User views
 
