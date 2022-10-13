@@ -113,7 +113,7 @@ It can be accessed via `/edit-chants/<source id>` (example: [http://206.12.93.19
 
 It uses the `chant_edit.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_edit.html)).
 
-This view used to be called, confusingly, ChantEditVolpianoView. It is now called the Source Edit Chants View because TODO
+This view used to be called (confusingly, as there was also a ChantEditView in the past) ChantEditVolpianoView. It is now called the Source Edit Chants View: the main part of its URL is a Source ID, and it allows editing of all chants within a source. It lives in views/chants.py because it is the primary view for editing chants.
 
 #### ChantProofreadView
 
