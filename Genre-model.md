@@ -4,6 +4,8 @@ Genres are associated with individual [Chants](https://github.com/DDMAL/CantusDB
 
 ## Views
 
+Genre has a [Detail](https://github.com/DDMAL/CantusDB/wiki/Views#genredetailview) view and a [List](https://github.com/DDMAL/CantusDB/wiki/Views#genrelistview) view.
+
 ## Fields
 * **`name`**: a short string: one or several characters identifying a specific genre. Examples: `R`, `Ite`, `L`
 * **`description`**: a string: the name of the genre spelled out in full, sometimes along with a brief description. Examples: `Responsory`, `Ite missa est`, `Lesson (when fully written out and notated)`.
