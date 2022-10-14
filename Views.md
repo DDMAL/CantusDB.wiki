@@ -2,11 +2,11 @@ A list of views CantusDB uses.
 
 ## `main_app`
 
-Views related to `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models), as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/))
+Views related to `main_app` [models](https://github.com/DDMAL/CantusDB/wiki/Models), as well as those related to [User](https://github.com/DDMAL/CantusDB/wiki/User-Model), are defined in `/main_app/views/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/)).
 
 ### Century views
 
-Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Model) are defined in `/main_app/views/century.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py))
+Views related to [Centuries](https://github.com/DDMAL/CantusDB/wiki/Century-Model) are defined in `/main_app/views/century.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/century.py)).
 
 #### CenturyDetailView
 
@@ -18,7 +18,7 @@ It uses the `chant_detail.html` template ([code](https://github.com/DDMAL/Cantus
 
 ### Chant views
 
-Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py))
+Views related to [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) are defined in `/main_app/views/chant.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)).
 
 #### ChantDetailView
 
@@ -48,7 +48,7 @@ It uses the `chant_seq_by_cantus_id.html` template ([code](https://github.com/DD
 
 The Chant Search View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) displays a list of [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) matching the provided search terms.
 
-It can be accessed via `/chant-search/` (example: [http://206.12.93.196/chant-search/](http://206.12.93.196/chant-search/))
+It can be accessed via `/chant-search/` (example: [http://206.12.93.196/chant-search/](http://206.12.93.196/chant-search/)).
 
 It uses the `chant_search.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_search.html)), which is also used by the [chant search manuscript](#chantsearchmsview) view.
 
@@ -85,7 +85,7 @@ The chant create view has a number of functions defined within it, which serve t
 
 The Chant Delete View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/chant.py)) was created for testing purposes, providing detail on when a chant object was created and last modified, and prompting the user to confirm they wish to delete the chant.
 
-It can be accessed by replacing the `/chant/` in the url of any [chant detail](#ChantDetailView) page with `/chant-delete/` (e.g. [http://206.12.93.196/chant/699579](http://206.12.93.196/chant/699579) > [http://206.12.93.196/chant-delete/699579](http://206.12.93.196/chant-delete/699579))
+It can be accessed by replacing the `/chant/` in the url of any [chant detail](#ChantDetailView) page with `/chant-delete/` (e.g. [http://206.12.93.196/chant/699579](http://206.12.93.196/chant/699579) > [http://206.12.93.196/chant-delete/699579](http://206.12.93.196/chant-delete/699579)).
 
 It uses the `chant_confirm_delete.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_confirm_delete.html)).
 
@@ -125,13 +125,13 @@ It uses the `chant_proofread.html` template ([code](https://github.com/DDMAL/Can
 
 The Chant Edit Syllabification View is used to edit the syllabified text of a chant, so that it displays properly when aligned with the chant's volpiano.
 
-It is usually accessed via a link at the bottom of the [Source Edit Chants View](#sourceeditchantsview). It can be accessed via `/edit-syllabification/<chant id>` (example: [http://206.12.93.196/edit-syllabification/702098](http://206.12.93.196/edit-syllabification/702098))
+It is usually accessed via a link at the bottom of the [Source Edit Chants View](#sourceeditchantsview). It can be accessed via `/edit-syllabification/<chant id>` (example: [http://206.12.93.196/edit-syllabification/702098](http://206.12.93.196/edit-syllabification/702098)).
 
 It uses the `chant_syllabification_edit.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/chant_syllabification_edit.html)).
 
 ### Feast views
 
-Views related to [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) are defined in `/main_app/views/feast.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/feast.py))
+Views related to [Feasts](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) are defined in `/main_app/views/feast.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/feast.py)).
 
 #### FeastDetailView
 
@@ -151,7 +151,7 @@ It uses the `feast_list` template ([code](https://github.com/DDMAL/CantusDB/blob
 
 ### Genre views
 
-Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py))
+Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) are defined in `/main_app/views/genre.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py)).
 
 #### GenreDetailView
 
@@ -165,7 +165,7 @@ It uses the `genre_list` template ([code](https://github.com/DDMAL/CantusDB/blob
 
 ### Indexer views
 
-Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py))
+Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py)).
 
 #### IndexerDetailView
 
@@ -173,13 +173,13 @@ Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model
 
 ### Notation views
 
-Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py))
+Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py)).
 
 #### NotationDetailView
 
 ### Office views
 
-Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) are defined in `/main_app/views/office.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py))
+Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) are defined in `/main_app/views/office.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py)).
 
 #### OfficeDetailView
 
@@ -187,13 +187,13 @@ Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) 
 
 ### Provenance views
 
-Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py))
+Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py)).
 
 #### ProvenanceDetailView
 
 ### Sequence views
 
-Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Model) are defined in `/main_app/views/sequence.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/sequence.py))
+Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Model) are defined in `/main_app/views/sequence.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/sequence.py)).
 
 #### SequenceDetailView
 
@@ -203,7 +203,7 @@ Views related to [Sequences](https://github.com/DDMAL/CantusDB/wiki/Sequences-Mo
 
 ### Source views
 
-Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) are defined in `/main_app/views/source.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/source.py))
+Views related to [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) are defined in `/main_app/views/source.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/source.py)).
 
 #### SourceDetailView
 
@@ -218,7 +218,7 @@ The Source Edit Chants View is the primary view for editing chants. For more inf
 
 ### User views
 
-User views are defined in `/main_app/views/user.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/user.py))
+User views are defined in `/main_app/views/user.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/user.py)).
 
 #### UserDetailView
 
@@ -231,7 +231,7 @@ User views are defined in `/main_app/views/user.py` ([view file](https://github.
 #### CustomLoginView
 
 ### Other views
-Other views are defined in `/main_app/views/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py))
+Other views are defined in `/main_app/views/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)).
 
 #### Items Count Page
 
@@ -257,7 +257,7 @@ See [APIs > CantusDB APIs > `json_nextchants`](https://github.com/DDMAL/CantusDB
 
 ## `articles`
 
-Views related to [Articles](https://github.com/DDMAL/CantusDB/wiki/Article-Model) are defined in `/articles/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views.py))
+Views related to [Articles](https://github.com/DDMAL/CantusDB/wiki/Article-Model) are defined in `/articles/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views.py)).
 
 ### ArticleDetailView
 
