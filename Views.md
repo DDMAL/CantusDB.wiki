@@ -157,6 +157,12 @@ Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) a
 
 #### GenreListView
 
+The Genre List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py)) displays a filterable list of all [Genres](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) in the database.
+
+It can be accessed at `/genres/` (example: [http://206.12.93.196/genres](http://206.12.93.196/genres)). Filtering is specified by appending a `?mass_office` query parameter to the url.
+
+It uses the `genre_list` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/genre_list.html)).
+
 ### Indexer views
 
 Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model) are defined in `/main_app/views/indexer.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/indexer.py))
