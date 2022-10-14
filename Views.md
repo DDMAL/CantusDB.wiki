@@ -147,7 +147,7 @@ The Feast List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/djang
 
 It can be accessed at `/feasts/` (example: [http://206.12.93.196/feasts](http://206.12.93.196/feasts)). Filtering is specified by appending various query parameters to the url.
 
-It uses the `feast_list` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/feast_list.html)).
+It uses the `feast_list.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/feast_list.html)).
 
 ### Genre views
 
@@ -195,7 +195,19 @@ Views related to [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) 
 
 #### OfficeDetailView
 
+The Office Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py)) displays information on a single [Office](https://github.com/DDMAL/CantusDB/wiki/Office-Model) object. Modelled after OldCantus, it is very spare.
+
+It can be accessed at `/office/<id>` (example: [http://206.12.93.196/office/4153](http://206.12.93.196/office/4153)).
+
+It uses the `office_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/office_detail.html)).
+
 #### OfficeListView
+
+The Office List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/office.py)) displays a list of all [Offices](https://github.com/DDMAL/CantusDB/wiki/Office-Model) in the database.
+
+It can be accessed at `/offices/` (example: [http://206.12.93.196/offices/](http://206.12.93.196/offices/)).
+
+It uses the `office_list.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/office_list.html)).
 
 ### Provenance views
 
