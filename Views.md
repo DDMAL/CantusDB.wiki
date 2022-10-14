@@ -211,9 +211,15 @@ It uses the `office_list.html` template ([code](https://github.com/DDMAL/CantusD
 
 ### Provenance views
 
-Views related to [Provenances](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model) are defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py)).
+[Provenance](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) only has a single view: the Provenance Detail View. It is defined in `/main_app/views/provenance.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/provenance.py)).
 
 #### ProvenanceDetailView
+
+The Provenance Detail View displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) of a certain [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model).
+
+It can be accessed at `/provenance/<id>` (example: [http://206.12.93.196/provenance/3622](http://206.12.93.196/provenance/3622)).
+
+It uses the `provenance_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/provenance_detail.html)).
 
 ### Sequence views
 
