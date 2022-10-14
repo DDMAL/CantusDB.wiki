@@ -179,9 +179,15 @@ Views related to [Indexers](https://github.com/DDMAL/CantusDB/wiki/Indexer-Model
 
 ### Notation views
 
-Views related to [Notations](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) are defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py)).
+[Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) only has a single view: the Notation Detail View. It is defined in `/main_app/views/notation.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/notation.py)).
 
 #### NotationDetailView
+
+The Notation Detail View displays a list of [Sources](https://github.com/DDMAL/CantusDB/wiki/Source-Model) using that [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model).
+
+It can be accessed at `/notation/<id>` (example: [http://206.12.93.196/notation/3895](http://206.12.93.196/notation/3895)).
+
+It uses the `notation_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/notation_detail.html)).
 
 ### Office views
 
