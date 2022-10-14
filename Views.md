@@ -155,6 +155,12 @@ Views related to [Genres](https://github.com/DDMAL/CantusDB/wiki/Genres-Model) a
 
 #### GenreDetailView
 
+The Genre Detail View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py)) displays information on a single [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) object. It also displays a list of Cantus IDs associated with that genre, along with a representative [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) with that Cantus ID.
+
+It can be accessed at `/genre/<id>` (example: [http://206.12.93.196/genre/122](http://206.12.93.196/genre/122)).
+
+It uses the `genre_detail.html` template ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/templates/genre_detail.html)).
+
 #### GenreListView
 
 The Genre List View ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/genre.py)) displays a filterable list of all [Genres](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) in the database.
