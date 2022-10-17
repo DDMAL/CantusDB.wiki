@@ -19,7 +19,7 @@ _The beaten path (done many times, surely works)_
 * Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data. 
 
 _The faster path (new, should have different people test it more)_
-* Somebody should have created a database dump by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > cantus_dump.sql` or `docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > cantus_dump.sql`. Ask the developer/maintainer for it.
+* Somebody should have created a database dump by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql` or `docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`. Ask the developer/maintainer for it.
 * Enter the Postgres container: `docker-compose exec postgres bash`.
 * Access psql: `psql postgres cantusdb`. The first argument is the DB name, second is the username.
 * If you already have a `cantusdb` database in your Postgres, run `drop database cantusdb;`.
