@@ -2,7 +2,7 @@ Welcome to the CantusDB wiki!
 
 A few useful topics: 
 - [Data migration from the old cantus to the new cantus](https://github.com/DDMAL/CantusDB/wiki/Data-migration-from-the-old-cantus-to-the-new-cantus)
-- [Getting started with new Cantus DB development](https://github.com/DDMAL/CantusDB/wiki/Getting-Started)
+- [Getting started with new Cantus DB development](https://github.com/DDMAL/CantusDB/wiki/Getting-Started-with-Development)
 ---
 - [Models](https://github.com/DDMAL/CantusDB/wiki/Models)
 - [Views](https://github.com/DDMAL/CantusDB/wiki/Views)
