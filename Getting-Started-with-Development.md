@@ -4,6 +4,7 @@
 
 ***
 
+* Ensure Docker is running.
 * If you're using VS Code as your editor, ask the developer/maintainer for a `devcontainer.json` file. Put it under `CantusDB/.devcontainer`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
 * Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo. 
 
