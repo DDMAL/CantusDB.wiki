@@ -25,7 +25,7 @@ _The faster path (new, should have different people test it more)_
 * Access psql: `psql postgres cantusdb`. The first argument is the DB name, second is the username.
 * If you already have a `cantusdb` database in your Postgres, run `drop database cantusdb;`.
 * Create a database named cantusdb: `create database cantusdb;`
-* Get out of Postgres container and run `docker-compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql` to load the dump into your newly created database.
+* Quit psql, exit the Postgres container, and run `docker-compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql` to load the dump into your newly created database.
 * If you're not starting from a fresh clone, delete the `migrations` folder in every app: articles, main_app, users.
 * Make migrations: `python manage.py makemigrations users` (make sure you do users first, because the two other apps depend on `users`), `python manage.py makemigrations articles`, `python manage.py makemigrations main_app`. This should re-create `migrations` folders in the apps if you deleted them in the previous step. 
 * Migrate: `python manage.py migrate`. You should see something like:
