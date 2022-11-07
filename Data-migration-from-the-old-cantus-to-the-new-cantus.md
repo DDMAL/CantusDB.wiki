@@ -78,3 +78,12 @@ and then load all the fixtures with
 ```
 bash load_fixtures.sh
 ```
+
+## Duplicate Primary Keys
+(this section adapted from [issue #287](https://github.com/DDMAL/CantusDB/issues/287))
+
+For newly created objects (across all models) in the database, we are using auto-incrementing primary keys, which means we don't specify a primary key and let Django figure out the next available primary key and use that instead. For objects that already exist in OldCantus. We migrate the same primary key over, so that their IDs don't change.
+
+After loading the fixtures (or after data migration between old and new Cantus), a duplicate primary key issue may occur when we try to create new objects in the database. This happens because Django is confused about which primary key to use.
+
+Solution: run manage.py sqlsequencereset to generate the necessary SQL statements for resetting the sequence. Then go inside the Postgres container and run those SQL statements in psql. https://docs.djangoproject.com/en/4.0/ref/django-admin/#sqlsequencereset
