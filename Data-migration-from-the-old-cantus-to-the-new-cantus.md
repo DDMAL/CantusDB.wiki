@@ -86,4 +86,4 @@ For newly created objects (across all models) in the database, we are using auto
 
 After loading the fixtures (or after data migration between old and new Cantus), a duplicate primary key issue may occur when we try to create new objects in the database. This happens because Django is confused about which primary key to use.
 
-Solution: run manage.py sqlsequencereset to generate the necessary SQL statements for resetting the sequence. Then go inside the Postgres container and run those SQL statements in psql. https://docs.djangoproject.com/en/4.0/ref/django-admin/#sqlsequencereset
+Solution: run `manage.py sqlsequencereset` to generate the necessary SQL statements for resetting the sequence. Then go inside the Postgres container and run those SQL statements in `psql`. https://docs.djangoproject.com/en/4.0/ref/django-admin/#sqlsequencereset
