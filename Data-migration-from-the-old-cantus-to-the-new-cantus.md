@@ -1,9 +1,9 @@
-# Overview
+## Overview
 [Scripts](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app/management/commands) for this data migration process are written as Django management commands. The general process is
 1. Collect all the object IDs of a given model and write them into a text file. 
 2. Run the corresponding migration script.
 
-## Memoized values
+### Memoized values
 CantusDB models include several fields that store pre-computed values, which serve to optimize website responsiveness:
 * `Source.number_of_chants`
 * `Source.number_of_melodies`
@@ -15,22 +15,22 @@ These fields are automatically updated as the database changes (the code that up
 
 Two fields that similarly store pre-computed values (`Chant.next_chant` and `Chant.is_last_chant_in_feast`), however, are rather expensive to calculate (and since they are mostly used to provide rough suggestions for indexers as they add new chants to the database, it is less important that these fields reflect the current state of the database moment-to-moment). For these fields, there exist management commands that populate them. These commands are outlined in the [Details section for the Chant model](#Chant) below. (Eventually, we hope to automate these commands so that they run once (or several times) per week on their own)
 
-# Details for each model
-## Indexer
+## Details for each model
+### Indexer
 Information about each indexer can be exported from the old Cantus website using its `json_export` feature, like this: https://cantus.uwaterloo.ca/json-node/124108. The last part of the url is the indexer object ID. 
 To obtain a list of all indexers' IDs, run ``SELECT nid FROM node WHERE `type`='indexer’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/indexer_list.txt) and then run `python manage.py sync_indexers --remove_extra`. The `remove_extra` flag deletes the extra indexer objects, which are no longer present in the old Cantus DB, that we may have in the new Cantus. 
 
-## Source
+### Source
 Similar to `Indexer`, information about each source can be exported using the json_export, like this: https://cantus.uwaterloo.ca/json-node/123931 for the source whose ID is `123931`.
 
 To obtain a list of all sources' IDs, run``SELECT nid FROM node WHERE `type`='source’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/source_list.txt) and then run `python manage.py sync_sources <source_id> --remove_extra`. It takes an extra argument `<source_id>`, which allows you to specify one specific source to update. To update all sources, use "all" in place of the `<source_id>`.
 
 Sources' `.number_of_chants` and `.number_of_melodies` fields must be populated by running `python manage.py populate_chant_and_melody_counts`
 
-## Genre
+### Genre
 The `json_export` is not available for all model types. For genres, the migration script directly scrapes the genre list page. There is thus no need to obtain all the IDs beforehand. Just run `python manage.py sync_genres` and it's done.
 
-## Feast
+### Feast
 Similar to `Genre`, there is no json export for feasts. We need to 
 1. scrape the feast list page(s) to obtain a list of all feast IDs and save it to a text file.
 2. Using each ID in the ID list, scrape the corresponding feast detail page for other information. 
@@ -39,7 +39,7 @@ Since there is no designated table for feast objects in the old Cantus database,
 
 After data is initially imported from OldCantus, Feasts' `prefix` property must populated by running `python manage.py add_prefix`
 
-## Chant
+### Chant
 Similar to `Indexer` and `Source`, all information about chant objects can be obtained from the json export: https://cantus.uwaterloo.ca/json-node/243157 for the chant with an ID of `243157`.
 
 To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect 30 hours to get it all done.
@@ -49,11 +49,11 @@ Chants' `.next_chant`, and `.is_last_chant_in_feast` fields must then be populat
 * `.is_last_chant_in_feast`: `python manage.py populate_is_last_chant_in_feast` (this command depends on Chants' `.next_chant` fields already being populated, so be sure the previous step has been completed before beginning this step)
 
 
-## Sequence
+### Sequence
 `Sequence` is very similar to `Chant`. The json export: https://cantus.uwaterloo.ca/json-node/628347 for the sequence with an ID of `628347`. To obtain a list of all sequences' IDs, run``SELECT nid FROM node WHERE `type`='sequence’;``. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/sequence_list.txt) and then run `python manage.py sync_sequences <sequence_id> --remove_extra`. To update all sequences, use "all" in place of the `<sequence_id>`.
 
-# After syncing all models
-## On local
+## After syncing all models
+### On local
 The above process is run on the local machine. After syncing all the data, export the database into json fixtures: 
 ```
 python manage.py dumpdata main_app.indexer -o main_app/fixtures/indexer_fixture.json --indent 2 --verbosity 1
@@ -65,7 +65,7 @@ Finally, `scp` the fixtures to staging.
 scp fixtures.zip cantuscc.dev:/home/ubuntu/fixtures_0803.zip
 ```
 
-## On staging
+### On staging
 If zipped, unzip the folder to main_app/fixtures
 ```
 unzip fixtures_0803.zip -d code/CantusDB/django/cantusdb_project/main_app
