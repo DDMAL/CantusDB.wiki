@@ -1,6 +1,6 @@
 ## Docker set-up
 * Install Docker and clone the repo. 
-* Put the `dev_env` file (ask me for it) under `CantusDB/config/envs`. Note that this file should NOT be committed to the repo.
+* Put the `dev_env` file (ask the developer/maintainer for it) under `CantusDB/config/envs`. Note that this file should NOT be committed to the repo.
 
 ***
 
