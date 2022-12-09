@@ -72,6 +72,8 @@ The returned file consists of a single JSON object. Each key in the object is a 
 ### `csv`
 Corresponds to CantusDB's [csv_export](#csv_export) API. It can be accessed via `/sites/default/files/csv/<source_id>` (for example, [https://cantus.uwaterloo.ca/sites/default/files/csv/123610](https://cantus.uwaterloo.ca/sites/default/files/csv/123610)).
 
+In situations where a source has no chants and only sequences, OldCantus outputs a csv file with no rows and only a header.
+
 ### `json-melody`
 Corresponds to CantusDB's [json_melody_export](#json_melody_export) API. It can be accessed via `/json-melody/<cantus_id>` (for example, [https://cantus.uwaterloo.ca/json-melody/002085](https://cantus.uwaterloo.ca/json-melody/002085)).
 
