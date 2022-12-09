@@ -3,7 +3,7 @@ The Sequence model is a [model](https://github.com/DDMAL/CantusDB/wiki/Models) i
 Sequence inherits from the abstract [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-model) model: both the [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) model and the Sequence model must have the same fields, or else errors will occur when a user searches for chants/sequences in the database. Thus, all fields, properties and attributes for both Chants and Sequences are declared in BaseChant in order to keep the two models' fields harmonized, even when only one of the two models uses a particular field.
 
 Note that CantusDB uses "sequence" in two distinct senses:
-- First, to refer to this `Sequence` model and to `Sequence` objects - i.e. representing a piece of text written in a manuscript
+- First, to refer to this `Sequence` model and to `Sequence` objects - i.e. representing a piece of text written in a manuscript. The current page pertains to this usage.
 - Second, to refer to where a chant or sequence is located on a page (e.g. the first complete chant on a folio side is given a "sequence" of `1`, the next of `2`, and so on. When used in this sense, `c_sequence` and `s_sequence` are used internally to refer to the locations of chants and sequences respectively. These property/field names should only ever be used internally - in all views, including our APIs, "Sequence" should be used in place of "C sequence" or "S sequence". For more information, see [BaseChant Model > Fields](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model#Fields).
 
 ## Views
