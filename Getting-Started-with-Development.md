@@ -16,8 +16,9 @@
 _The beaten path (done many times, surely works)_
 * Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
 * Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
-* Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.  
-* Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data. 
+* Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.
+* Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data.
+  * if you run into a `django.db.utils.ProgrammingError: Problem installing fixture` error, one thing that has worked is to make migrations for each app individually before running `migrate`: i.e. `python manage.py makemigrations main_app`, `... makemigrations articles`, `... users`, instead of just `python manage.py makemigrations`
 
 _The faster path (new, should have different people test it more)_
 * Ask the developer/maintainer for a copy of the database dump `.sql` file.
