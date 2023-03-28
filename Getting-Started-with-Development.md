@@ -13,6 +13,7 @@
 * Now you can develop inside the container as if you are developing in a local directory. 
 
 ## Loading initial data (two methods)
+_This method is currently not working - for more details, refer to [PR #593](https://github.com/DDMAL/CantusDB/pull/593)_
 _The beaten path (done many times, surely works)_
 * Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
 * Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
