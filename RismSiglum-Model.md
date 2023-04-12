@@ -8,7 +8,7 @@ Data for the creation of RismSiglum objects seems to have come from this [XML fi
 
 ## Fields
 * **`name`**: A string, consisting of a RISM City/Institution code (for more information, see [https://rism.info/community/sigla/about.html](https://rism.info/community/sigla/about.html)).
-* **`description`**: An optional string. They seem rarely, if ever, to be used - of the three RISM sigla in the database, only three have a non-`None` `description`, and for all three, it is an empty string.
+* **`description`**: An optional string. They seem rarely, if ever, to be used - of all the RISM sigla in the database, only three have a non-`None` `description`, and for all three, it is an empty string.
 * inherited from [BaseModel](https://github.com/DDMAL/CantusDB/wiki/BaseModel-Model):
   * **`date_created`**
   * **`date_updated`**
