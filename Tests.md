@@ -16,7 +16,7 @@ There are two test suites that should be run:
 
 ## Tests for `articles`
 
-Tests for the `articles` app are kept in `articles/tests` ([directory](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/articles/tests))
+Tests for the `articles` app are kept in `articles/tests` ([directory](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/articles/tests)).
 
 There is one test suite that should be run:
 * `test_articles.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/articles/tests/test_articles.py))
