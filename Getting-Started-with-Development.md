@@ -40,7 +40,20 @@ Running migrations:
 * Now you're good to go. 
 
 ## Start the development server
-* Start the Django development server by running `python manage.py runserver <port>`. Note that port 8000 (default) is occupied by Docker, so please use another port that is available. 
+
+* To run the CantusDB app, start the Django development server by running `python manage.py runserver <port>`. Note that port 8000 (default) is occupied by Docker, so please use another port that is available.
+
+## Setting up Git Hooks
+
+If you are planning on contributing to CantusDB, note that we keep our codebase formatted to be compliant with [Black](https://pypi.org/project/black/). It is recommended that you set up a git hook to ensure your code is compliant. To do this, you must:
+
+* In your local copy of the repository, navigate to `/.git/hooks/` and create a file called `pre-commit`. To this file, add the following code:
+
+```shell
+black --check .
+```
+
+With this file in place, any time you try to `git commit`, Black will run and prevent the commit from occurring if it finds a non-compliant file in the current working directory. If this occurs, you can either fix the error yourself, or run `black .` to make Black format any non-compliant files itself.
 
 ## Populating `next_chant` and `is_last_chant_in_feast` fields
 
