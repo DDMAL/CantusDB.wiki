@@ -1,11 +1,11 @@
 ## Docker set-up
 * Install Docker and clone the repo. 
-* Put the `dev_env` file (ask the developer/maintainer for it) under `CantusDB/config/envs`. Note that this file should NOT be committed to the repo.
+* Put the `dev_env` file (which can be found on the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/config/envs/`. Note that this file should NOT be committed to the repo.
 
 ***
 
 * Ensure Docker is running.
-* If you're using VS Code as your editor, ask the developer/maintainer for a `devcontainer.json` file. Put it under `CantusDB/.devcontainer`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
+* If you're using VS Code as your editor, put the `devcontainer.json` file (see the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/.devcontainer/`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
 * Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo. 
 
 ***
