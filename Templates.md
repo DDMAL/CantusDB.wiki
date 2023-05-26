@@ -1,3 +1,5 @@
+Most of CantusDB's pages are outlined in a template, and these templates are rendered in a [view](https://github.com/DDMAL/CantusDB/wiki/Views). For those pages that do not have an associated template, refer to the documentation on [flat pages](https://github.com/DDMAL/CantusDB/wiki/Flatpages).
+
 ## General templates
 Templates applying to the entire CantusDB project are found in `/cantusdb_project/templates/` ([view directory](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/templates/))
 - **`base.html`** ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/templates/base.html))
