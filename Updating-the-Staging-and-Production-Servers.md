@@ -6,10 +6,20 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 
 - In your terminal, `ssh` into the staging server.
 - Navigate to the `CantusDB/` directory. If you `ls`, you should see `docker-compose.yml` among the files in the directory.
-- Ensure you are on the `staging` branch (`sudo git status` to confirm this) and pull the latest changes from the staging branch (`sudo git pull`).
+- Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
 - Rebuild the docker image: `sudo docker-compose build`
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
 - Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d`
   - the `-d` flag specifies that the container should run as a daemonized, background process, so when you close your terminal window, the container will still continue running
 
-At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running correctly.
+At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
+
+It's also a good idea to run the tests just to ensure that nothing subtle has broken:
+- enter the django container: `docker-compose exec django bash`
+- run test_models.py: `python manage.py test main_app.tests.test_models`. If something has broken with the database configuration, this test should catch it.
+- run `python manage.py test main_app.tests.test_views`
+- run `python manage.py test main_app.tests.test_functions`
+- run `python manage.py test articles.tests.test_articles`
+- run `python manage.py test users.tests`
+
+If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
