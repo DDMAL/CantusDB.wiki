@@ -22,7 +22,7 @@ Tests for the `articles` app are kept in `articles/tests` ([directory](https://g
 
 There is one test suite that should be run:
 * `test_articles.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/articles/tests/test_articles.py))
-  * run with `python -Wa manage.py test articles.tests.test_articles.py`
+  * run with `python -Wa manage.py test articles.tests.test_articles`
 
 ## Tests for `users`
 Tests for the `users` app are kept in `users/tests.py` ([code](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/users/tests.py)).
