@@ -9,7 +9,7 @@ There are three test suites that should be run:
   * run with `python -Wa manage.py test main_app.tests.test_models` (the `-Wa` flag tells Python to display deprecation warnings)
 * `test_views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_views.py))
   * run with `python -Wa manage.py test main_app.tests.test_views`
-* `test_views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_functions.py))
+* `test_functions.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_functions.py))
   * run with `python -Wa manage.py test main_app.tests.test_functions`
 
 `main_app/tests` contains two additional files:
