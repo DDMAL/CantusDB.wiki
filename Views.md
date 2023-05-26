@@ -1,4 +1,4 @@
-A list of views CantusDB uses.
+Many of CantusDB's pages are rendered using a view, which provides data with which to populate the [template](https://github.com/DDMAL/CantusDB/wiki/Templates) associated with the page. For those pages that do not have an associated view, refer to the documentation on [flat pages](https://github.com/DDMAL/CantusDB/wiki/Flatpages).
 
 ## `main_app`
 
