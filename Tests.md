@@ -4,11 +4,13 @@ CantusDB has several test suites that should be run and kept up-to-date: one for
 
 Tests for the `main_app` app are kept in `main_app/tests` ([directory](https://github.com/DDMAL/CantusDB/tree/develop/django/cantusdb_project/main_app/tests))
 
-There are two test suites that should be run:
+There are three test suites that should be run:
 * `test_models.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_models.py))
   * run with `python -Wa manage.py test main_app.tests.test_models` (the `-Wa` flag tells Python to display deprecation warnings)
 * `test_views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_views.py))
   * run with `python -Wa manage.py test main_app.tests.test_views`
+* `test_views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_functions.py))
+  * run with `python -Wa manage.py test main_app.tests.test_functions`
 
 `main_app/tests` contains two additional files:
 * `make_fakes.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/make_fakes.py)): contains a number of functions used in the tests in `test_models.py` and `test_views.py`
