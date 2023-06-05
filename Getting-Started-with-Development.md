@@ -7,19 +7,12 @@
 
 * Ensure Docker is running.
 * If you're using VS Code as your editor, put the `devcontainer.json` file (see the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/.devcontainer/`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
-* Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo. 
+* Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo.
+* At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to `localhost` in your browser and view the CantusDB app.
 
 ***
 
-* Now you can develop inside the container as if you are developing in a local directory. 
-
 ## Loading initial data (two methods)
-_The beaten path (done many times, surely works); This method is currently not working - for more details, refer to [PR #593](https://github.com/DDMAL/CantusDB/pull/593)_
-* Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
-* Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
-* Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.
-* Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data.
-  * if you run into a `django.db.utils.ProgrammingError: Problem installing fixture` error, one thing that has worked is to make migrations for each app individually before running `migrate`: i.e. `python manage.py makemigrations main_app`, `... makemigrations articles`, `... users`, instead of just `python manage.py makemigrations`
 
 _The faster path (new, should have different people test it more)_
 * Ask the developer/maintainer for a copy of the database dump `.sql` file.
@@ -38,11 +31,14 @@ Operations to perform:
 Running migrations:
     No migrations to apply.
 ```
-* Now you're good to go. 
+* Now you're good to go.
 
-## Start the development server
-
-* To run the CantusDB app, start the Django development server by running `python manage.py runserver <port>`. Note that port 8000 (default) is occupied by Docker, so please use another port that is available.
+_The beaten path (done many times, surely works); This method is currently not working - for more details, refer to [PR #593](https://github.com/DDMAL/CantusDB/pull/593)_
+* Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
+* Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
+* Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.
+* Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data.
+  * if you run into a `django.db.utils.ProgrammingError: Problem installing fixture` error, one thing that has worked is to make migrations for each app individually before running `migrate`: i.e. `python manage.py makemigrations main_app`, `... makemigrations articles`, `... users`, instead of just `python manage.py makemigrations`
 
 ## Setting up Git Hooks
 
