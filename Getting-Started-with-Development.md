@@ -31,7 +31,7 @@ Operations to perform:
 Running migrations:
     No migrations to apply.
 ```
-* Now you're good to go.
+* At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
 
 _The beaten path (done many times, surely works); This method is currently not working - for more details, refer to [PR #593](https://github.com/DDMAL/CantusDB/pull/593)_
 * Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
@@ -39,6 +39,10 @@ _The beaten path (done many times, surely works); This method is currently not w
 * Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.
 * Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data.
   * if you run into a `django.db.utils.ProgrammingError: Problem installing fixture` error, one thing that has worked is to make migrations for each app individually before running `migrate`: i.e. `python manage.py makemigrations main_app`, `... makemigrations articles`, `... users`, instead of just `python manage.py makemigrations`
+
+## Collecting Static Files
+
+- In the situation where you visit the app in the browser and the formatting looks wrong or images aren't loading, you may need to collect static files: in the django container, run `python manage.py collectstatic`. This command prompts django to find static files like images and style sheets and copy them into the database where they will be made accessible to a browser requesting these resources. (This step may not always be necessary, but there's no harm in running it again even if the app is already set up properly)
 
 ## Setting up Git Hooks
 
