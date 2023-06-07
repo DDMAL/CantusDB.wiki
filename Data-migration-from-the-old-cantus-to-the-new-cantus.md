@@ -42,7 +42,7 @@ After data is initially imported from OldCantus, Feasts' `prefix` property must 
 ### Chant
 Similar to `Indexer` and `Source`, all information about chant objects can be obtained from the json export: https://cantus.uwaterloo.ca/json-node/243157 for the chant with an ID of `243157`.
 
-To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect 30 hours to get it all done.
+To obtain a list of all chants' IDs, run``SELECT nid FROM node WHERE `type`='chant’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/chant_list.txt) and then run `python manage.py sync_chants <chant_id> --remove_extra`. To update all chants, use "all" in place of the `<chant_id>`. There are over 500,000 chants in CantusDB, so migrating the chants is very time-consuming. Expect 30 hours to get it all done
 
 Chants' `.next_chant`, and `.is_last_chant_in_feast` fields must then be populated. This can be done using the following commands:
 * `.next_chant`: `python manage.py populate_next_chant_fields`
