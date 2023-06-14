@@ -7,7 +7,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 - In your terminal, `ssh` into the staging server.
 - Navigate to the `CantusDB/` directory. If you `ls`, you should see `docker-compose.yml` among the files in the directory.
 - Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
-- Rebuild the docker image: `sudo docker-compose build` (this should take no more than a minute or two, though this command has been known at times to run for an hour or more)
+- Rebuild the docker image: `sudo docker-compose build` (if the external dependencies in `requirements.txt` have been changed, this command could possibly take a long time (sometimes an hour) to run, but otherwise it should only take a minute or so)
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
 - Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d` (this pair of commands should take ~10 seconds to complete)
   - the `-d` flag specifies that the container should run as a daemonized, background process, so when you close your terminal window, the container will still continue running
