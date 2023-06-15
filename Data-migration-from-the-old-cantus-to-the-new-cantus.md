@@ -73,13 +73,11 @@ Dump data onto staging:
 
 Change the site domain name in the Django Admin interface:
 - Go to the taxonomy manager on the Admin Navigation menu
-- Go to "Sites" and change the domain name from localhost:8888 to the staging IP address 206.12.88.113
-- Go to "Flatpages" and point the home page "/" to the staging IP address
+- Go to "Sites" and find the single Site on the page. Ensure its domain is the staging IP address, `206.12.88.113`. (Since you just copied the database from your local setup, the domain might be incorrectly set to `localhost:8888` or something similar.)
+- Once you've ensured the Sites are configured correctly, restart the docker container: on the staging server, in the same directory as `docker-compose.yml`, run `docker-compose down; docker-compose up -d`.
+  - without this step, the request-a-new-password feature sometimes behaves erratically, generating links that lead to other domains. Configuring the domain properly and then restarting the container seems to make it work reliably.
 
-You may need to collect static files to configure the password reset feature correctly: in the django container, run `python manage.py collectstatic`
-
-At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
-
+At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly. Try initiating the password reset process, and ensure the URL in the email you receive takes you back to a page on 206.12.88.113.
 
 ## Duplicate Primary Keys
 (this section adapted from [issue #287](https://github.com/DDMAL/CantusDB/issues/287))
