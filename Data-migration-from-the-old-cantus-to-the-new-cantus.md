@@ -65,6 +65,9 @@ Finally, `scp` the fixtures to staging.
 scp fixtures.zip cantuscc.dev:/home/ubuntu/fixtures_0803.zip
 ```
 
+Create the database dump .sql file.
+        this file can be created by running docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql or docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql.
+
 ### On staging
 If zipped, unzip the folder to main_app/fixtures
 ```
@@ -78,6 +81,23 @@ and then load all the fixtures with
 ```
 bash load_fixtures.sh
 ```
+
+    Enter the Postgres container: docker-compose exec postgres bash.
+    Access psql: psql postgres cantusdb. The first argument is the DB name, second is the username.
+    If you already have a cantusdb database in your Postgres, run DROP DATABASE cantusdb;.
+    Create a database named cantusdb: CREATE DATABASE cantusdb;
+    Quit psql, exit the Postgres container, and run docker-compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql to load the dump into your newly created database.
+    If you're not starting from a fresh clone, delete the migrations folder in every app: articles, main_app, users.
+    Enter the Django container (docker-compose exec django bash) and make migrations: python manage.py makemigrations users (make sure you do users first, because the two other apps depend on users), python manage.py makemigrations articles, python manage.py makemigrations main_app. This should re-create migrations folders in the apps if you deleted them in the previous step.
+    Migrate: python manage.py migrate. You should see something like:
+
+Operations to perform:
+    Apply all migrations: admin, articles, auth, contenttypes, flatpages, main_app, sessions, sites, users
+Running migrations:
+    No migrations to apply.
+
+    At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
+
 
 ## Duplicate Primary Keys
 (this section adapted from [issue #287](https://github.com/DDMAL/CantusDB/issues/287))
