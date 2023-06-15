@@ -72,7 +72,8 @@ The above process is run on the local machine. After syncing all the data, creat
 ```Operations to perform:
     Apply all migrations: admin, articles, auth, contenttypes, flatpages, main_app, sessions, sites, users
 Running migrations:
-    No migrations to apply.```
+    No migrations to apply.
+```
 
 At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
 
