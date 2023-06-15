@@ -56,7 +56,7 @@ Chants' `.next_chant`, and `.is_last_chant_in_feast` fields must then be populat
 ### On local
 The above process is run on the local machine. After syncing all the data, create the database dump .sql file and scp into staging
 - This file can be created by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql or docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`
-- scp the file into staging: `scp <path to sql file>.sql <user>@cantusdb_production:<new path to sql file>.sql`
+- scp the file into staging: `scp <path to sql file>.sql <user>@cantusdb_staging:<new path to sql file>.sql`
 
 
 ### On staging
