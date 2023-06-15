@@ -76,6 +76,8 @@ Change the site domain name in the Django Admin interface:
 - Go to "Sites" and change the domain name from localhost:8888 to the staging IP address 206.12.88.113
 - Go to "Flatpages" and point the home page "/" to the staging IP address
 
+You may need to collect static files to configure the password reset feature correctly: in the django container, run `python manage.py collectstatic`
+
 At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
 
 
