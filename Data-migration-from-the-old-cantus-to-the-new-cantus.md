@@ -60,6 +60,8 @@ The above process is run on the local machine. After syncing all the data, creat
 
 
 ### On staging
+
+Dump data onto staging:
 - Enter the Postgres container: `sudo docker-compose exec postgres bash.`
 - Access psql: `psql postgres cantusdb` The first argument is the DB name, second is the username.
 - If you already have a cantusdb database in your Postgres, run `DROP DATABASE cantusdb;`
@@ -68,6 +70,11 @@ The above process is run on the local machine. After syncing all the data, creat
 - Delete the migrations folder in every app: articles, main_app, users.
 - Enter the Django container (sudo docker-compose exec django bash) and make migrations: `python manage.py makemigrations users` (make sure you do users first, because the two other apps depend on users), `python manage.py makemigrations articles`, `python manage.py makemigrations main_app`. This should re-create migrations folders in the apps if you deleted them in the previous step.
 - Migrate: `python manage.py migrate`.
+
+Change the site domain name in the Django database manager.
+- Go to the taxonomy manager on the home page
+- Go to "Sites" and change the domain name from localhost:8888 to the staging IP address 206.12.88.113
+- Go to "Flatpages" and point the home page "/" to the staging IP address
 
 At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
 
