@@ -67,13 +67,7 @@ The above process is run on the local machine. After syncing all the data, creat
 - Quit psql, exit the Postgres container, and run `sudo docker-compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql` to load the dump into your newly created database.
 - Delete the migrations folder in every app: articles, main_app, users.
 - Enter the Django container (sudo docker-compose exec django bash) and make migrations: `python manage.py makemigrations users` (make sure you do users first, because the two other apps depend on users), `python manage.py makemigrations articles`, `python manage.py makemigrations main_app`. This should re-create migrations folders in the apps if you deleted them in the previous step.
-- Migrate: `python manage.py migrate`. You should see something like:
-
-```Operations to perform:
-    Apply all migrations: admin, articles, auth, contenttypes, flatpages, main_app, sessions, sites, users
-Running migrations:
-    No migrations to apply.
-```
+- Migrate: `python manage.py migrate`.
 
 At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
 
