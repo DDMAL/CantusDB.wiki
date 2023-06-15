@@ -1,7 +1,7 @@
 ## Docker set-up
 * Install Docker and clone the repo. 
 * Put the `dev_env` file (which can be found on the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/config/envs/`. Note that this file should NOT be committed to the repo.
-  * The `dev_env` file currently specifies that django's `DEBUG` mode be set to `False`, which is the proper value for code running on the production server. If you are setting up CantusDB locally or on the staging server, you should turn debug mode on, which will enable tracebacks in the case of errors as well as other useful features. To do this, open `CantusDB/config/envs/dev_env` and replace `CANTUSDB_DEBUG=False` with `CANTUSDB_DEBUG=True`.
+  * The `dev_env` file currently specifies that django's `DEBUG` mode be set to `False`, which is the proper value for code running on the production and staging servers. If you are setting up CantusDB locally, you should turn debug mode on, which will enable tracebacks in the case of errors as well as other useful features. To do this, open `CantusDB/config/envs/dev_env` and replace `CANTUSDB_DEBUG=False` with `CANTUSDB_DEBUG=True`.
 
 ***
 
