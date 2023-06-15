@@ -54,19 +54,8 @@ Chants' `.next_chant`, and `.is_last_chant_in_feast` fields must then be populat
 
 ## After syncing all models
 ### On local
-The above process is run on the local machine. After syncing all the data, export the database into json fixtures: 
-```
-python manage.py dumpdata main_app.indexer -o main_app/fixtures/indexer_fixture.json --indent 2 --verbosity 1
-```
- (do this for every model). Note that the `chant_fixtures.json` is going to be too big for django to handle. Therefore, after generating the chant fixture, run `break_json.py` to break it into smaller segments, so that django can later load them into staging more easily. Check the paths in `break_json.py` and make sure they point to where you want before running it. 
-
-Finally, `scp` the fixtures to staging. 
-```
-scp fixtures.zip cantuscc.dev:/home/ubuntu/fixtures_0803.zip
-```
-
-Create the database dump .sql file.
-        this file can be created by running docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql or docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql.
+The above process is run on the local machine. After syncing all the data, create the database dump .sql file
+- this file can be created by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql or docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`
 
 ### On staging
 If zipped, unzip the folder to main_app/fixtures
