@@ -71,8 +71,8 @@ Dump data onto staging:
 - Enter the Django container (sudo docker-compose exec django bash) and make migrations: `python manage.py makemigrations users` (make sure you do users first, because the two other apps depend on users), `python manage.py makemigrations articles`, `python manage.py makemigrations main_app`. This should re-create migrations folders in the apps if you deleted them in the previous step.
 - Migrate: `python manage.py migrate`.
 
-Change the site domain name in the Django database manager.
-- Go to the taxonomy manager on the home page
+Change the site domain name in the Django Admin interface:
+- Go to the taxonomy manager on the Admin Navigation menu
 - Go to "Sites" and change the domain name from localhost:8888 to the staging IP address 206.12.88.113
 - Go to "Flatpages" and point the home page "/" to the staging IP address
 
