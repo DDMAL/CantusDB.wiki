@@ -14,7 +14,7 @@
 
 ## Loading initial data (two methods)
 
-_The faster path (new, should have different people test it more)_
+_The faster path_
 * Ask the developer/maintainer for a copy of the database dump `.sql` file.
   * this file can be created by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql` or `docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`. 
 * Enter the Postgres container: `docker-compose exec postgres bash`.
