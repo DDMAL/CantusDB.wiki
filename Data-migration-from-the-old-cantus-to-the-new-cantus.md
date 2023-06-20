@@ -91,7 +91,7 @@ Solution:
 - Go inside the Postgres container and run those SQL statements:
     - `docker-compose exec postgres bash`
     - `psql postgres cantusdb;`
-    - `\c cantusdb`
+    - `\c cantusdb;`
     - Paste SQL statements and run
 
 https://docs.djangoproject.com/en/4.0/ref/django-admin/#sqlsequencereset
