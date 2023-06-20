@@ -89,9 +89,9 @@ After loading the fixtures (or after data migration between old and new Cantus),
 Solution: 
 - run `python manage.py sqlsequencereset` to generate the necessary SQL statements for resetting the sequence. 
 - Go inside the Postgres container and run those SQL statements:
-    - `docker-compose exec postgres bash'
+    - `docker-compose exec postgres bash`
     - `psql postgres cantusdb;`
-    - `\c cantusdb'
+    - `\c cantusdb`
     - Paste SQL statements and run
 
 https://docs.djangoproject.com/en/4.0/ref/django-admin/#sqlsequencereset
