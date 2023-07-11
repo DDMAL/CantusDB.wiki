@@ -79,6 +79,7 @@ It returns data in the following format:
             "chant": {
                 "siglum": "the chant's source's siglum",
                 "srclink": "link to the chant's source's detail page",
+                "chantlink": "link to the chant's detail page",
                 "folio": "the chant's folio",
                 "incipit": "the chant's incipit",
                 "feast": "the chant's feast's name",
@@ -102,6 +103,8 @@ It returns data in the following format:
 ```
 
 In case a chant is missing a folio/feast/etc., an empty string substitutes for the `null` that would otherwise be displayed.
+
+There is one notable difference between OldCantus's implementation of this API and NewCantus's: OldCantus includes a `"chantlinkOLD"` key in addition to a `"chantlink"` key. The `chantlinkOLD` item had a URL with `http://`, whereas `chantlink` had a URL with `https://`. NewCantus doesn't include a `chantlinkOLD` key.
 
 ## OldCantus APIs
 
