@@ -65,7 +65,43 @@ The returned file consists of a single JSON object. Each key in the object is th
 ### `json_nextchants`
 The JSON Next Chants API exports information on which chants tend to follow chants with a given Cantus ID. It can be accessed via `/json-nextchants/<cantus_id>` (for example, [http://206.12.93.196/json-nextchants/007840b](http://206.12.93.196/json-nextchants/007840b)). It corresponds to OldCantus's [json-nextchants](#json-nextchants) API.
 
-The returned file consists of a single JSON object. Each key in the object is a Cantus ID, and each value is a tally of how many times a chant with that Cantus ID followed a chant with the specified Cantus ID in the database. 
+The returned file consists of a single JSON object. Each key in the object is a Cantus ID, and each value is a tally of how many times a chant with that Cantus ID followed a chant with the specified Cantus ID in the database.
+
+### `json_cid`
+The JSON CID API exports information on all the chants in the database matching a given Cantus ID. We believe it is used by Cantus Index to generate its table of concordances from all databases in the Cantus Network. It can be accessed via `/json-cid/<cantus_id>` (for example, [http://206.12.88.113/json-cid/007438](http://206.12.88.113/json-cid/007438)). It corresponds to OldCantus's [json-cid](#json-cid) API
+
+It returns data in the following format:
+
+```javascript
+{
+    "chants": [
+        {
+            "chant": {
+                "siglum": "the chant's source's siglum",
+                "srclink": "link to the chant's source's detail page",
+                "folio": "the chant's folio",
+                "incipit": "the chant's incipit",
+                "feast": "the chant's feast's name",
+                "genre": "the chant's genre's name (1 or 2 letters)",
+                "office": "the chant's office's name (1 or 2 letters)",
+                "position": "the chant's position",
+                "mode": "the chant's mode",
+                "image": "the chant's image link",
+                "melody": "the chant's volpiano",
+                "fulltext": "the chant's full text (MS Spelling)",
+                "db": "CD"
+            },
+        },
+        {
+            "chant": {
+                etc.
+            }
+        }
+    ]
+}
+```
+
+In case a chant is missing a folio/feast/etc., an empty string substitutes for the `null` that would otherwise be displayed.
 
 ## OldCantus APIs
 
