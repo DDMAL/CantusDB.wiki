@@ -263,6 +263,12 @@ User views are defined in `/main_app/views/user.py` ([view file](https://github.
 ### Other views
 Other views are defined in `/main_app/views/views.py` ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)).
 
+#### `redirect_node_url`
+
+The Node Redirect view exists for backwards compatibility with OldCantus, where Chant, Source, Sequence, Article and Indexer pages could be accessed by a `/node/<pk>` URL in addition to their `/chant/<pk>` etc. URLs. In OldCantus, all these items were stored in the same table, so they were all guaranteed to have unique primary keys. The Node Redirect view in NewCantus checks whether an object with a matching PK exists in any of our Chant/Source/etc. pages, and if it finds one, redirects users to the proper Chant/Source/etc. page. It only works for items that were originally created in OldCantus - this redirect does not work for items originally created in NewCantus.
+
+For discussion about this view and how best to implement it, refer to [Issue 563](https://github.com/DDMAL/CantusDB/issues/563).
+
 #### Items Count Page
 
 #### Contact Us Page
