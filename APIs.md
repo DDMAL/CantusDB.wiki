@@ -1,3 +1,5 @@
+This page provides documentation on all of the APIs present on CantusDB. It also lists APIs present on OldCantus, and includes some useful APIs from Cantus Index that CantusDB relies upon.
+
 ## CantusDB APIs
 CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)).
 
@@ -129,3 +131,6 @@ Corresponds to CantusDB's [json_nextchants](#json_nextchants) API. It can be acc
 
 ### `json-cid`
 It can be accessed `/json-cid/<cantus_id>` (for example, [https://cantus.uwaterloo.ca/json-cid/006583a](https://cantus.uwaterloo.ca/json-cid/006583a)). The format seems similar to Cantus Index's `json-con` concordances API, so it is probably used by CI for compiling its list of concordances.
+
+## Cantus Index APIs
+- https://cantusindex.org/json-cantusids lists all Cantus IDs
