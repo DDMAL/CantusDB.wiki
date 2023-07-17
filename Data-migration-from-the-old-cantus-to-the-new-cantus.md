@@ -18,7 +18,7 @@ Two fields that similarly store pre-computed values (`Chant.next_chant` and `Cha
 ## Details for each model
 ### Indexer
 Information about each indexer can be exported from the old Cantus website using its `json_export` feature, like this: https://cantus.uwaterloo.ca/json-node/124108. The last part of the url is the indexer object ID. 
-To obtain a list of all indexers' IDs, run ``SELECT nid FROM node WHERE `type`='indexer’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/indexer_list.txt) and then run `python manage.py sync_indexers --remove_extra`. The `remove_extra` flag deletes the extra indexer objects, which are no longer present in the old Cantus DB, that we may have in the new Cantus. 
+To obtain a list of all indexers' IDs, run ``SELECT nid FROM node WHERE `type`='indexer’;`` in mysql on the old Cantus server. Save the list of IDs into [a text file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/indexer_list.txt) and then run `python manage.py sync_indexers`. 
 
 ### Source
 Similar to `Indexer`, information about each source can be exported using the json_export, like this: https://cantus.uwaterloo.ca/json-node/123931 for the source whose ID is `123931`.
