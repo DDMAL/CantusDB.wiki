@@ -1,12 +1,15 @@
 In order to update NewCantus's [staging](http://206.12.88.113) or [production](http://206.12.93.196) servers, you must do the following:
 
-(These instructions assume that you are trying to update the staging server. If you are trying to update the production server, replace `staging` with `production` in every instruction below)
+(These instructions assume that you are trying to update the staging server. If you are trying to update the production server, replace `staging` with `production` in every instruction below, then follow the instructions at the end of the page)
 
 (These instructions further assume that the `staging` branch in the CantusDB's git repository is up-to-date with the code you want to run on the staging server)
 
 - In your terminal, `ssh` into the staging server.
 - Navigate to the `CantusDB/` directory. If you `ls`, you should see `docker-compose.yml` among the files in the directory.
 - Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
+- If you are making changes to the Production server, the following steps are required at this point to ensure https works on cantusdatabase.org:
+  - make substitutions to `docker-compose.yml`, as outlined in https://wiki.internal.simssa.ca/wiki/CantusDB_Resources#docker-compose.yml.
+  - replace the contents of `config/nginx/conf.d/cantusdb.conf` with the file found at https://wiki.internal.simssa.ca/wiki/CantusDB_Resources#config.2Fnginx.2Fconf.d.2Fcantusdb.conf.
 - Rebuild the docker image: `sudo docker-compose build` (if the external dependencies in `requirements.txt` have been changed, this command could possibly take a long time (sometimes an hour) to run, but otherwise it should only take a minute or so)
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
 - Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d` (this pair of commands should take ~10 seconds to complete)
