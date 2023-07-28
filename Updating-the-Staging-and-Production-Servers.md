@@ -7,9 +7,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 - In your terminal, `ssh` into the staging server.
 - Navigate to the `CantusDB/` directory. If you `ls`, you should see `docker-compose.yml` among the files in the directory.
 - Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
-- If you are making changes to the Production server, the following steps are required at this point to ensure https works on cantusdatabase.org:
-  - make substitutions to `docker-compose.yml`, as outlined in https://wiki.internal.simssa.ca/wiki/CantusDB_Resources#docker-compose.yml.
-  - replace the contents of `config/nginx/conf.d/cantusdb.conf` with the file found at https://wiki.internal.simssa.ca/wiki/CantusDB_Resources#config.2Fnginx.2Fconf.d.2Fcantusdb.conf.
+- Comment out the necessary lines in the `conf.d/cantusdb_config` and `docker-compose.yml` files, as outlined in [Getting Started with Development](https://github.com/DDMAL/CantusDB/wiki/Getting-Started-with-Development#docker-set-up) (If you are updating the Production server, this step is not necessary)
 - Rebuild the docker image: `sudo docker-compose build` (if the external dependencies in `requirements.txt` have been changed, this command could possibly take a long time (sometimes an hour) to run, but otherwise it should only take a minute or so)
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
 - Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d` (this pair of commands should take ~10 seconds to complete)
