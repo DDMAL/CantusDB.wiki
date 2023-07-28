@@ -4,12 +4,13 @@
 * Several of the project files include configuration meant for the Production server, which needs to be changed for the code to run properly locally or on the Staging server.
   * The `dev_env` file currently specifies that django's `DEBUG` mode be set to `False`, which is the proper value for code running on the production and staging servers. **If you are setting up CantusDB locally**, you should turn debug mode on, which will enable tracebacks in the case of errors as well as other useful features. To do this, open `CantusDB/config/envs/dev_env` and replace `CANTUSDB_DEBUG=False` with `CANTUSDB_DEBUG=True`.
   * `config/nginx/conf.d/cantusdb.conf` contains settings which allow the Production server to use https, which must be turned off **for local development and on the Staging server**:
-    * in the first `server` block, comment out the code block beginning `location ^~ /.well-known/acme-challenge/`
-    * in the second server block, comment out the lines beginning `listen 443`, `ssl_certificate`, and `ssl_certificate_key`.
+    * delete the first `server` block (which begins `listen 80;`)
+    * in the remaining server block, delete the line beginning `listen 443` and replace it with a line reading `listen 80;`. Delete the lines beginning `ssl_certificate`, and `ssl_certificate_key`.
   * `docker-compose.yml` contains settings which allow the Production server to use https, which must be turned off **for local development and on the Staging server**:
-    * `services:`: comment out `certbot` and all lines indented beneath it
-    * `services:nginx:volumes:`: comment out the lines beginning `certbot_data` and `certificates`
-    * `volumes:`: comment out `certbot_data:` and `certificates:`
+    * `services:`: delete `certbot` and all lines indented beneath it
+    * `services:nginx:ports:`: delete the line with `443:443`
+    * `services:nginx:volumes:`: delete the lines beginning `certbot_data` and `certificates`
+    * `volumes:`: delete `certbot_data:` and `certificates:`
     
 
 ***
