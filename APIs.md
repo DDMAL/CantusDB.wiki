@@ -108,6 +108,10 @@ In case a chant is missing a folio/feast/etc., an empty string substitutes for t
 
 There is one notable difference between OldCantus's implementation of this API and NewCantus's: OldCantus includes a `"chantlinkOLD"` key in addition to a `"chantlink"` key. The `chantlinkOLD` item had a URL with `http://`, whereas `chantlink` had a URL with `https://`. NewCantus doesn't include a `chantlinkOLD` key.
 
+### `articles-list` and `flatpages-list`
+
+NewCantus has two APIs that list pages created by users. They are used for a link-checking script, which ensures that none of these pages contain dead links. The first API returns a list of URLs, separated by spaces, for all the articles on the site; it is accessible at `/articles-list/`. The second returns a list of space-separated URLs for all the flat pages on the site, and it is accessible at `/flatpages-list`.
+
 ## OldCantus APIs
 
 ### `csv`
