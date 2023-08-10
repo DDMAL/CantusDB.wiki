@@ -18,7 +18,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
 
-(Updating Production)
+(Updating the production)
 
 Cronjobs are set up on production to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
 
