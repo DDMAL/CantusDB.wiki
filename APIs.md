@@ -110,7 +110,7 @@ There is one notable difference between OldCantus's implementation of this API a
 
 ### `articles-list` and `flatpages-list`
 
-NewCantus has two APIs that list pages created by users. They are used for a link-checking script, which ensures that none of these pages contain dead links. The first API returns a list of URLs, separated by spaces, for all the articles on the site; it is accessible at `/articles-list/`. The second returns a list of space-separated URLs for all the flat pages on the site, and it is accessible at `/flatpages-list`.
+NewCantus has two APIs that list pages stored in the database. They are used for a link-checking script, which ensures that none of these pages contain dead links. The first API returns a list of URLs, separated by spaces, for all the articles on the site; it is accessible at `/articles-list/`. The second returns a list of space-separated URLs for all the flat pages on the site, and it is accessible at `/flatpages-list`.
 
 ## OldCantus APIs
 
