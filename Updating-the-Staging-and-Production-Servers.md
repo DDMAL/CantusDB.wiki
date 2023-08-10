@@ -18,14 +18,6 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
 
-(Updating the production)
-
-Cronjobs are set up on production to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
-
-- Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
-- Run `crontab -l` to list current cron jobs
-- Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
-
 It's also a good idea to run the tests just to ensure that nothing subtle has broken:
 - enter the django container: `docker-compose exec django bash`
 - run test_models.py: `python manage.py test main_app.tests.test_models`. If something has broken with the database configuration, this test should catch it.
@@ -35,3 +27,11 @@ It's also a good idea to run the tests just to ensure that nothing subtle has br
 - run `python manage.py test users.tests`
 
 If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
+
+(Updating the production server crontab)
+
+Cron jobs are set up on production to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
+
+- Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
+- Run `crontab -l` to list current cron jobs
+- Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
