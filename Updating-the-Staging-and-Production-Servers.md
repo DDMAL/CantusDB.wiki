@@ -24,7 +24,7 @@ Cronjobs are set up on production to run backup and various management scripts o
 
 - Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
 - Run `crontab -l` to list current cron jobs
-- Make sure each the cronjobs listed in `CantusDB/cron/cron.txt` are present
+- Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
 
 It's also a good idea to run the tests just to ensure that nothing subtle has broken:
 - enter the django container: `docker-compose exec django bash`
