@@ -11,8 +11,9 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 - Rebuild the docker image: `sudo docker-compose build` (if the external dependencies in `requirements.txt` have been changed, this command could possibly take a long time (sometimes an hour) to run, but otherwise it should only take a minute or so)
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
 - Restart the docker container: `sudo docker-compose restart` (or `sudo docker-compose down; sudo docker-compose up -d`)
-- Collect static files (in case any scripts, images, etc. have been added/updated, this command ensures that django will serve the latest versions):
+- Ensure database configuration is up-to-date (in case the application's models have changed) and collect static files (in case any scripts, images, etc. have been added/updated, this command ensures that django will serve the latest versions):
   - enter the django container: `docker-compose exec django bash`
+  - run `python manage.py migrate`
   - run `python manage.py collectstatic`
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
