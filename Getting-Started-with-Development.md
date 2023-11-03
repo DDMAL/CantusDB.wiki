@@ -22,6 +22,7 @@
 * If you're using VS Code as your editor, put the `devcontainer.json` file (see the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/.devcontainer/`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
 * Otherwise, follow docker documentations to build containers from the `docker-compose.yml` and `Dockerfile` found in the repo.
 * At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to `localhost` in your browser and view the CantusDB app.
+* During an initial run of the Docker containers, you may find an error in the postgres container: `initdb: error: directory "/var/lib/postgresql/data" exists but is not empty`. In this case, you can remove the line beginning `COPY` in `postgres/Dockerfile`, and then re-build and re-run the containers. The database will now be initialized, and you can add the line back to `postgres/Dockerfile` and subsequent builds will work.
 
 ***
 
