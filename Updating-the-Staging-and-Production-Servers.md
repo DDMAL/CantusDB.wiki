@@ -30,6 +30,8 @@ It's also a good idea to run the tests just to ensure that nothing subtle has br
 - run `python manage.py test articles.tests.test_articles`
 - run `python manage.py test users.tests`
 
+In addition, we've had problems in the past with site configuration and emails. To test these are working properly, request a password reset and ensure the link in the email brings you back to the correct site.
+
 If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
 
 ### Updating the crontab (production only)
