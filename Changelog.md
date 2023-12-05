@@ -8,3 +8,6 @@ Since sometime in 2021 or 2022, we've been keeping a log of changes to the code 
 - [2023 Sep 26](https://github.com/DDMAL/CantusDB/pull/1061)
 - [2023 Sep 24](https://github.com/DDMAL/CantusDB/pull/1027)
 - [2023 Aug 30](https://github.com/DDMAL/CantusDB/pull/1009)
+- [2023 Aug 14](https://github.com/DDMAL/CantusDB/pull/955)
+- [2023 Aug 04](https://github.com/DDMAL/CantusDB/pull/922)
+- [2023 July 28](https://github.com/DDMAL/CantusDB/pull/898) (no changelog actually present currently)
