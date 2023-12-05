@@ -1,6 +1,6 @@
 Since early 2022, we've been keeping a log of changes to the code running on our production server within pull requests where we merge changes into our Production branch. Here is a list of links to these pull requests, including the date on which they were merged (in most cases, this should be the day the code was deployed to the Production server).
 
-For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, etc.) is included as a sublist. (under construction)
+For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist. (under construction)
 
 - ([not yet merged](https://github.com/DDMAL/CantusDB/pull/1196))
 - [2023 Nov 24](https://github.com/DDMAL/CantusDB/pull/1146)
