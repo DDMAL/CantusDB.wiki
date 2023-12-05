@@ -17,5 +17,8 @@ For each PR, a non-exhaustive list of significant changes (affecting the structu
 - [2023 Jul 18](https://github.com/DDMAL/CantusDB/pull/831)
 - [2023 Jun 20](https://github.com/DDMAL/CantusDB/pull/752)
 - [2023 Jun 05](https://github.com/DDMAL/CantusDB/pull/549)
+  - Django version bumped from 4.0.9 to 4.1.7
+  - asgiref version bumped from 3.5.0 to 3.5.2
+  - djangodebugtoolbar added
 - [2023 Feb 10](https://github.com/DDMAL/CantusDB/pull/474)
   - on BaseChant model, `sequence` field renamed `s_sequence`, and `sequence_number` field renamed `c_sequence`
