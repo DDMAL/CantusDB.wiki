@@ -18,3 +18,4 @@ For each PR, a non-exhaustive list of significant changes (affecting the structu
 - [2023 Jun 20](https://github.com/DDMAL/CantusDB/pull/752)
 - [2023 Jun 05](https://github.com/DDMAL/CantusDB/pull/549)
 - [2023 Feb 10](https://github.com/DDMAL/CantusDB/pull/474)
+  - on BaseChant model, `sequence` field renamed `s_sequence`, and `sequence_number` field renamed `c_sequence`
