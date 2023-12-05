@@ -11,6 +11,9 @@ For each PR, a non-exhaustive list of significant changes (affecting the structu
 - [2023 Aug 14](https://github.com/DDMAL/CantusDB/pull/955)
 - [2023 Aug 04](https://github.com/DDMAL/CantusDB/pull/922)
 - [2023 Jul 28](https://github.com/DDMAL/CantusDB/pull/898) (no changelog actually present - see PR merged 2023 July 25, below)
+  - Article model: timestamps automatically updated for `date_created` and `date_updated`
+  - script added to sync Sources' `date_created`
+  - migrations folder removed from `.gitignore` - we started including migrations in PRs following this point
 - [2023 Jul 25](https://github.com/DDMAL/CantusDB/pull/881) (it seems these changes were not applied on the Production server until ~2023 July 28)
 - 2023 Jul 24 (milestone: launch of NewCantus)
 - [2023 Jul 20](https://github.com/DDMAL/CantusDB/pull/866)
