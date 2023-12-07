@@ -5,6 +5,6 @@ We hope to have this certificate set up to automatically renew eventually, but f
 - run `docker-compose run --rm certbot certonly --webroot --webroot-path /var/www/certbot/ -d cantusdatabase.org -d www.cantusdatabase.org`
   - this command updates the certificates for both `cantusdatabase.org` and `www.cantusdatabase.org`
 - restart the containers: `docker-compose down; docker-compose up -d`
-  - possible optimizations to this step:
+  - possible optimizations to this step (to explore in the future):
     - it may be possible to simply reload Nginx by running a command similar to `nginx -s reload` - I believe this would allow Nginx to finish processing any requests it's already received, and then update its configuration to display the new certificates without any downtime.
     - it may be possible to restart only, say, the `certbot` and the `nginx` containers without restarting `django`/`postgres`, which would lead to less downtime.
