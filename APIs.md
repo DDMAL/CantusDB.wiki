@@ -74,7 +74,7 @@ The JSON CID API exports information on all the chants in the database matching 
 
 It returns data in the following format:
 
-```javascript
+```
 {
     "chants": [
         {
