@@ -140,3 +140,5 @@ It can be accessed `/json-cid/<cantus_id>` (for example, [https://cantus.uwaterl
 ## Cantus Index APIs
 - https://cantusindex.org/json-cantusids lists all Cantus IDs
 - https://cantusindex.org/json-merged-chants lists changes to Cantus IDs
+
+- documentation on some of Cantus Index's APIs can be found at https://github.com/dact-chant/cantus-index
