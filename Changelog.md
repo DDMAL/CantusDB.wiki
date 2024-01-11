@@ -1,15 +1,23 @@
 Since early 2022, we've been keeping a log of changes to the code running on our production server within pull requests where we merge changes into our Production branch. Here is a list of links to these pull requests, including the date on which they were merged (in most cases, this should be the day the code was deployed to the Production server).
 
-For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist. (under construction)
+For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
 - [2024 Jan 11](https://github.com/DDMAL/CantusDB/pull/1232) - changes went live 2024 Jan 11, 15h00ET
 - [2023 Dec 08](https://github.com/DDMAL/CantusDB/pull/1196) - changes went live 2023 Dec 8, 14h45ET
+  - `django-reversion` added
 - [2023 Nov 24](https://github.com/DDMAL/CantusDB/pull/1146)
+  - `urllib3` version bumped from 1.26.5 to 1.26.17
+  - `BaseChant.differentiae_new` renamed to `.differentiae_database`
+  - `DifferentiaeDatabase` model added
+    - `python manage.py add_differentiae` was run to create the necessary differentiae
 - [2023 Oct 23](https://github.com/DDMAL/CantusDB/pull/1082)
 - [2023 Sep 26](https://github.com/DDMAL/CantusDB/pull/1061)
 - [2023 Sep 24](https://github.com/DDMAL/CantusDB/pull/1027)
+  - chants/sequences must have a source - begin enforcing this on the database level
 - [2023 Aug 30](https://github.com/DDMAL/CantusDB/pull/1009)
 - [2023 Aug 14](https://github.com/DDMAL/CantusDB/pull/955)
+  - Google Analytics tag added to all web pages
+  - installed "unaccent" dictionary to Postgres
 - [2023 Aug 04](https://github.com/DDMAL/CantusDB/pull/922)
   - in `docker-compose.yml`, `restart: always` policy added for all containers
   - `<meta name="robots" content="noindex">` removed from templates, allowing crawling by search engines
