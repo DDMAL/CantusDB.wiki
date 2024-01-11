@@ -11,6 +11,8 @@ For each PR, a non-exhaustive list of significant changes (affecting the structu
 - [2023 Aug 30](https://github.com/DDMAL/CantusDB/pull/1009)
 - [2023 Aug 14](https://github.com/DDMAL/CantusDB/pull/955)
 - [2023 Aug 04](https://github.com/DDMAL/CantusDB/pull/922)
+  - in `docker-compose.yml`, `restart: always` policy added for all containers
+  - `<meta name="robots" content="noindex">` removed from templates, allowing crawling by search engines
 - [2023 Jul 28](https://github.com/DDMAL/CantusDB/pull/898) (no changelog actually present - see PR merged 2023 July 25, below)
   - Article model: timestamps automatically updated for `date_created` and `date_updated`
   - script added to sync Sources' `date_created`
