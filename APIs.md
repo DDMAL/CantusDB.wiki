@@ -113,6 +113,40 @@ There is one notable difference between OldCantus's implementation of this API a
 
 NewCantus has two APIs that list pages stored in the database. They are used for a link-checking script, which ensures that none of these pages contain dead links. The first API returns a list of URLs, separated by spaces, for all the articles on the site; it is accessible at `/articles-list/`. The second returns a list of space-separated URLs for all the flat pages on the site, and it is accessible at `/flatpages-list`.
 
+### JSON export APIs for various models
+
+#### `notation/<id>/json`
+
+Returns a JSON object with data about a specified [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model), in the following format:
+```
+{
+  "id" (int): the Notation's ID,
+  "name" (str): the Notation's name,
+  "date_created" (ISO date/time): when the Notation was created,
+  "date_updated" (ISO date/time): when the Notation was last updated,
+  "created_by" (int): the ID of the user that created the Notation,
+  "last_updated_by" (int): the ID of the user that most recently updated the Notation
+}
+```
+
+(as of 2024 Jan 12, this API is not yet live.)
+
+#### `provenance/<id>/json`
+
+Returns a JSON object with data about a specified [Provenance](https://github.com/DDMAL/CantusDB/wiki/Provenance-Model), in the following format:
+```
+{
+  "id" (int): the Provenance's ID,
+  "name" (str): the Provenance's name,
+  "date_created" (ISO date/time): when the Provenance was created,
+  "date_updated" (ISO date/time): when the Provenance was last updated,
+  "created_by" (int): the ID of the user that created the Provenance,
+  "last_updated_by" (int): the ID of the user that most recently updated the Provenance
+}
+```
+
+(as of 2024 Jan 12, this API is not yet live.)
+
 ## OldCantus APIs
 
 ### `csv`
