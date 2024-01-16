@@ -9,12 +9,9 @@
   * `config/nginx/conf.d/cantusdb.conf` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
     * delete the first `server` block (which begins `listen 80;`)
     * in the remaining server block, delete the line beginning `listen 443` and replace it with a line reading `listen 80;`. Delete the lines beginning `ssl_certificate`, and `ssl_certificate_key`.
-  * `docker-compose.yml` contains settings which allow the Production server to use https, which must be turned off **for local development and on the Staging server**:
-    * `services:`: delete `certbot` and all lines indented beneath it
+  * `docker-compose.yml` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
     * `services:nginx:ports:`: delete the line with `443:443`
-    * `services:nginx:volumes:`: delete the lines beginning `certbot_data` and `certificates`
-    * `volumes:`: delete `certbot_data:` and `certificates:`
-    
+    * `services:nginx:volumes:`: delete `./certificates:/etc/nginx/ssl/live`
 
 ***
 
