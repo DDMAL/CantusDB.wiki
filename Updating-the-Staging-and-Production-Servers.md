@@ -34,16 +34,15 @@ In addition, we've had problems in the past with site configuration and emails. 
 
 If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
 
-### Updating the crontab (production only)
+### Updating the crontab
 
-Cron jobs are set up on production to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
+Cron jobs are set up on Production and Staging to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
 
 - if `cron/cron.txt` has been updated, you'll need to update the crontab:
-  - the cron jobs must be run by user `ubuntu`, so log in as user `ubuntu`: `sudo su - ubuntu`
+  - On Production, the cron jobs must be run by user `ubuntu`, so log in as user `ubuntu`: `sudo su - ubuntu`
+  - On Staging, the cron jobs must be run by user `cantusdb`, so log in as user `cantusdb`: `sudo su - cantusdb`
+    - Also on Staging, you'll need to update the URLs in certificate renewal job in `cron/cron.txt`:
+      - In the command that begins `/usr/local/bin` replace `-d cantusdatabase.org -d www.cantusdatabase.org` with `-d staging.cantusdatabase.org`
   - Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
   - Run `crontab -l` to list current cron jobs
   - Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
-- if significant changes have been made to `cron.txt`, or if you're setting things up fresh, you will need to ensure the directory structure for organizing saved backups is up-to-date. The following are instructions for setting them up fresh.
-  - The `ubuntu` user needs to have read/write access to these directories, so best to log in before creating them: `sudo su - ubuntu`
-  - within `/home/ubuntu/`, create the following nested directories: `backups/postgres/`.
-  - within `/home/ubuntu/backups/postgres`, make four new directories: `daily/`, `weekly/`, `monthly/` and `yearly/`
