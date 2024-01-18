@@ -39,9 +39,8 @@ If all tests are passing, you should be good to `ctrl-D` out of the django conta
 Cron jobs are set up on Production and Staging to run backup and various management scripts on a set schedule. It is a good idea to update and check that these jobs are properly set up:
 
 - if `cron/cron.txt` has been updated, you'll need to update the crontab:
-  - On Production, the cron jobs must be run by user `ubuntu`, so log in as user `ubuntu`: `sudo su - ubuntu`
-  - On Staging, the cron jobs must be run by user `cantusdb`, so log in as user `cantusdb`: `sudo su - cantusdb`
-    - Also on Staging, you'll need to update the URLs in the certificate renewal job in `cron/cron.txt`: In the command that begins `/usr/local/bin` replace `-d cantusdatabase.org -d www.cantusdatabase.org` with `-d staging.cantusdatabase.org`
+  - The cron jobs must be run by user `root`, so log in as `root`: `sudo su - root`
+    - On Staging, you'll need to update the URLs in the certificate renewal job in `cron/cron.txt`: In the command that begins `/usr/local/bin` replace `-d cantusdatabase.org -d www.cantusdatabase.org -d mass.cantusdatabase.org` with `-d staging.cantusdatabase.org`
   - Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
   - Run `crontab -l` to list current cron jobs
   - Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
