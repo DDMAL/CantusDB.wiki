@@ -11,5 +11,5 @@ This page lists the various subdomains of cantusdatabase.org, with information a
 
 ## OldCantus
 
-- [cantus.uwaterloo.ca](https://cantus.uwaterloo.ca) - As of Jan 19 2024, a copy of OldCantus can still be accessed at this address - this URL resolves to 129.97.222.7. There are plans to redirect traffic from this domain to `cantusdatabase.org` at some point in the future.
+- [cantus.uwaterloo.ca](https://cantus.uwaterloo.ca) - As of Jan 19 2024, a copy of OldCantus can still be accessed at this address - this URL resolves to `129.97.222.7`. There are plans to redirect traffic from this domain to `cantusdatabase.org` at some point in the future.
 - [cantus2.uwaterloo.ca](https://cantus2.uwaterloo.ca) - Another subdomain for OldCantus.
