@@ -41,6 +41,7 @@ Cron jobs are set up on Production and Staging to run backup and various managem
 - if `cron/cron.txt` has been updated, you'll need to update the crontab:
   - The cron jobs must be run by user `root`, so log in as `root`: `sudo su - root`
     - On Staging, you'll need to update the URLs in the certificate renewal job in `cron/cron.txt`: In the command that begins `/usr/local/bin` replace `-d cantusdatabase.org -d www.cantusdatabase.org -d mass.cantusdatabase.org` with `-d staging.cantusdatabase.org`
+    - On Staging and Production, you'll need to add a real email address in the certificate renewal job in `cron/cron.txt`: In the command that begins `/usr/local/bin` replace `-m updateme@example.com` with `-m [EMAIL OF MAINTAINER]`
   - Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
   - Run `crontab -l` to list current cron jobs
   - Make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
