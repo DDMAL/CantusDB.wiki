@@ -3,6 +3,8 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
 - ([not yet merged](https://github.com/DDMAL/CantusDB/pull/1257))
+- 2024 Jan 19 - Apply hotfix to production to redirect traffic from mass.cantusdatabase.org to cantusdatabase.org
+- 2024 Jan 18 - In DNS settings, configured mass.cantusdatabase.org to resolve to the same IP address as cantusdatabase.org
 - [2024 Jan 11](https://github.com/DDMAL/CantusDB/pull/1232) - changes went live 2024 Jan 11, 15h00ET
 - [2023 Dec 08](https://github.com/DDMAL/CantusDB/pull/1196) - changes went live 2023 Dec 8, 14h45ET
   - `django-reversion` added
