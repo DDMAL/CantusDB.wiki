@@ -8,3 +8,8 @@ This page lists the various subdomains of cantusdatabase.org, with information a
 - [staging.cantusdatabase.org](staging.cantusdatabase.org) - Resolves to `206.12.88.113`. The Staging server.
 - [staging-alias.cantusdatabase.org](staging-alias.cantusdatabase.org) - Resolves to `206.12.88.113`. Redirects to the corresponding page at `staging.cantusdatabase.org`.
   - `staging-alias.cantusdatabase.org` is to `staging.cantusdatabase.org` as `mass.cantusdatabase.org` is to `cantusdatabase.org`: it was created so that the `mass` redirect could be tested on Staging before being deployed on Production.
+
+## OldCantus
+
+- [cantus.uwaterloo.ca](https://cantus.uwaterloo.ca) - As of Jan 19 2024, a copy of OldCantus can still be accessed at this address - this URL resolves to 129.97.222.7. There are plans to redirect traffic from this domain to `cantusdatabase.org` at some point in the future.
+- [cantus2.uwaterloo.ca](https://cantus2.uwaterloo.ca) - Another subdomain for OldCantus.
