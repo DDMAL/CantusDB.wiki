@@ -7,7 +7,7 @@
     * If you are setting up CantusDB **on the Staging server**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=STAGING`. This will prevent Google Analytics from recording traffic on the staging site, and prevent Google and other search engines from indexing pages on Staging.
     * If you are setting up CantusDB **locally**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=DEVELOPMENT`, and replace `CANTUSDB_DEBUG=False` with `CANTUSDB_DEBUG=True`. The first of these prevents Google Analytics from recording traffic during local development, and the latter enables the debug toolbar and enables traceback when Django hits an error
   * `config/nginx/conf.d/cantusdb.conf` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
-    * delete the first `server` block (which begins `listen 80;`)
+    * delete the first two `server` blocks (which begin `listen 80;` and `listen 443 ssl;`)
     * in the remaining server block, delete the line beginning `listen 443` and replace it with a line reading `listen 80;`. Delete the lines beginning `ssl_certificate`, and `ssl_certificate_key`.
   * on Staging, `config/nginx/conf.d/cantusdb.conf` must be configured to look for `staging.cantusdatabase.org` certificates:
     * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
