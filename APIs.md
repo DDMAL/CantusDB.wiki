@@ -1,7 +1,12 @@
 This page provides documentation on all of the APIs present on CantusDB. It also lists APIs present on OldCantus, and includes some useful APIs from Cantus Index relevant to CantusDB.
 
 ## CantusDB APIs
-CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)).
+Most of CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)), with the exception of `concordances`, where Nginx serves a cached file directly.
+
+### `concordances`
+The Concordances Export API is used by Cantus Index to compile lists of concordances for various Cantus IDs in all the databases in the Cantus Network. As of Jan 30 2024, it is built, but not yet deployed on the Staging or Production servers.
+
+(under construction)
 
 ### `csv_export`
 The CSV Export API is used to share information for all chants/sequences in a source in CSV format. It can be accessed via `/csv/<source_id>` (for example, [http://206.12.93.196/csv/123610](http://206.12.93.196/csv/123610)). It corresponds to OldCantus's [csv](#csv) API.
