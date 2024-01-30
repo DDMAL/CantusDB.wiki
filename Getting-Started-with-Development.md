@@ -10,8 +10,13 @@
     * delete the first two `server` blocks (which begin `listen 80;` and `listen 443 ssl;`)
     * in the remaining server block, delete the line beginning `listen 443` and replace it with a line reading `listen 80;`. Delete the lines beginning `ssl_certificate`, and `ssl_certificate_key`.
   * on Staging, `config/nginx/conf.d/cantusdb.conf` must be configured to look for `staging.cantusdatabase.org` certificates:
-    * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
-    * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
+    * in the second server block (which begins `listen 443 ssl;`),
+      * in the `server_name` directive, change `mass.cantusdatabase.org` to `staging-alias.cantusdatabase.org`
+      * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
+      * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
+   * in the third server block (which begins `listen 443 default_server http2 ssl`),
+      * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
+      * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
   * `docker-compose.yml` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
     * `services:nginx:ports:`: delete the line with `443:443`
     * `services:nginx:volumes:`: delete `./certificates:/etc/nginx/ssl/live`
