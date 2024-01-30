@@ -14,6 +14,7 @@
       * in the `server_name` directive, change `mass.cantusdatabase.org` to `staging-alias.cantusdatabase.org`
       * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
       * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
+      * within the `location /` block, following `return 301`, replace `https://cantusdatabase.org` with `https://staging.cantusdatabase.org`
     * in the third server block (which begins `listen 443 default_server http2 ssl`),
       * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
       * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
