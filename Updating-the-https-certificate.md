@@ -1,12 +1,8 @@
-We hope to have this certificate set up to automatically renew eventually, but for the time being, it needs to be done manually. In order to update the https certificate on Staging or Production, you must:
+We currently have a system in `cron/cron.txt` to keep https certificates up-to-date. In case something goes wrong with our crontab and a developer gets an email saying certificates are about to expire, this is how to update them manually:
 
 - `ssh` into the appropriate VM.
 - navigate to the `CantusDB` directory.
 - On **Production**, run `docker-compose exec nginx lego --path /etc/nginx/ssl/live -d cantusdatabase.org -d www.cantusdatabase.org -d mass.cantusdatabase.org --http --http.webroot /var/www/lego/ renew --days 45 --renew-hook "nginx -s reload"`. This command updates the certificates for both `cantusdatabase.org`, `www.cantusdatabase.org`, and `mass.cantusdatabase.org`.
 - On **Staging**, run `/usr/local/bin/docker-compose exec nginx lego --path /etc/nginx/ssl/live -d staging.cantusdatabase.org -d staging-alias.cantusdatabase.org --http --http.webroot /var/www/lego/ renew --days 45 --renew-hook "nginx -s reload"`. This command updates the certificates for both `staging.cantusdatabase.org` and `staging-alias.cantusdatabase.org`.
-- restart the containers: `docker-compose down; docker-compose up -d`.
-  - possible optimizations to this step (to explore in the future):
-    - it may be possible to simply reload Nginx by running a command similar to `nginx -s reload` - this may allow Nginx to finish processing any requests it's already received, and then update its configuration to display the new certificates without any downtime.
-    - it may be possible to restart only, say, the `certbot` and the `nginx` containers without restarting `django`/`postgres`, which would lead to less downtime.
 - When updating **Production** certificates, navigate to [https://cantusdatabase.org](https://cantusdatabase.org), check that the site is running as it should be, and check that the certificate has actually been updated. Then, navigate to [https://www.cantusdatabase.org](https://www.cantusdatabase.org) and [https://mass.cantusdatabase.org](https://mass.cantusdatabase.org) and ensure they redirect securely to `cantusdatabase.org`.
 - When updating **Staging** certificates, navigate to [https://staging.cantusdatabase.org](https://staging.cantusdatabase.org), check that the site is running as it should be, and check that the certificate has actually been updated. Then, navigate to [https://staging-alias.cantusdatabase.org](https://staging-alias.cantusdatabase.org) and ensure that it redirects securely to `staging.cantusdatabase.org`.
