@@ -17,8 +17,12 @@ The API returns a single JSON object in the following format:
   "data": {
     "a Cantus ID": [
       an array of JSON objects, each representing a single published chant
-    ]
-  }
+    ],
+    "another Cantus ID": [
+      ...
+    ],
+    ...
+  },
   "metadata": {
     "last_updated": when the list of concordances was most recently written to file
   }
