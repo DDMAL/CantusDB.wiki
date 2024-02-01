@@ -1,12 +1,52 @@
 This page provides documentation on all of the APIs present on CantusDB. It also lists APIs present on OldCantus, and includes some useful APIs from Cantus Index relevant to CantusDB.
 
 ## CantusDB APIs
-Most of CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)), with the exception of `concordances`, where Nginx serves a cached file directly.
+Most of CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)), with the exception of `/concordances`, where Nginx serves a cached file directly.
 
 ### `concordances`
-The Concordances Export API is used by Cantus Index to compile lists of concordances for various Cantus IDs in all the databases in the Cantus Network. As of Jan 30 2024, it is built, but not yet deployed on the Staging or Production servers.
+The Concordances Export API is used by Cantus Index to compile lists of concordances for various Cantus IDs in all the databases in the Cantus Network. It fetches all published chants in the database, groups them by Cantus ID, and returns a JSON object of data about each chant.
 
-(under construction)
+Nginx serves a cached .json file directly when an agent requests concordances. It will be accessible at [https://cantusdatabase.org/concordances](https://cantusdatabase.org/concordances). This cached file is updated once per day by a cron job that runs the `update_cached_concordances` command ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/update_cached_concordances.py)).
+
+**As of Feb 01 2024, this API is built, but not yet deployed on the Staging or Production servers.**
+
+The API returns a single JSON object in the following format:
+
+```
+{
+  "data": {
+    "a Cantus ID": [
+      an array of JSON objects, each representing a single published chant
+    ]
+  }
+  "metadata": {
+    "last_updated": when the list of concordances was most recently written to file
+  }
+}
+```
+
+Within `["data"][{some Cantus ID}]`, each chant in the array is represented as a JSON object with the following format:
+
+```
+{
+  "siglum": the shelfmark of the chant's source (str),
+  "srclink": a link to the chant's source page (str),
+  "chantlink": a link to the chant's page (str),
+  "folio": the chant's folio (str),
+  "sequence": the chant's sequence (i.e. where it appears on its folio - str),
+  "incipit": the chant's incipit (str),
+  "feast": the name of the chant's feast (str),
+  "genre": one or several letters representing the chant's genre (str),
+  "office": one or several letters representing the chant's office (str),
+  "position": the chant's position within its office (str),
+  "cantus_id": the chant's Cantus ID (str),
+  "image": a link to view a scan of the page the chant was found on (str),
+  "mode": the chant's mode (str),
+  "full_text": the chant's full text, in standardized spelling (str),
+  "melody": the melody of the chant, represented in Volpiano notation (str),
+  "db": "CD" (representing "Cantus Database"; other databases have different abbreviations - str)
+}
+```
 
 ### `csv_export`
 The CSV Export API is used to share information for all chants/sequences in a source in CSV format. It can be accessed via `/csv/<source_id>` (for example, [http://206.12.93.196/csv/123610](http://206.12.93.196/csv/123610)). It corresponds to OldCantus's [csv](#csv) API.
