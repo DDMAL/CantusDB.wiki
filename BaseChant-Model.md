@@ -30,7 +30,8 @@ Both [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-model) and [Sequence](
 * **`feast`**: A ForeignKey field, pointing to a [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) object
 * **`mode`**: A short string indicating the mode of a chant/sequence (a chant/sequence's mode efficiently encodes both its final note as well as its approximate range). For more information, see [Fields and Content Description > Mode](http://206.12.93.196/field-descriptions/#Mode)
 * **`differentia`**: A short string describing a chant's differentia. (neumes that follow certain chants that indicate the melodic formula used to sing the following piece of music in a service, often written above the letters "euouae", an abbreviation of "seculorum amen". For more information, see [Fields and Content Descriptions > Differentia](http://206.12.93.196/field-descriptions/#Differentia))
-* **`differentiae_database`**: A string which is the ID of the chant's differentia on https://differentiaedatabase.ca.
+* **`differentiae_database`**: A string which is the ID of the chant's differentia on https://differentiaedatabase.ca. **Note**: This field is currently not being used or displayed in the database. We are now using the `diff_db` field for the same purpose.
+* **`diff_db`**: A ForeignKey field, pointing to a [Differentia](https://github.com/DDMAL/CantusDB/wiki/Differentia-Model) object. Represents the ID of the chant's differentia on https://differentiaedatabase.ca.
 * **`finalis`**: a single uppercase character indicating the final note of a chant/sequence
 * **`extra`**: a string: "When an indexer desires to include non-standard information in a file, it can be placed in this field". (For more information, see [Fields and Content Descriptions > Extra](http://206.12.93.196/field-descriptions/#Extra)) 
 * **`chant_range`**: a short string of volpiano encoding a chant/sequence's lowest and highest notes
