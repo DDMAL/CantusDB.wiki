@@ -5,6 +5,7 @@ This page lists the models used in CantusDB.
   * [BaseChant](https://github.com/DDMAL/CantusDB/wiki/BaseChant-Model) (abstract) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/base_chant.py))
   * [Century](https://github.com/DDMAL/CantusDB/wiki/Century-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/century.py))
   * [Chant](https://github.com/DDMAL/CantusDB/wiki/Chant-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/chant.py))
+  * [Differentia](https://github.com/DDMAL/CantusDB/wiki/Differentia-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/differentia.py))
   * [Feast](https://github.com/DDMAL/CantusDB/wiki/Feast-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/feast.py))
   * [Genre](https://github.com/DDMAL/CantusDB/wiki/Genre-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/genre.py))
   * [Notation](https://github.com/DDMAL/CantusDB/wiki/Notation-Model) ([view file](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/models/notation.py))
