@@ -37,7 +37,7 @@ Within `["data"][{some Cantus ID}]`, each chant in the array is represented as a
   "srclink": a link to the chant's source page (str),
   "chantlink": a link to the chant's page (str),
   "folio": the chant's folio (str),
-  "sequence": the chant's sequence (i.e. where it appears on its folio - str),
+  "sequence": the chant's sequence (i.e. where it appears on its folio - int),
   "incipit": the chant's incipit (str),
   "feast": the name of the chant's feast (str),
   "genre": one or several letters representing the chant's genre (str),
