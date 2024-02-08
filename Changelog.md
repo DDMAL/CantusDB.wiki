@@ -3,6 +3,9 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
 - ([not yet merged](https://github.com/DDMAL/CantusDB/pull/1257))
+  - Postgres configuration updated to optimize it for the particular VMs we're using (this change to the Postgres configuration had been specified in the code for a while, but before now, it was being rewritten during the building of our Docker containers)
+  - Daily database backups beginning to be saved
+  - In Nginx configuration, traffic to mass.cantusdatabase.org is now redirected to cantusdatabase.org (making permanent the changes applied in the Jan 19 hotfix below)
 - 2024 Jan 19 - Apply hotfix to production to redirect traffic from mass.cantusdatabase.org to cantusdatabase.org. Request new https certificates via Lego (as opposed to Certbot, which we'd been using up to this point), and apply hotfix to remove certbot docker container and begin requesting certificate renewals via Lego. (as of Jan 19, both these changes are making their way along the develop-staging-production pipeline)
 - 2024 Jan 18 - In DNS settings, configured mass.cantusdatabase.org to resolve to the same IP address as cantusdatabase.org
 - [2024 Jan 11](https://github.com/DDMAL/CantusDB/pull/1232) - changes went live 2024 Jan 11, 15h00ET
