@@ -7,7 +7,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
 ### Updating the code
 
 - In your terminal, `ssh` into the staging server.
-- Navigate to the `CantusDB/` directory. If you `ls`, you should see `docker-compose.yml` among the files in the directory.
+- Navigate to the `CantusDB/` directory: `cd /home/ubuntu/code/CantusDB/` If you run `ls`, you should see `docker-compose.yml` among the files in the directory.
 - Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
 - Create `docker-compose.yml` (i.e., configure Docker):
   - three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
