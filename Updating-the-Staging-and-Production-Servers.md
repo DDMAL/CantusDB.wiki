@@ -36,7 +36,8 @@ At this point, the app is running, and you should be able to visit it in the bro
 
 Cron jobs are set up on Production and Staging to run backup and various management scripts on a set schedule. At this point, ensure that the crontab is up-to-date
 - The cron jobs must be run by user `root`, so log in as `root`: `sudo su - root`
-- Use `cat CantusDB/cron/cron.txt | crontab -` to update the crontab
+- Navigate to the `CantusDB/` directory: `cd /home/ubuntu/code/CantusDB/`
+- Use `cat cron/cron.txt | crontab -` to update the crontab
 - `exit` to log out of root
 
 ### Testing the changes
