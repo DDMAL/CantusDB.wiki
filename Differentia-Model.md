@@ -2,6 +2,8 @@ Differentia ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantus
 
 A differentia is a formulaic six-syllable melodic pattern; in manuscripts, they usually occur after antiphons. Each Differentia object represents a corresponding ID in the [differentiae database](https://differentiaedatabase.ca/). More information about differentiae can be found on the [Differentiae Database "About" page](https://differentiaedatabase.ca/about). Differentiae are associated with [Chants](https://github.com/DDMAL/CantusDB/wiki/Chant-model), where each chant may have a differentia ID along with its volpiano transcription on the [Chant Detail View](https://github.com/DDMAL/CantusDB/wiki/Views#chantdetailview).
 
+The values for the fields below came from a CSV file provided by Jan in 2023. Ideally, we would get these values from an API provided by the Differentiae Database so we can update them from time to time, but such an API is not currently known to exist.
+
 
 ## Fields
 * **`differentia_id`**: a string corresponding to the differentia ID. values like `129a` get stored here
