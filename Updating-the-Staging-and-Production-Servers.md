@@ -45,6 +45,8 @@ Cron jobs are set up on Production and Staging to run backup and various managem
 At this point, you should do the following to ensure nothing subtle has broken to run the tests just to ensure that nothing subtle has broken:
 - In a browser, visit the website, either `cantusdatabase.org` for Production or `staging.cantusdatabase.org` for Staging.
   - If you haven't already, click through a few pages and ensure everything is loading properly.
+  - Try logging out and logging in again.
+  - Find a test source, make a small edit to it, and save. Make sure it saves as expected.
   - visit the login page and initiate an update-password request. In the email you receive, ensure that the details of the website (its domain and its name) are correct. (If you have recently taken a database dump from Production and plugged it into Staging, for example, this might have broken)
   - Try visiting the `http://` version of the site in question. Ensure it redirects to the `https://` version of the same website.
   - If you just updated Production, try to visit `mass.cantusdatabase.org` and ensure it redirects to `cantusdatabase.org`
