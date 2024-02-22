@@ -4,8 +4,8 @@ For each PR, a non-exhaustive list of significant changes (affecting the structu
 
 - ([not yet deployed](https://github.com/DDMAL/CantusDB/pull/1326))
   - `volpiano-display-utilities` added as a dependency in `requirements.txt`
-  - traffic to `www.cantusdatabase.org` is redirected to `cantusdatabase.org`
-  - http traffic to alternate subdomains is redirected directly to `https://cantusdatabase.org` (rather than through the https version of the alternate subdomain)
+  - traffic to `www.cantusdatabase.org` is now redirected to `cantusdatabase.org`
+  - http traffic to alternate subdomains is now redirected directly to `https://cantusdatabase.org` (rather than through the https version of the alternate subdomain)
 - [2024 Feb 13](https://github.com/DDMAL/CantusDB/pull/1257) - Changes went live 2024 Feb 13, 11h00ET
   - Postgres configuration updated to optimize it for the particular VMs we're using (this change to the Postgres configuration had been specified in the code for a while, but before now, it was being rewritten during the building of our Docker containers)
   - Daily database backups beginning to be saved
