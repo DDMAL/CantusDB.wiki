@@ -18,7 +18,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
   - If you are updating the Staging server, run `sudo cp config/nginx/conf.d/cantusdb.conf.staging config/nginx/conf.d/cantusdb.conf`
   - If you are updating the Production server, run `sudo cp config/nginx/conf.d/cantusdb.conf.production config/nginx/conf.d/cantusdb.conf`
 - Create and update `cron/cron.txt` (i.e., configure cron):
-  - two versions of `cron.txt` exist in the repository, one for the Production server and one for the Staging serverThe proper file must be copied/renamed to `cron.txt`:
+  - two versions of `cron.txt` exist in the repository, one for the Production server and one for the Staging server. The proper file must be copied/renamed to `cron.txt`:
   - If you are updating the Staging server, run `sudo cp cron/cron.txt.staging cron/cron.txt`
   - If you are updating the Production server, run `sudo cp cron/cron.txt.production cron/cron.txt`
   - On both the Staging and Production servers, the certificate renewal job must be updated with a valid email address: Open `cron.txt` and replace `UPDATE.ME@example.com` with the email address of a maintainer of CantusDB.
