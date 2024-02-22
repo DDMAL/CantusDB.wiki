@@ -8,8 +8,6 @@ The Concordances Export API is used by Cantus Index to compile lists of concorda
 
 Nginx serves a cached .json file directly when an agent requests concordances. It will be accessible at [https://cantusdatabase.org/concordances](https://cantusdatabase.org/concordances). This cached file is updated once per day by a cron job that runs the `update_cached_concordances` command ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/update_cached_concordances.py)).
 
-**As of Feb 01 2024, this API is built, but not yet deployed on the Staging or Production servers.**
-
 The API returns a single JSON object in the following format:
 
 ```
