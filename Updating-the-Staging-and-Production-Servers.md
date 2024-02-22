@@ -29,6 +29,7 @@ In order to update NewCantus's [staging](http://206.12.88.113) or [production](h
   - enter the django container: `docker-compose exec django bash`
   - run `python manage.py migrate`
   - run `python manage.py collectstatic`
+  - `exit` to exit the container
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
 
