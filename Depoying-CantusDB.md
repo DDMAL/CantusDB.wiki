@@ -1,7 +1,9 @@
+This page explains how to deploy a new instance of Cantus Database, either for local development or on a server.
+
 ## Docker set-up
 * Install Docker and clone the repo. 
 * Put the `dev_env` file (which can be found on the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/config/envs/`. Note that this file should NOT be committed to the repo.
-* Several of the project files include configuration meant for the Production server, which needs to be changed for the code to run properly locally or on the Staging server.
+* There are several configuration files that exist in several versions, one of each for deployment to the production server, the staging server, and for local development.
   * The `dev_env` file currently specifies that django's `DEBUG` mode be set to `False` and that the project is set up to run on the Production server.
     * If you are setting up CantusDB **on the Production server**, these values are correct as they are.
     * If you are setting up CantusDB **on the Staging server**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=STAGING`. This will prevent Google Analytics from recording traffic on the staging site, and prevent Google and other search engines from indexing pages on Staging.
