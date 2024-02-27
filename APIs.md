@@ -4,30 +4,11 @@ This page provides documentation on all of the APIs present on CantusDB. It also
 Most of CantusDB's APIs are defined in `main_app/views/views.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/views/views.py)), with the exception of `/concordances`, where Nginx serves a cached file directly.
 
 ### `concordances`
-The Concordances Export API is used by Cantus Index to compile lists of concordances for various Cantus IDs in all the databases in the Cantus Network. It fetches all published chants in the database, groups them by Cantus ID, and returns a JSON object of data about each chant.
+The Concordances Export API is used by Cantus Index to compile lists of concordances for various Cantus IDs in all the databases in the Cantus Network. It lists all the chants in the database, with all the necessary values for displaying an item in a list of concordances (refer, for example, to the "Concordances" section at the bottom of a Chant Detail page, or to any CantusIndex ID page).
 
-Nginx serves a cached .json file directly when an agent requests concordances. It will be accessible at [https://cantusdatabase.org/concordances](https://cantusdatabase.org/concordances). This cached file is updated once per day by a cron job that runs the `update_cached_concordances` command ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/update_cached_concordances.py)).
+Nginx serves a cached .json file directly when an agent requests concordances. It is accessible at [https://cantusdatabase.org/concordances](https://cantusdatabase.org/concordances). This cached file is updated once per day by a cron job that runs the `update_cached_concordances` command ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/update_cached_concordances.py)).
 
-The API returns a single JSON object in the following format:
-
-```
-{
-  "data": {
-    "a Cantus ID": [
-      an array of JSON objects, each representing a single published chant
-    ],
-    "another Cantus ID": [
-      ...
-    ],
-    ...
-  },
-  "metadata": {
-    "last_updated": when the list of concordances was most recently written to file
-  }
-}
-```
-
-Within `["data"][{some Cantus ID}]`, each chant in the array is represented as a JSON object with the following format:
+The API returns an array of JSON objects. Each object represents a single chant from the database, and has the following format:
 
 ```
 {
