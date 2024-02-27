@@ -50,7 +50,7 @@ At this point, you should do the following to ensure nothing subtle has broken t
   - Find a test source, make a small edit to it, and save. Make sure it saves as expected.
   - visit the login page and initiate an update-password request. In the email you receive, ensure that the details of the website (its domain and its name) are correct. (If you have recently taken a database dump from Production and plugged it into Staging, for example, this might have broken)
   - Try visiting the `http://` version of the site in question. Ensure it redirects to the `https://` version of the same website.
-  - If you just updated Production, try to visit `mass.cantusdatabase.org` and ensure it redirects to `cantusdatabase.org`
+  - If you just updated Production, try to visit `mass.cantusdatabase.org` and ensure it redirects to `cantusdatabase.org`. Ensure that `www.cantusdatabase.org` also redirects to `cantusdatabase.org`
   - If you just updated Staging, try to visit `staging-alias.cantusdatabase.org` and ensure it redirects to `staging.cantusdatabase.org`
 - In the terminal, run `sudo crontab -u root -l` to list current cron jobs for user `root`, and make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
 - Run the test suite:
