@@ -11,7 +11,7 @@ This page explains how to deploy a new instance of Cantus Database, either for l
   * three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
     * If you are deploying the project to the **Production** server, run `sudo cp docker-compose.yml.production docker-compose.yml`
     * If you are deploying the project to the **Staging** server, run `sudo cp docker-compose.yml.staging docker-compose.yml`
-    *If you are developing locally, run `cp docker-compose.yml.development docker-compose.yml`
+    * If you are developing **locally**, run `cp docker-compose.yml.development docker-compose.yml`
   * three versions of `cantusdb.conf` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `cantusdb.conf`:
     * If you are deploying the project to the **Production** server, run `sudo cp config/nginx/conf.d/cantusdb.conf.production config/nginx/conf.d/cantusdb.conf`
     * If you are deploying the project to the **Staging** server, run `sudo cp config/nginx/conf.d/cantusdb.conf.staging config/nginx/conf.d/cantusdb.conf`
