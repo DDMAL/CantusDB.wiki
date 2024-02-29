@@ -8,21 +8,18 @@ This page explains how to deploy a new instance of Cantus Database, either for l
     * If you are setting up CantusDB **on the Production server**, these values are correct as they are.
     * If you are setting up CantusDB **on the Staging server**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=STAGING`. This will prevent Google Analytics from recording traffic on the staging site, and prevent Google and other search engines from indexing pages on Staging.
     * If you are setting up CantusDB **locally**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=DEVELOPMENT`, and replace `CANTUSDB_DEBUG=False` with `CANTUSDB_DEBUG=True`. The first of these prevents Google Analytics from recording traffic during local development, and the latter enables the debug toolbar and enables traceback when Django hits an error
-  * `config/nginx/conf.d/cantusdb.conf` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
-    * delete the first two `server` blocks (which begin `listen 80;` and `listen 443 ssl;`)
-    * in the remaining server block, delete the line beginning `listen 443` and replace it with a line reading `listen 80;`. Delete the lines beginning `ssl_certificate`, and `ssl_certificate_key`.
-  * on Staging, `config/nginx/conf.d/cantusdb.conf` must be configured to look for `staging.cantusdatabase.org` certificates:
-    * in the second server block (which begins `listen 443 ssl;`),
-      * in the `server_name` directive, change `mass.cantusdatabase.org` to `staging-alias.cantusdatabase.org`
-      * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
-      * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
-      * within the `location /` block, following `return 301`, replace `https://cantusdatabase.org` with `https://staging.cantusdatabase.org`
-    * in the third server block (which begins `listen 443 default_server http2 ssl`),
-      * in the line beginning `ssl_certificate`, after the final slash, change `cantusdatabase.org.crt` to `staging.cantusdatabase.org.crt`
-      * in the line beginning `ssl_certificate_key`, after the final slash, change `cantusdatabase.org.key` to `staging.cantusdatabase.org.key`
-  * `docker-compose.yml` contains settings which allow the Production and Staging servers to use https, which must be turned off **for local development**:
-    * `services:nginx:ports:`: delete the line with `443:443`
-    * `services:nginx:volumes:`: delete `./certificates:/etc/nginx/ssl/live`
+  * three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
+    * If you are deploying the project to the **Production** server, run `sudo cp docker-compose.yml.production docker-compose.yml`
+    * If you are deploying the project to the **Staging** server, run `sudo cp docker-compose.yml.staging docker-compose.yml`
+    *If you are developing locally, run `cp docker-compose.yml.development docker-compose.yml`
+  * three versions of `cantusdb.conf` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `cantusdb.conf`:
+    * If you are deploying the project to the **Production** server, run `sudo cp config/nginx/conf.d/cantusdb.conf.production config/nginx/conf.d/cantusdb.conf`
+    * If you are deploying the project to the **Staging** server, run `sudo cp config/nginx/conf.d/cantusdb.conf.staging config/nginx/conf.d/cantusdb.conf`
+    * If you are deploying the project **locally**, run `sudo cp config/nginx/conf.d/cantusdb.conf.development config/nginx/conf.d/cantusdb.conf`
+  * two versions of `cron.txt` exist in the repository, one for the Production server and one for the Staging server (This step is not necessary when deploying the project locally). The proper file must be copied/renamed to `cron.txt`:
+    * If you are updating the **Production** server, run `sudo cp cron/cron.txt.production cron/cron.txt`
+    * If you are updating the **Staging** server, run `sudo cp cron/cron.txt.staging cron/cron.txt`
+    * On both the **Production** and **Staging** servers, the certificate renewal job must be updated with a valid email address: Open `cron.txt` and replace `UPDATE.ME@example.com` with the email address of a maintainer of CantusDB.
 
 ***
 
