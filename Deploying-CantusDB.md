@@ -34,9 +34,8 @@ This page explains how to deploy a new instance of Cantus Database, either for l
 
 ***
 
-## Loading initial data (two methods)
+## Loading initial data
 
-_The faster path_
 * Ask the developer/maintainer for a copy of the database dump `.sql` file.
   * this file can be created by running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql` or `docker exec -i <postgres container id> pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`. 
 * Enter the Postgres container: `docker-compose exec postgres bash`.
@@ -51,14 +50,10 @@ Operations to perform:
 Running migrations:
     No migrations to apply.
 ```
+* In the admin interface, go to "Sites". There should be one site listed. Ensure this site's Domain Name and Display Name are correct
+  * If this is not configured correctly, the links in password reset emails (for example) will redirect users to the incorrect site
+  * if the database dump came from the Production site, the Domain Name will be `cantusdatabase.org`. On Staging, the Domain Name should be changed to `staging.cantusdatabase.org` and the Display Name should be set to `Cantus Database Staging`. In local development, the Domain Name should be set to `localhost` or `127.0.0.1`.
 * At this point, everything should be set up. Visit the app in a browser and try navigating to various sources, chants, etc. to ensure that everything has loaded correctly.
-
-_The beaten path (done many times, surely works); This method is currently not working - for more details, refer to [PR #593](https://github.com/DDMAL/CantusDB/pull/593)_
-* Download the fixtures, and put the unzipped folder under `CantusDB/django/cantusdb_project/main_app/
-* Run `break_json.py`, which will break the large `chant_fixture.json` into a series of small json files. This is necessary because Django won't import a fixture file that big. 
-* Run migrations to create tables in the database. `python manage.py makemigrations`, `python manage.py migrate`.
-* Run `load_fixtures.sh`, this will use `python manage.py loaddata` to import all fixtures to the database. This could run for 2 hours or more, as we have a LOT of data.
-  * if you run into a `django.db.utils.ProgrammingError: Problem installing fixture` error, one thing that has worked is to make migrations for each app individually before running `migrate`: i.e. `python manage.py makemigrations main_app`, `... makemigrations articles`, `... users`, instead of just `python manage.py makemigrations`
 
 ## Collecting Static Files
 
