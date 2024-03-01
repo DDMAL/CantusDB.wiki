@@ -3,6 +3,7 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
 - ([PR not yet merged; changes not yet deployed](https://github.com/DDMAL/CantusDB/pull/1339/))
+  - `volpiano-display-utilities` bumped from version `1.1.1` to `1.1.2`
 - [2024 Feb 27](https://github.com/DDMAL/CantusDB/pull/1326) - Changes went live 2024 Feb 27, 14h45ET
   - `volpiano-display-utilities` added as a dependency in `requirements.txt`
   - traffic to `www.cantusdatabase.org` is now redirected to `cantusdatabase.org`
