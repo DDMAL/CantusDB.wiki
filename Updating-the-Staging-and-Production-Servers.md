@@ -54,7 +54,7 @@ At this point, you should do the following to ensure nothing subtle has broken t
 - In the terminal, run `sudo crontab -u root -l` to list current cron jobs for user `root`, and make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
 - Run the test suite:
   - Enter the django container: `docker-compose exec django bash`
-  - Run test_models.py: `python manage.py test main_app.tests.test_models`. If something has broken with the database configuration, this test should catch it.
+  - Run `python manage.py test main_app.tests.test_models`. If something has broken with the database configuration, this test should catch it.
   - Run `python manage.py test main_app.tests.test_views`
   - Run `python manage.py test main_app.tests.test_functions`
   - Run `python manage.py test articles.tests.test_articles`
