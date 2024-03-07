@@ -8,7 +8,7 @@ In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or 
 
 - In your terminal, `ssh` into the staging or production server.
 - Navigate to the `CantusDB/` directory: `cd /home/ubuntu/code/CantusDB/`. If you run `ls`, you should see `docker-compose.yml` among the files in the directory.
-- Ensure you are on the correct branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`/`sudo git checkout production`)
+- Ensure you are on the correct Git branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`/`sudo git checkout production`)
   - if you're updating the **Staging** server, you should be on the `staging` branch
   - if you're updating the **Production** server, you should be on the `production` branch
 - pull the latest changes from GitHub (`sudo git pull`).
