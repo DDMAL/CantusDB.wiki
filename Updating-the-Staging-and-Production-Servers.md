@@ -1,4 +1,4 @@
-In order to update NewCantus's [staging](http://206.12.88.113) or [production](http://206.12.93.196) servers, you must do the following:
+In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or [production](https://cantusdatabase.org) servers, you must do the following:
 
 (These instructions assume that you are trying to update the staging server. If you are trying to update the production server, replace `staging` with `production` in every instruction below, then follow the instructions at the end of the page)
 
