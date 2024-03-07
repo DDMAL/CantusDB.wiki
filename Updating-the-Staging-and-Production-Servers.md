@@ -1,5 +1,7 @@
 In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or [production](https://cantusdatabase.org) servers, you must do the following:
 
+(If something unexpected happens while working through these instructions, it may help to refer to the [Deploying CantusDB](https://github.com/DDMAL/CantusDB/wiki/Deploying-CantusDB) page, which outlines how to set up an instance of CantusDB from scratch.)
+
 (These instructions assume that you are trying to update the staging server. If you are trying to update the production server, replace `staging` with `production` in every instruction below, then follow the instructions at the end of the page)
 
 (These instructions further assume that the `staging` branch in the CantusDB's git repository is up-to-date with the code you want to run on the staging server)
