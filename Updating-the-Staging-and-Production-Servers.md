@@ -11,7 +11,7 @@ In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or 
 - Ensure you are on the correct Git branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`/`sudo git checkout production`)
   - if you're updating the **Staging** server, you should be on the `staging` branch
   - if you're updating the **Production** server, you should be on the `production` branch
-- pull the latest changes from GitHub (`sudo git pull`).
+- pull the latest changes from GitHub: `sudo git pull`.
 - Create `docker-compose.yml` (i.e., configure Docker):
   - three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
   - If you are updating the **Staging** server, run `sudo cp docker-compose.yml.staging docker-compose.yml`
