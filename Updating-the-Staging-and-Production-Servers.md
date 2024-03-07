@@ -2,15 +2,16 @@ In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or 
 
 (**If something unexpected happens** while working through these instructions, it may help to **refer to the [Deploying CantusDB](https://github.com/DDMAL/CantusDB/wiki/Deploying-CantusDB) page**, which outlines how to set up an instance of CantusDB from scratch.)
 
-(These instructions assume that you are trying to update the staging server. If you are trying to update the production server, replace `staging` with `production` in every instruction below, then follow the instructions at the end of the page)
-
-(These instructions further assume that the `staging` branch in the CantusDB's git repository is up-to-date with the code you want to run on the staging server)
+(These instructions further assume that the `staging`/`production` branch in the CantusDB's git repository is up-to-date with the code you want to deploy to the server)
 
 ### Updating the code
 
-- In your terminal, `ssh` into the staging server.
+- In your terminal, `ssh` into the staging or production server.
 - Navigate to the `CantusDB/` directory: `cd /home/ubuntu/code/CantusDB/`. If you run `ls`, you should see `docker-compose.yml` among the files in the directory.
-- Ensure you are on the `staging` branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`) and pull the latest changes from GitHub (`sudo git pull`).
+- Ensure you are on the correct branch (`sudo git status` to confirm this, or just run `sudo git checkout staging`/`sudo git checkout production`)
+  - if you're updating the **Staging** server, you should be on the `staging` branch
+  - if you're updating the **Production** server, you should be on the `production` branch
+- pull the latest changes from GitHub (`sudo git pull`).
 - Create `docker-compose.yml` (i.e., configure Docker):
   - three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
   - If you are updating the **Staging** server, run `sudo cp docker-compose.yml.staging docker-compose.yml`
