@@ -27,7 +27,7 @@ In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or 
   - On both the **Staging** and **Production** servers, the certificate renewal job must be updated with a valid email address: Open `cron.txt` and replace `UPDATE.ME@example.com` with the email address of a maintainer of CantusDB.
 - Rebuild the docker image: `sudo docker-compose build` (if the external dependencies in `requirements.txt` have been changed, this command could possibly take a long time (sometimes an hour) to run, but otherwise it should only take a minute or so)
   - the main purpose of this command is to copy the new code from the `CantusDB` directory into the container. In addition, if any changes have been made to the `docker-compose.yml` file or any of the `Dockerfile`s, this ensures that our container will build from the correct image
-- Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d`
+- Restart the docker container: `sudo docker-compose down; sudo docker-compose up -d` (the `-d` flag ensures that docker-compose runs in detached mode; i.e., it will continue to run even as you execute other commands and eventually disconnect from the server.)
 - Ensure database configuration is up-to-date (in case the application's models have changed) and collect static files (in case any scripts, images, etc. have been added/updated, this command ensures that django will serve the latest versions):
   - enter the django container: `docker-compose exec django bash`
   - run `python manage.py migrate`
