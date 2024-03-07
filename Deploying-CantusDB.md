@@ -3,10 +3,11 @@ This page explains how to deploy a new instance of Cantus Database, either for l
 ## Docker set-up
 * Install Docker and clone the repo. 
 * Put the `dev_env` file (which can be found on the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/config/envs/`. Note that this file should NOT be committed to the repo.
-* There are several configuration files that exist in several versions, one of each for deployment to the production server, the staging server, and for local development. This behavior is controlled by setting the value of the `PROJECT_ENVIRONMENT` environment variable.
-  * If you are setting up CantusDB **on the Production server**, this value is correct as it is. (When `PROJECT_ENVIRONMENT` is set to `PRODUCTION`, code that allows Google Analytics to track website traffic is added to all pages.)
-  * If you are setting up CantusDB **on the Staging server**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=STAGING`. This will prevent Google Analytics from recording traffic on the staging site, and prevent Google and other search engines from indexing pages on Staging.
-  * If you are setting up CantusDB **locally**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=DEVELOPMENT`. (The project is configured to turn on the Django Debug Toolbar and display tracebacks in the browser in case of errors when `PROJECT_ENVIRONMENT` is set to `DEVELOPMENT`)
+* There are several configuration files that exist in several versions, one of each for deployment to the production server, the staging server, and for local development.
+  * The value of the `PROJECT_ENVIRONMENT` variable must be set in `CantusDB/config/envs/dev_env`.
+    * If you are setting up CantusDB **on the Production server**, this value is correct as it is. (When `PROJECT_ENVIRONMENT` is set to `PRODUCTION`, code that allows Google Analytics to track website traffic is added to all pages.)
+    * If you are setting up CantusDB **on the Staging server**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=STAGING`. This will prevent Google Analytics from recording traffic on the staging site, and prevent Google and other search engines from indexing pages on Staging.
+    * If you are setting up CantusDB **locally**, open `CantusDB/config/envs/dev_env`. Replace `PROJECT_ENVIRONMENT=PRODUCTION` with `PROJECT_ENVIRONMENT=DEVELOPMENT`. (The project is configured to turn on the Django Debug Toolbar and display tracebacks in the browser in case of errors when `PROJECT_ENVIRONMENT` is set to `DEVELOPMENT`)
   * three versions of `docker-compose.yml` exist in the repository, one each for the Production server, the Staging server, and for local development. The proper file must be copied/renamed to `docker-compose.yml`:
     * If you are deploying the project to the **Production** server, run `sudo cp docker-compose.yml.production docker-compose.yml`
     * If you are deploying the project to the **Staging** server, run `sudo cp docker-compose.yml.staging docker-compose.yml`
