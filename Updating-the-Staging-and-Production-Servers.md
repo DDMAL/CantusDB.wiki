@@ -59,4 +59,4 @@ At this point, you should do the following to ensure nothing subtle has broken t
   - Enter the django container: `docker-compose exec django bash`
   - Run `python manage.py test main_app.tests.test_models main_app.tests.test_views main_app.tests.test_functions articles.tests.test_articles users.tests` This will run all of CantusDB's test suites for each of its apps.
 
-If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
+If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the server. Reload a page in your browser to ensure things are still running. If you just updated the Production server, make sure the (changelog)[https://github.com/DDMAL/CantusDB/wiki/Changelog] is up-to-date with the time the new code went live. Congratulations - you've just updated the staging or production server!
