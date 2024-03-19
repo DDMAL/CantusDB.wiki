@@ -57,10 +57,6 @@ At this point, you should do the following to ensure nothing subtle has broken t
 - In the terminal, run `sudo crontab -u root -l` to list current cron jobs for user `root`, and make sure each of the cron jobs listed in `CantusDB/cron/cron.txt` are present
 - Run the test suite:
   - Enter the django container: `docker-compose exec django bash`
-  - Run `python manage.py test main_app.tests.test_models`. If something has broken with the database configuration, this test should catch it.
-  - Run `python manage.py test main_app.tests.test_views`
-  - Run `python manage.py test main_app.tests.test_functions`
-  - Run `python manage.py test articles.tests.test_articles`
-  - Run `python manage.py test users.tests`
+  - Run `python manage.py test main_app.tests.test_models main_app.tests.test_views main_app.tests.test_functions articles.tests.test_articles users.tests` This will run all of CantusDB's test suites for each of its apps.
 
 If all tests are passing, you should be good to `ctrl-D` out of the django container and disconnect from the staging server. Reload a page in your browser to ensure things are still running. Congratulations - you've just updated the staging server!
