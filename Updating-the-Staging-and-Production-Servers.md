@@ -31,7 +31,7 @@ In order to update NewCantus's [staging](https://staging.cantusdatabase.org) or 
 - Ensure database configuration is up-to-date (in case the application's models have changed) and collect static files (in case any scripts, images, etc. have been added/updated, this command ensures that django will serve the latest versions):
   - enter the django container: `docker-compose exec django bash`
   - run `python manage.py migrate`
-  - run `python manage.py collectstatic`. Django will prompt you to confirm you wish to overwrite existing files; confirm by submitting `yes`
+  - run `python manage.py collectstatic --noinput`.
   - `exit` to exit the container
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
