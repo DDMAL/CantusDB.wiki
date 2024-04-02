@@ -11,6 +11,8 @@ There are three test suites that should be run:
   * run with `python -Wa manage.py test main_app.tests.test_views`
 * `test_functions.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/test_functions.py))
   * run with `python -Wa manage.py test main_app.tests.test_functions`
+* you can run all three of these test suites using a single command:
+  * `python manage.py test main_app.tests.test_models main_app.tests.test_views main_app.tests.test_functions articles.tests.test_articles users.tests`
 
 `main_app/tests` contains two additional files:
 * `make_fakes.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/tests/make_fakes.py)): contains a number of functions used in the tests in `test_models.py` and `test_views.py`
