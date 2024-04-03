@@ -6,7 +6,7 @@ Past backups of the database can be found in the `/home/ubuntu/backups/postgres/
 
 ## Scheduling
 
-Backups are triggered by cron, and scheduling information for these backups can be found in `CantusDB/cron/cron.txt`. We have two versions of `cron.txt`, one [for Production](https://github.com/DDMAL/CantusDB/blob/develop/cron/cron.txt.production) and one [for Staging](https://github.com/DDMAL/CantusDB/blob/develop/cron/cron.txt.staging); the correct one of these files should be `cp`ed to `cron.txt` while [updating the staging or production server](https://github.com/DDMAL/CantusDB/wiki/Updating-the-Staging-and-Production-Servers).
+Backups are triggered by cron, and scheduling information for these backups can be found in the [`cron` role of the CantusDB ansible set-up](https://github.com/dact-chant/ansible.cantus-db/tree/main/roles/cron/tasks).
 
 ## Retention
 
