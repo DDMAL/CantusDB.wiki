@@ -2,9 +2,9 @@ Deployment to remote servers is done through ansible playbooks. Do not deploy on
 
 ### Updating the application
 
-- In your local terminal, navigate to your clone of the (`ansible.cantus-db` repository)[https://github.com/dact-chant/ansible.cantus-db].
-- Ensure you have set up your local ansible environment according to the instructions in the `ansible.cantus-db` README. If you are updating an existing server, that server should be properly set up already; if you are deploying to a new server, ensure it has been set up according to the instructions in the `ansible.cantus-db` README.
-- Run the `server-setup.yml` playbook as detailed in [Deployment section of the README](https://github.com/dact-chant/ansible.cantus-db?tab=readme-ov-file#deployment).
+- In your local terminal, navigate to your clone of the [`ansible.cantus-db` repository](https://github.com/dact-chant/ansible.cantus-db).
+- Ensure you have set up your local ansible environment according to the instructions in the [`ansible.cantus-db` README](https://github.com/dact-chant/ansible.cantus-db?tab=readme-ov-file). If you are updating an existing server, that server should be properly set up already; if you are deploying to a new server, ensure it has been set up according to the instructions in the `ansible.cantus-db` README.
+- Run the `server-setup.yml` playbook as detailed in [Deployment section](https://github.com/dact-chant/ansible.cantus-db?tab=readme-ov-file#deployment) of the README.
 
 At this point, the app is running, and you should be able to visit it in the browser. Do so, and visit a few different pages to ensure everything is running properly.
 
