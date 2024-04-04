@@ -3,9 +3,9 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
 - [not yet deployed](https://github.com/DDMAL/CantusDB/pull/1398)
-  - black bumped from 21.10b0 to 24.3.0
-  - typing-extensions bumped from 3.10.0.0 to 4.0.1
-  - click bumped from 7.1.2 to 8.0.0
+  - `black` bumped from `21.10b0` to `24.3.0`
+  - `typing-extensions` bumped from `3.10.0.0` to `4.0.1`
+  - `click` bumped from `7.1.2` to `8.0.0`
 - [2024 Mar 19](https://github.com/DDMAL/CantusDB/pull/1373) - Changes went live 2024 Mar 22, 15h40ET
 - 2024 Mar 15, ~14h50ET
   - began running `manage.py touch_all_chants` to update all chants' `incipit` fields.
