@@ -2,7 +2,7 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
-- [not yet deployed](https://github.com/DDMAL/CantusDB/pull/1398)
+- [2024 Apr 05](https://github.com/DDMAL/CantusDB/pull/1398) - Changes went live 2024 Apr 09, 13h10ET
   - `black` bumped from `21.10b0` to `24.3.0`
   - `typing-extensions` bumped from `3.10.0.0` to `4.0.1`
   - `click` bumped from `7.1.2` to `8.0.0`
