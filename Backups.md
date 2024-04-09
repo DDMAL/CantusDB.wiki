@@ -10,7 +10,7 @@ Backups are triggered by cron, and scheduling information for these backups can 
 
 ## Retention
 
-We retain a limited number of daily (we keep 7), weekly (we keep 8) and monthly (we keep 12) backups, and an unlimited number of annual backups. Within `/home/ubuntu/backups/postgres/`, these can be found in the `daily/`, `weekly/`, `monthly/` and `yearly/` directories respectively. Logic outlining the retention of backups can be found in [`CantusDB/cron/postgres/db_backup.sh`](https://github.com/DDMAL/CantusDB/blob/develop/cron/postgres/db_backup.sh).
+We retain a limited number of daily (we keep 7), weekly (8) and monthly (12) backups, and an unlimited number of annual backups. Within `/home/ubuntu/backups/postgres/`, these can be found in the `daily/`, `weekly/`, `monthly/` and `yearly/` directories respectively. Logic outlining the retention of backups can be found in [`CantusDB/cron/postgres/db_backup.sh`](https://github.com/DDMAL/CantusDB/blob/develop/cron/postgres/db_backup.sh).
 
 ## Manual backups
 
