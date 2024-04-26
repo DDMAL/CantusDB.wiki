@@ -37,7 +37,7 @@ There is one test suite that should be run:
 
 Whenever the codebase changes, in addition to simply running the tests to ensure no failures/errors have emerged, it's also a good idea to check our level of test coverage. In any of the commands above, you can substitute `coverage run` for `python` to have the `coverage` package keep track of which lines of code in the project are executed. Following this, you can run `coverage report` to have a summary printed to the terminal. Or, you can run `coverage html` to have a thorough report created as html files - these can then be viewed in a browser. In summary, to run all the tests and view a report in your browser, run
 
-```shell
+```
 $ coverage run manage.py test main_app.tests
 Found 328 test(s).
 Creating test database for alias 'default'...
