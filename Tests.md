@@ -1,4 +1,4 @@
-CantusDB has several test suites that should be run and kept up-to-date: one for the `users` app, one for the `articles` app, and two for the `main_app` app.
+CantusDB has several test suites that should be run and kept up-to-date: one for the `users` app, one for the `articles` app, and two for the `main_app` app. When writing tests, we use the `coverage` library to ensure that our tests are testing everything we want them to test (see [Test Coverage](#test-coverage) section, below).
 
 ## Tests for `main_app`
 
@@ -32,3 +32,6 @@ Tests for the `users` app are kept in `users/tests.py` ([code](https://github.co
 There is one test suite that should be run:
 * `tests.py` ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/users/tests.py))
   * run with `python -Wa manage.py test users.tests`
+
+## Test coverage
+
