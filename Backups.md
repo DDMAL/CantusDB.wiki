@@ -33,4 +33,8 @@ The transfer process makes use of key-pair authentication with a public key inst
 - Test that your key was installed by attempting to use your private key to log in to Cedar. In your terminal, try `ssh -i /path/to/private/key/created/above [your ccdb account username]@cedar.computecanada.ca`. Note that you may need to configure your CCDB account with two-factor authentication.
 - Once logged in, you'll be on the command line in your user's home directory. Backups are symlinked at `./projects/def-jbain/cantusdb/`.
 
-If this works, 
+If this works, you'll then need to configure this key to be used for automation purposes. Details of the requirements for this are listed on the [DRAC wiki](https://docs.alliancecan.ca/wiki/Automation_in_the_context_of_multifactor_authentication).
+
+In short, you'll need to:
+- email Alliance support to have them add your CCDB account to those whitelisted for automated access.
+- reinstall the ssh key you created with the automation restrictions listed in the DRAC page linked above. Delete the key you just added to your CCDB account and re-add the public key as `restricted,from="[IP of production CantusDB server",command="/cvmfs/soft.computecanada.ca/custom/bin/computecanada/allowed_commands/transfer_commands.sh" [public key]`
