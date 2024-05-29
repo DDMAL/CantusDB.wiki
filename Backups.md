@@ -22,9 +22,7 @@ A manual database dump can be created by ssh-ing into the relevant server and ru
 
 A set of backups (following the policy outlined in "Retention" above) from the production server are stored in DRAC's Cedar Project Storage. Transfer of these backups to cedar storage is managed by a cron job on the server. 
 
-## Cedar Project Storage
-
-## Transfer Set-up
+### Installing a public key in your DRAC account
 
 The transfer process makes use of key-pair authentication with a public key installed by an active DRAC user with access to Jennifer's DRAC allocation. The following outlines the process of setting up this key:
 
@@ -38,3 +36,12 @@ If this works, you'll then need to configure this key to be used for automation 
 In short, you'll need to:
 - email Alliance support to have them add your CCDB account to those whitelisted for automated access.
 - reinstall the ssh key you created with the automation restrictions listed in the DRAC page linked above. Delete the key you just added to your CCDB account and re-add the public key as `restricted,from="[IP of production CantusDB server",command="/cvmfs/soft.computecanada.ca/custom/bin/computecanada/allowed_commands/transfer_commands.sh" [public key]`
+
+### Configure the production CantusDB server for transfer
+
+Now, you'll need to give the CantusDB server access to the private key paired to the public key you just installed. 
+
+- `scp` the private key to the CantusDB server.
+- Access the command line as root with `sudo bash`.
+- Change the owner and group to of the private key file to `cantusdb` using `chown cantusdb path/to/keyfile` and `chgrp cantusdb path/to/keyfile`.
+- Move the private keyfile to `/home/cantusdb/.ssh` with `mv /path/to/keyfile /home/cantusdb/.ssh`. 
