@@ -4,6 +4,8 @@ The CantusDB Staging and Production servers are set up to automatically be backe
 
 Past backups of the database can be found in the `/home/ubuntu/backups/postgres/` directory on the relevant server.
 
+Backups of the production server only are also transferred to Project Storage on DRAC's Cedar cluster.
+
 ## Scheduling
 
 Backups are triggered by cron, and scheduling information for these backups can be found in the [`cron` role of the CantusDB ansible set-up](https://github.com/dact-chant/ansible.cantus-db/tree/main/roles/cron/tasks).
@@ -15,3 +17,20 @@ We retain a limited number of daily (we keep 7), weekly (8) and monthly (12) bac
 ## Manual backups
 
 A manual database dump can be created by ssh-ing into the relevant server and running `docker-compose exec postgres pg_dump cantusdb -U cantusdb > ~/cantus_dump.sql`.
+
+# Backups to Cedar Project Storage
+
+A set of backups (following the policy outlined in "Retention" above) from the production server are stored in DRAC's Cedar Project Storage. Transfer of these backups to cedar storage is managed by a cron job on the server. 
+
+## Cedar Project Storage
+
+## Transfer Set-up
+
+The transfer process makes use of key-pair authentication with a public key installed by an active DRAC user with access to Jennifer's DRAC allocation. The following outlines the process of setting up this key:
+
+- Create a new key pair on your local machine.
+- Install the public key for your DRAC user. Log-in to https://ccdb.alliancecan.ca/ and go to "My Account > Manage SSH Keys". Paste your public key in the designated field, provide an optional name, and click "Add Key". 
+- Test that your key was installed by attempting to use your private key to log in to Cedar. In your terminal, try `ssh -i /path/to/private/key/created/above [your ccdb account username]@cedar.computecanada.ca`. Note that you may need to configure your CCDB account with two-factor authentication.
+- Once logged in, you'll be on the command line in your user's home directory. Backups are symlinked at `./projects/def-jbain/cantusdb/`.
+
+If this works, 
