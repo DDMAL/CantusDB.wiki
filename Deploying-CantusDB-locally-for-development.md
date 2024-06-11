@@ -6,7 +6,7 @@ This page explains how to deploy Cantus Database for local development.
 * Check that the value of the `PROJECT_ENVIRONMENT` variable is `DEVELOPMENT`.
     * (The project is configured to turn on the Django Debug Toolbar and display tracebacks in the browser in case of errors when `PROJECT_ENVIRONMENT` is set to `DEVELOPMENT`)
 * Two versions of `docker-compose.yml` exist in the repository: `docker-compose.yml` and `docker-compose.yml.development`. If you use the Dev Containers extension in VSCode for local development, you'll want to replace the contents of `docker-compose.yml` with `docker-compose.yml.development`. Otherwise, you can use `docker-compose.yml`.
-* Rename `config/nginx/conf.d/cantusdb.conf.development` to `cantusdb.conf`.
+*  Duplicate `config/nginx/conf.d/cantusdb.conf.development` and rename it to `cantusdb.conf`.
 
 
 ## Building containers
