@@ -44,4 +44,4 @@ Now, you'll need to give the CantusDB server access to the private key paired to
 - `scp` the private key to the CantusDB server.
 - Access the command line as root with `sudo bash`.
 - Change the owner and group to of the private key file to `cantusdb` using `chown cantusdb path/to/keyfile` and `chgrp cantusdb path/to/keyfile`.
-- Move the private keyfile to `/home/cantusdb/.ssh` with `mv /path/to/keyfile /home/cantusdb/.ssh`. 
+- Move the private keyfile to `/home/cantusdb/.ssh` with `mv /path/to/keyfile /home/cantusdb/.ssh`. If the `.ssh` directory does not exist, create it with the `cantusdb` user so it has appropriate permissions.
