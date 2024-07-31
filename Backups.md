@@ -29,7 +29,7 @@ The transfer process makes use of key-pair authentication with a public key inst
 - Create a new key pair on your local machine.
 - Install the public key for your DRAC user. Log-in to https://ccdb.alliancecan.ca/ and go to "My Account > Manage SSH Keys". Paste your public key in the designated field, provide an optional name, and click "Add Key". 
 - Test that your key was installed by attempting to use your private key to log in to Cedar. In your terminal, try `ssh -i /path/to/private/key/created/above [your ccdb account username]@cedar.computecanada.ca`. Note that you may need to configure your CCDB account with two-factor authentication.
-- Once logged in, you'll be on the command line in your user's home directory. Backups are symlinked at `./projects/def-jbain/cantusdb/`.
+- Once logged in, you'll be on the command line in your user's home directory. Backups are at `./projects/def-jbain/cantusdb/`. Note that if you have to re-create this folder, you'll probably need to change the group ownership of this file to the `def-jbain` group rather than the default (your own user group). 
 
 If this works, you'll then need to configure this key to be used for automation purposes. Details of the requirements for this are listed on the [DRAC wiki](https://docs.alliancecan.ca/wiki/Automation_in_the_context_of_multifactor_authentication).
 
@@ -45,3 +45,22 @@ Now, you'll need to give the CantusDB server access to the private key paired to
 - Access the command line as root with `sudo bash`.
 - Change the owner and group to of the private key file to `cantusdb` using `chown cantusdb path/to/keyfile` and `chgrp cantusdb path/to/keyfile`.
 - Move the private keyfile to `/home/cantusdb/.ssh` with `mv /path/to/keyfile /home/cantusdb/.ssh`. If the `.ssh` directory does not exist, create it with the `cantusdb` user so it has appropriate permissions.
+- Try to `scp` a file into the cedar directory to test that your key is properly set up. Remember to point `scp` to your keyfile through the `-i` flag. You'll want to use the "automation" host for the cluster (as of writing, `robot.cedar.alliancecan.ca`; see the [DRAC documentation](https://docs.alliancecan.ca/wiki/Automation_in_the_context_of_multifactor_authentication)). If the file appears, you're probably set up!
+
+### Other considerations for Cedar project storage
+
+#### The `rsync` command
+
+We use the `rsync` utility to transfer files from the production server to project storage. See [CantusDB's ansible repo](https://github.com/dact-chant/ansible.cantus-db) `cron-update` role for the actual command run. Use of `rsync` comes with some additional considerations.
+
+##### Space management on the Cedar cluster
+
+Our `rsync` command is configured not to delete files from Cedar. This is to ensure that accidental deletion of the backup files on the production server don't trigger deletion of those files from the Cedar cluster...defeating the purpose of the backup! However, this currently means that we will need to manually do any deletion of unnecessary backup files. Jennifer's allocation is currently 1TB of Cedar storage space, meaning it's unlikely we'll run into that limit anytime soon, but it's a good thing to know that at some point some manual cleaning will be necessary.
+
+##### Backup file permissions
+
+File ownership and permissions are a bit tricky because the Cedar cluster has strict storage quotas for individual users (the larger quotas are through the user group associated with the DRAC allocation; in this case, the `def-jbain` group has the 1TB quota). This means that if `rsync` tries to create a file that is owned by an individual's user group instead of `def-jbain`, you'll get an error. There's even a question about this point in [DRAC's FAQs](https://docs.alliancecan.ca/wiki/Frequently_Asked_Questions#Disk_quota_exceeded_error_on_/project_filesystems). In short, the `rsync` command needs to be configured so that the `def-jbain` group owns the file created on the other end. The current two-part `cron` job does this, but there may be a single command that could be substituted.
+
+### Use of project storage
+
+Jennifer has much more (30TB) storage currently allocated on the Graham cluster. This is "nearline" tape-based storage, rather than "project" storage. See more on the benefits of nearline storage on the [DRAC wiki](https://docs.alliancecan.ca/wiki/Using_nearline_storage). Whether the increased space and decreased cost is useful to us when balanced against some of the considerations listed there is potentially a project for another time.
