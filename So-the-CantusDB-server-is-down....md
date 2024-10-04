@@ -23,3 +23,5 @@ If restarting the application doesn't work or if you cannot ssh into the server,
 3. Find the server you are troubleshooting (either `ct-prd-cantus-database` or `ct-stage-cantus-database`).
 4. In the "Actions" column, choose "Soft Reboot Instance". Depending on continued issues, you can try "Hard Reboot Instance".
 
+Remember that the application will need to be restarted if you have restarted the VM.
+
