@@ -1,5 +1,11 @@
 Deployment to remote servers is done through ansible playbooks. Do not deploy on these servers manually; if you need to make a change to the deployment procedures, make those changes in the ansible playbooks so the remote environment is documented!
 
+### Modifying VM users
+
+- Add users to the staging and production machines through the [`ansible.cantus-db` repository](https://github.com/dact-chant/ansible.cantus-db). Make a pull request that adds the new user to the [`roles/users/vars/main.yml` file](https://github.com/dact-chant/ansible.cantus-db/blob/main/roles/users/vars/main.yml) in the model of those entries that are already listed. Be sure that you paste you **public** ssh key here. Never post your private ssh key. Run the `server-setup.yml` playbook according to the ansible repo README.
+- To remove a user, remove them from the `roles/users/vars/main.yml` file. This will stop creation of this user on future runs, but will not actually remove the user from the VM. For the time being, removal of a user is done manually (ssh into server, and use the `userdel` command).
+
+
 ### Updating the application
 
 - In your local terminal, navigate to your clone of the [`ansible.cantus-db` repository](https://github.com/dact-chant/ansible.cantus-db).
