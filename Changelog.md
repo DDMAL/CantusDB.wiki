@@ -2,6 +2,9 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
+- [2024 Oct 22](https://github.com/DDMAL/CantusDB/releases/tag/2024.10.22) - [PR](https://github.com/DDMAL/CantusDB/pull/1680)
+- 2024 Oct 21 - [PR](https://github.com/DDMAL/CantusDB/pull/1601)
+    * Full release created with 2024 Oct 22 update (which contained minor fixes to the merge on 21 October 2024)
 - [2024 July 15](https://github.com/DDMAL/CantusDB/releases/tag/15July2024) - [PR](https://github.com/DDMAL/CantusDB/pull/1500)
 - [2024 May 17](https://github.com/DDMAL/CantusDB/releases/tag/17May2024) - [PR](https://github.com/DDMAL/CantusDB/pull/1437)
 - [2024 Apr 05](https://github.com/DDMAL/CantusDB/pull/1398) - Changes went live 2024 Apr 09, 13h10ET
