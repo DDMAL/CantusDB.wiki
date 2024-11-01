@@ -2,6 +2,7 @@ Welcome to the CantusDB wiki!
 
 A few useful topics: 
 - [Deploying CantusDB locally](https://github.com/DDMAL/CantusDB/wiki/Deploying-CantusDB-locally-for-development) (start here if you're beginning to develop on CantusDB)
+- [Populating the database locally](https://github.com/DDMAL/CantusDB/wiki/Populating-the-database)
 - [Updating the staging and production servers](https://github.com/DDMAL/CantusDB/wiki/Updating-the-Staging-and-Production-Servers)
 - [Managing python dependencies](https://github.com/DDMAL/CantusDB/wiki/Managing-python-dependencies)
 - [Changelog](https://github.com/DDMAL/CantusDB/wiki/Changelog)
