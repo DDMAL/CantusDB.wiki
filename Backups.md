@@ -29,7 +29,7 @@ The transfer process makes use of key-pair authentication with a public key inst
 - Create a new key pair on your local machine.
 - Install the public key for your DRAC user. Log-in to https://ccdb.alliancecan.ca/ and go to "My Account > Manage SSH Keys". Paste your public key in the designated field, provide an optional name, and click "Add Key". 
 - Test that your key was installed by attempting to use your private key to log in to Cedar. In your terminal, try `ssh -i /path/to/private/key/created/above [your ccdb account username]@cedar.computecanada.ca`. Note that you may need to configure your CCDB account with two-factor authentication.
-- Once logged in, you'll be on the command line in your user's home directory. Backups are at `./projects/def-jbain/cantusdb/`. Note that if you have to re-create this folder, you'll probably need to change the group ownership of this file to the `def-jbain` group rather than the default (your own user group). 
+- Once logged in, you'll be on the command line in your user's home directory. Backups are at `./projects/def-jbain/cantusdb/`. Note that if you have to re-create this folder, you'll probably need to change the group ownership of this directory to the `def-jbain` group rather than the default (your own user group) and set the GID bit for the directory and all sub-directories. Set the GID bit by running `chmod -R g+s [/directory]. See "Backup File Permissions" below for more details and links to relevant DRAC documentation.
 
 If this works, you'll then need to configure this key to be used for automation purposes. Details of the requirements for this are listed on the [DRAC wiki](https://docs.alliancecan.ca/wiki/Automation_in_the_context_of_multifactor_authentication).
 
@@ -60,6 +60,8 @@ Our `rsync` command is configured not to delete files from Cedar. This is to ens
 ##### Backup file permissions
 
 File ownership and permissions are a bit tricky because the Cedar cluster has strict storage quotas for individual users (the larger quotas are through the user group associated with the DRAC allocation; in this case, the `def-jbain` group has the 1TB quota). This means that if `rsync` tries to create a file that is owned by an individual's user group instead of `def-jbain`, you'll get an error. There's even a question about this point in [DRAC's FAQs](https://docs.alliancecan.ca/wiki/Frequently_Asked_Questions#Disk_quota_exceeded_error_on_/project_filesystems). In short, the `rsync` command needs to be configured so that the `def-jbain` group owns the file created on the other end. The current two-part `cron` job does this, but there may be a single command that could be substituted.
+
+Note that if new subdirectories are created that are part of the `backups` directory on the production machine, this will cause the creation of the same subdirectory on Cedar. These newly-created directories will probably need to have their GID bit set (see documentation) so that files in those subdirectories have the correct group ownership by default.
 
 ### Use of project storage
 
