@@ -27,7 +27,7 @@ A set of backups (following the policy outlined in "Retention" above) from the p
 The transfer process makes use of key-pair authentication with a public key installed by an active DRAC user with access to Jennifer's DRAC allocation. The following outlines the process of setting up this key:
 
 - Create a new key pair on your local machine.
-- Install the public key for your DRAC user. Log-in to https://ccdb.alliancecan.ca/ and go to "My Account > Manage SSH Keys". Paste your public key in the designated field, provide an optional name, and click "Add Key". 
+- Install the public key for your DRAC user. Log-in to https://ccdb.alliancecan.ca/ and go to "My Account > SSH Keys". Paste your public key in the designated field, provide an optional name, and click "Add Key". 
 - Test that your key was installed by attempting to use your private key to log in to Cedar. In your terminal, try `ssh -i /path/to/private/key/created/above [your ccdb account username]@cedar.computecanada.ca`. Note that you may need to configure your CCDB account with two-factor authentication.
 - Once logged in, you'll be on the command line in your user's home directory. Backups are at `./projects/def-jbain/cantusdb/`. Note that if you have to re-create this folder, you'll probably need to change the group ownership of this directory to the `def-jbain` group rather than the default (your own user group) and set the GID bit for the directory and all sub-directories. Set the GID bit by running `chmod -R g+s [/directory]. See "Backup File Permissions" below for more details and links to relevant DRAC documentation.
 
