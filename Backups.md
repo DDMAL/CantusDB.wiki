@@ -4,7 +4,7 @@ The CantusDB Staging and Production servers are set up to automatically be backe
 
 Past backups of the database can be found in the `/home/ubuntu/backups/postgres/` directory on the relevant server.
 
-Backups of the production server only are also transferred to Project Storage on DRAC's Cedar cluster.
+Backups of the production server only are also transferred to Project Storage on DRAC's Cedar cluster (moved to Fir as of Feb 2026).
 
 ## Scheduling
 
