@@ -25,7 +25,7 @@ CantusDB makes use of a few python dependencies for code formatting, linting, an
 
 ## Loading initial data
 
-If you are starting development or otherwise want to sync your local database with the production CantusDB contents, you'll need to populate your local deployment with data. See the [Populating the database section](https://github.com/DDMAL/CantusDB/wiki/Populating-the-database) for instructions.
+If you are starting development or otherwise want to sync your local database with the production CantusDB contents, you'll need to populate your local deployment with data. See the [Populating the database section](https://github.com/DDMAL/CantusDB/wiki/Populating-the-database) for instructions. Note that in order to SSH into production or staging, the system administrator will need to create a user for you. As of 17 Feb 2026, you should contact Lucas, Liam, or Andrew in that order.
 
 ## Collecting Static Files
 
