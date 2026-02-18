@@ -21,7 +21,7 @@ This page explains how to deploy Cantus Database for local development.
 
 ## Using development dependencies
 
-CantusDB makes use of a few python dependencies for code formatting, linting, and type checking (e.g. `black`, `pylint`, etc.) that can be useful in development. A developer wishing to make use of these dependencies will want them installed in the environment in which they are coding, viz. outside the `django` application container. The [Managing python dependencies page](https://github.com/DDMAL/CantusDB/wiki/Managing-python-dependencies) details how to install these dependencies with poetry.
+CantusDB makes use of a few python dependencies for code formatting, linting, and type checking (e.g. `black`, `pylint`, etc.) that can be useful in development. If you are using Dev Containers, no additional steps are needed. If you are ****not**** using Dev Containers, you will want these dependencies installed on your host machine. The [Managing python dependencies page](https://github.com/DDMAL/CantusDB/wiki/Managing-python-dependencies) details how to install these dependencies with poetry.
 
 ## Loading initial data
 
