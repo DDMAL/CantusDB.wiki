@@ -17,6 +17,7 @@ Operations to perform:
 Running migrations:
     No migrations to apply.
 ```
+* Create a Django admin account if you haven't already with `docker compose exec django python manage.py createsuperuser`
 * In the admin interface, go to "Sites". There should be one site listed. Ensure this site's Domain Name and Display Name are correct
   * If this is not configured correctly, the links in password reset emails (for example) will redirect users to the incorrect site
   * if the database dump came from the Production site, the Domain Name will be `cantusdatabase.org`. On Staging, the Domain Name should be changed to `staging.cantusdatabase.org` and the Display Name should be set to `Cantus Database Staging`. In local development, the Domain Name should be set to `localhost` or `127.0.0.1`.
