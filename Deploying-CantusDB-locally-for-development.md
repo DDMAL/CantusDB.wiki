@@ -16,12 +16,12 @@ This page explains how to deploy Cantus Database for local development.
 * Otherwise:
   * run `docker compose build` to build containers.
   * run `docker compose up` to run containers (add the `-d` flag to run them in the background).
-* At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to `localhost` in your browser and view the CantusDB app.
+* At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to a page like `localhost/feasts/` in your browser and view the CantusDB app.
 * During an initial run of the Docker containers, you may find an error in the postgres container: `initdb: error: directory "/var/lib/postgresql/data" exists but is not empty`. In this case, you can remove the line beginning `COPY` in `postgres/Dockerfile`, and then re-build and re-run the containers. The database will now be initialized, and you can add the line back to `postgres/Dockerfile` and subsequent builds will work.
 
 ## Using development dependencies
 
-CantusDB makes use of a few python dependencies for code formatting, linting, and type checking (e.g. `black`, `pylint`, etc.) that can be useful in development. A developer wishing to make use of these dependencies will want them installed in the environment in which they are coding, viz. outside the `django` application container. The [Managing python dependencies page](https://github.com/DDMAL/CantusDB/wiki/Managing-python-dependencies) details how to install these dependencies with poetry.
+CantusDB makes use of a few python dependencies for code formatting, linting, and type checking (e.g. `black`, `pylint`, etc.) that can be useful in development. If you are using Dev Containers, no additional steps are needed. If you are ****not**** using Dev Containers, you will want these dependencies installed on your host machine. The [Managing python dependencies page](https://github.com/DDMAL/CantusDB/wiki/Managing-python-dependencies) details how to install these dependencies with poetry.
 
 ## Loading initial data
 
