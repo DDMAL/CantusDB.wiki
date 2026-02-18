@@ -16,7 +16,7 @@ This page explains how to deploy Cantus Database for local development.
 * Otherwise:
   * run `docker compose build` to build containers.
   * run `docker compose up` to run containers (add the `-d` flag to run them in the background).
-* At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to `localhost` in your browser and view the CantusDB app.
+* At this point, you should be able to visit the app to verify everything is working. At any point, if the Docker container is running, you should be able to navigate to a page like `localhost/feasts/` in your browser and view the CantusDB app.
 * During an initial run of the Docker containers, you may find an error in the postgres container: `initdb: error: directory "/var/lib/postgresql/data" exists but is not empty`. In this case, you can remove the line beginning `COPY` in `postgres/Dockerfile`, and then re-build and re-run the containers. The database will now be initialized, and you can add the line back to `postgres/Dockerfile` and subsequent builds will work.
 
 ## Using development dependencies
