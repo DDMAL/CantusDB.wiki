@@ -3,7 +3,11 @@ Populate a new deployment of the database using these instructions. If you are p
 * Obtain a back-up of the database, probably from one of the nightly automated backups on deployed staging and production servers. If this file is compressed, unpack it.
 * Enter the Postgres container: `docker compose exec postgres bash`.
 * Access psql: `psql postgres cantusdb`. The first argument is the DB name, second is the username.
-* If you already have a `cantusdb` database in your Postgres, run `DROP DATABASE cantusdb;`.
+* If you already have a `cantusdb` database in your Postgres, you will need to drop it. First, terminate any open connections to it (e.g. from the Django container), then drop the database:
+  ```sql
+  SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = 'cantusdb' AND pid <> pg_backend_pid();
+  DROP DATABASE cantusdb;
+  ```
 * Create a database named cantusdb: `CREATE DATABASE cantusdb;`
 * Quit psql, exit the Postgres container, and run `docker compose exec -T postgres psql -U cantusdb cantusdb < /path/to/cantus_dump.sql` to load the dump into your newly created database.
 * enter the Django container (`docker compose exec django bash`), and run `python manage.py migrate`. You should see something like:
