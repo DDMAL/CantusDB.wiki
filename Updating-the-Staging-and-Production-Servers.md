@@ -18,7 +18,7 @@ NOTE: If you are deploying to a new server, you'll need to populate the new serv
 
 ### Testing the changes
 
-At this point, you should do the following to ensure nothing subtle has broken to run the tests just to ensure that nothing subtle has broken:
+At this point, you should do the following to ensure nothing subtle has broken:
 - In a browser, visit the website, either `cantusdatabase.org` for **Production** or `staging.cantusdatabase.org` for **Staging**.
   - If you haven't already, click through a few pages and ensure everything is loading properly.
   - Try logging out and logging in again.
@@ -30,3 +30,20 @@ At this point, you should do the following to ensure nothing subtle has broken t
 - SSH into the remote machine. In the terminal, run `sudo crontab -u cantusdb -l` to list current cron jobs for user `cantusdb`, and make sure desired cron jobs are present
 
 If you just updated the Production server, make sure the [changelog](https://github.com/DDMAL/CantusDB/wiki/Changelog) is up-to-date with the time the new code went live. Congratulations - you've just updated the staging or production server!
+
+### Running one-off management commands (exceptional cases)
+
+In rare cases, a deployment may include a new Django management command that needs to be run manually once after the ansible playbook completes (e.g., a one-off data import). This should be documented in the relevant PR description. To run a management command on the server:
+
+1. SSH into the server.
+2. Switch to the `cantusdb` service account and navigate to the project directory:
+   ```bash
+   sudo su - cantusdb
+   cd ~/code/CantusDB
+   ```
+3. Run the command inside the Django container:
+   ```bash
+   docker compose exec -T django python manage.py <command_name>
+   ```
+
+Note: This is only for one-off commands that cannot be handled by a Django migration. Routine deployment should always go through the ansible playbook.
