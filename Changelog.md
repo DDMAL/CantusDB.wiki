@@ -2,6 +2,8 @@ Since early 2022, we've been keeping a log of changes to the code running on our
 
 For each PR, a non-exhaustive list of significant changes (affecting the structure of the codebase, having implications for the data in the database, updates to version numbers for dependencies, etc.) is included as a sublist.
 
+- 2026 Mar 29 - [PR](https://github.com/DDMAL/CantusDB/pull/1984) (hotfix)
+    * Add `robots.txt` to block bot crawlers from expensive search/API endpoints that were causing OOM crashes ([#1981](https://github.com/DDMAL/CantusDB/issues/1981))
 - [2025 Oct 01](https://github.com/DDMAL/CantusDB/releases/tag/2025.10.01) - [PR](https://github.com/DDMAL/CantusDB/pull/1911)
 - [2025 Sept 26](https://github.com/DDMAL/CantusDB/releases/tag/2025.09.26) - [PR](https://github.com/DDMAL/CantusDB/pull/1906)
 - [2025 Sept 10](https://github.com/DDMAL/CantusDB/releases/tag/2025.09.10) - [PR](https://github.com/DDMAL/CantusDB/pull/1903)
