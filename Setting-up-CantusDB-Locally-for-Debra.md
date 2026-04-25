@@ -26,8 +26,6 @@ cd ~/Documents/CantusDB-Local/CantusDB-production
 docker compose up -d
 ```
 
-Wait about 30 seconds for the prompt to return.
-
 **5. Open your browser**
 
 Go to **http://localhost**, click Log in, and enter your username and password.
