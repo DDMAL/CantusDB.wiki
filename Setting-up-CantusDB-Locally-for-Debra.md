@@ -17,7 +17,7 @@ Click the magnifying glass in the top right of your screen to search for **Appli
 Type this and press Enter:
 
 ```
-cd ~/Documents/CantusDB-production
+cd ~/Documents/CantusDB-Local/CantusDB-production
 ```
 
 **4. Start the application**
