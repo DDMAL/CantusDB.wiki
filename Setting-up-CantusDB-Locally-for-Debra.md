@@ -43,16 +43,3 @@ cd ~/Documents/CantusDB-production
 ```
 docker compose down
 ```
-
----
-
-## If Something Goes Wrong
-
-**"No configuration file provided"**
-You skipped Step 3. Run `cd ~/Documents/CantusDB-production` first, then try again.
-
-**The whale icon is not in the menu bar**
-Docker is not running. Open it from Applications and wait for the whale to appear, then start from Step 3.
-
-**The page won't load**
-Make sure you ran `docker compose up -d` and that the prompt returned before opening the browser. Try waiting another 30 seconds and refreshing.
