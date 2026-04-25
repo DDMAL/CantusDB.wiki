@@ -1,3 +1,5 @@
+## DRAC
+
 First, you will need to get access to the DRAC (Digital Research Alliance of Canada, formerly Compute Canada) servers.
 
 In order to get access, you need to follow the steps below.
@@ -20,3 +22,16 @@ Cloud: Arbutus
 ```
 
 4. After getting access, verify that you can log into [The Openstack dashboard](https://arbutus.cloud.computecanada.ca/) with the same credentials as you use for the main Alliance site.
+
+## Setting Up Server SSH
+
+1. Navigate to the User directory on your computer
+
+2. On Mac, press `shift + CMD + .` to show hidden folders
+
+3. Click on the `.ssh` folder, and then `config`
+
+4. Ask a server administrator (Liam or Pouya as of 25 April 2026) to send you the config file to paste.
+
+5. Open Terminal on your Mac and type `ssh cantusdb.staging` or `ssh cantusdb.prod` depending on the server.
+
