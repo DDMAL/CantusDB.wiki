@@ -5,14 +5,16 @@ This page explains how to deploy Cantus Database for local development.
 * Put the `dev_env` file (which can be found on the `CantusDB Resources` page on the DDMAL wiki) under `config/envs/`. Note that this file should NOT be committed to the repo (it is included in .gitignore).
 * Check that the value of the `PROJECT_ENVIRONMENT` variable is `DEVELOPMENT`.
     * (The project is configured to turn on the Django Debug Toolbar and display tracebacks in the browser in case of errors when `PROJECT_ENVIRONMENT` is set to `DEVELOPMENT`)
-* Two versions of `docker-compose.yml` exist in the repository: `docker-compose.yml` and `docker-compose.yml.development`. If you use the Dev Containers extension in VSCode for local development, you'll want to replace the contents of `docker-compose.yml` with `docker-compose.yml.development`. Otherwise, you can use `docker-compose.yml`.
-*  Duplicate `config/nginx/conf.d/cantusdb.conf.development` and rename it to `cantusdb.conf`.
+* The repository tracks two development compose files: `docker-compose-development.yml` (standard local development, with debugpy on port 5678) and `docker-compose-dev-containers.yml` (configured for the VSCode Dev Containers extension). Pick one and copy its contents into a new `docker-compose.yml` (which is gitignored):
+  * `cp docker-compose-development.yml docker-compose.yml` — standard local dev
+  * `cp docker-compose-dev-containers.yml docker-compose.yml` — if you'll use VSCode Dev Containers
+* Duplicate `config/nginx/conf.d/cantusdb.conf.development` and rename it to `cantusdb.conf`.
 
 
 ## Building containers
 
 * Ensure Docker is running.
-* If you're using VS Code as your editor, you can put the `devcontainer.json` file (see the `CantusDB Resources` page on the DDMAL wiki) under `CantusDB/.devcontainer/`. Open the repo in VS Code and then follow VS Code's prompts to install `Remote-Containers` extension and then, as prompted, `Reopen in Container`.
+* If you're using VS Code with the Dev Containers extension: open the repo in VS Code and follow the prompts to `Reopen in Container`. The `.devcontainer/devcontainer.json` config is already committed to the repo.
 * Otherwise:
   * run `docker compose build` to build containers.
   * run `docker compose up` to run containers (add the `-d` flag to run them in the background).
