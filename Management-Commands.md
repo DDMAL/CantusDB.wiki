@@ -19,3 +19,10 @@ This section is a bit work-in-progress at this point; we should do a census of a
 ([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/populate_next_chant_fields.py))
 
 ## other commands
+
+### `import_chants_from_csv`
+([code](https://github.com/DDMAL/CantusDB/blob/develop/django/cantusdb_project/main_app/management/commands/import_chants_from_csv.py))
+
+Bulk-creates chant records from a spreadsheet, against a source that already exists. Supports `--dry-run`, which validates the file and reports duplicates without writing anything.
+
+See [Importing chants from a CSV](https://github.com/DDMAL/CantusDB/wiki/Importing-Chants-from-a-CSV) for the CSV template, the column reference, and the full workflow.
